@@ -2,7 +2,7 @@
  "matches": {
   "2026-12-26-aston-villa-v-leeds-united": {
    "comp": "Premier League",
-   "at": "2026-12-24 16:56",
+   "at": "2026-12-25 16:52",
    "home": {
     "team": "Aston Villa",
     "out": [
@@ -60,7 +60,7 @@
       "groin"
      ]
     ],
-    "say": "Daniel Farke on Gudmundsson and Stach: “both of them are very doubtful.” He is more hopeful about Bahoya, and Okafor is back in team training."
+    "say": "Daniel Farke says Gudmundsson and Stach are very doubtful. Okafor has trained with the group again and could make the squad."
    },
    "note": "Both sides have a midfielder banned, and Leeds could also be without Stach in the middle and Gudmundsson at left-back.",
    "src": [
@@ -77,14 +77,14 @@
      "https://www.premierinjuries.com/injury-table.php"
     ],
     [
-     "Footy Profit team news, 23 December",
-     "https://footyprofit.co.uk/team-news"
+     "The False 9, Leeds",
+     "https://thefalse9.com/2026/12/leeds-news-today-25-december-2026.html"
     ]
    ]
   },
   "2026-12-26-everton-v-sunderland": {
    "comp": "Premier League",
-   "at": "2026-12-24 16:56",
+   "at": "2026-12-25 16:52",
    "home": {
     "team": "Everton",
     "out": [
@@ -103,7 +103,7 @@
       "knock"
      ]
     ],
-    "say": "David Moyes does not expect Nørgaard back until April at the earliest. Thierno Barry is available again."
+    "say": "David Moyes does not expect Nørgaard back until April at the earliest. Thierno Barry is available."
    },
    "away": {
     "team": "Sunderland",
@@ -121,15 +121,15 @@
       "hamstring"
      ],
      [
-      "Omar Alderete",
-      "illness"
-     ],
-     [
       "Alan Browne",
       "ankle"
      ]
     ],
     "doubt": [
+     [
+      "Omar Alderete",
+      "illness"
+     ],
      [
       "Daniel Ballard",
       "hamstring"
@@ -151,9 +151,9 @@
       "fatigue"
      ]
     ],
-    "say": "Régis Le Bris hopes Isidor and Le Fée can return, with a late decision to come."
+    "say": "Régis Le Bris says Brobbey’s injury is a significant one, and he does not expect Xhaka to be ready either."
    },
-   "note": "Everton are short in midfield, while Sunderland are missing Xhaka and Brobbey and have five more players to check.",
+   "note": "Everton are short in midfield, while Sunderland are without Xhaka and Brobbey and have six more players to check.",
    "src": [
     [
      "Dave.Sport, Everton",
@@ -170,12 +170,16 @@
     [
      "Premier Injuries",
      "https://www.premierinjuries.com/injury-table.php"
+    ],
+    [
+     "The False 9, Everton v Sunderland",
+     "https://thefalse9.com/2026/12/everton-vs-sunderland-lineups-team-news-garner-xhaka-26-december.html"
     ]
    ]
   },
   "2026-12-26-fulham-v-brighton-hove-albion": {
    "comp": "Premier League",
-   "at": "2026-12-24 16:56",
+   "at": "2026-12-25 16:52",
    "home": {
     "team": "Fulham",
     "out": [
@@ -250,18 +254,18 @@
      "https://www.premierinjuries.com/injury-table.php"
     ],
     [
-     "Fantasy Football Hub",
-     "https://www.fantasyfootballhub.co.uk/predicted-lineups"
+     "Squawka injury tracker",
+     "https://www.squawka.com/us/epl-premier-league/premier-league-injuries-and-suspensions/"
     ],
     [
-     "Footy Profit team news, 23 December",
-     "https://footyprofit.co.uk/team-news"
+     "Fantasy Football Hub",
+     "https://www.fantasyfootballhub.co.uk/premier-league-predicted-lineups"
     ]
    ]
   },
   "2026-12-26-hull-city-v-liverpool": {
    "comp": "Premier League",
-   "at": "2026-12-24 16:56",
+   "at": "2026-12-25 16:52",
    "home": {
     "team": "Hull City",
     "out": [
@@ -344,7 +348,7 @@
       "illness"
      ]
     ],
-    "say": "Andoni Iraola says Van Dijk has not trained this week. He hopes the players who have been ill recover in time."
+    "say": "Andoni Iraola said on Wednesday that Van Dijk had not trained, but did not rule him out. Illness has also gone through the squad."
    },
    "note": "Hull are without their captain and could be very short at full-back, while Liverpool’s centre-back options depend on Van Dijk’s knee and illness.",
    "src": [
@@ -365,14 +369,14 @@
      "https://www.premierinjuries.com/injury-table.php"
     ],
     [
-     "Footy Profit team news, 23 December",
-     "https://footyprofit.co.uk/team-news"
+     "Roundtable Sports via Yahoo, Hull v Liverpool",
+     "https://sports.yahoo.com/soccer/articles/hull-city-v-liverpool-predicted-110046035.html"
     ]
    ]
   },
   "2026-12-26-ipswich-town-v-brentford": {
    "comp": "Premier League",
-   "at": "2026-12-24 16:56",
+   "at": "2026-12-25 16:52",
    "home": {
     "team": "Ipswich Town",
     "out": [
@@ -426,7 +430,7 @@
      ]
     ],
     "doubt": [],
-    "say": ""
+    "say": "Keith Andrews says his squad is the same as last weekend, apart from Kelleher."
    },
    "note": "Brentford have to change goalkeeper because of Kelleher’s ban, and are missing several defenders in front of his replacement.",
    "src": [
@@ -437,12 +441,16 @@
     [
      "Premier Injuries",
      "https://www.premierinjuries.com/injury-table.php"
+    ],
+    [
+     "Squawka injury tracker",
+     "https://www.squawka.com/us/epl-premier-league/premier-league-injuries-and-suspensions/"
     ]
    ]
   },
   "2026-12-26-newcastle-united-v-manchester-city": {
    "comp": "Premier League",
-   "at": "2026-12-24 16:56",
+   "at": "2026-12-25 16:52",
    "home": {
     "team": "Newcastle United",
     "out": [
@@ -469,7 +477,7 @@
       "hamstring"
      ]
     ],
-    "say": "Matthias Jaissle on Burn: “If he’s able to play, that’s a big question mark.” Sven Botman is available again."
+    "say": "Matthias Jaissle says there is a big question mark over Burn. Sven Botman is available again."
    },
    "away": {
     "team": "Manchester City",
@@ -480,7 +488,7 @@
      ]
     ],
     "doubt": [],
-    "say": "Enzo Maresca says Erling Haaland is available, but will need a rest at some point."
+    "say": "Enzo Maresca on Erling Haaland: “It’s impossible for him to play all the games.” Haaland is available for this one."
    },
    "note": "Wissa’s ban takes away a forward, and Newcastle’s defence depends on late checks, while City have only one player ruled out.",
    "src": [
@@ -493,14 +501,14 @@
      "https://www.premierinjuries.com/injury-table.php"
     ],
     [
-     "Footy Profit team news, 23 December",
-     "https://footyprofit.co.uk/team-news"
+     "The False 9, Newcastle v Man City",
+     "https://thefalse9.com/2026/12/newcastle-vs-man-city-lineups-team-news-burn-kovacic-26-december.html"
     ]
    ]
   },
   "2026-12-26-tottenham-hotspur-v-bournemouth": {
    "comp": "Premier League",
-   "at": "2026-12-24 16:56",
+   "at": "2026-12-25 16:52",
    "home": {
     "team": "Tottenham Hotspur",
     "out": [
@@ -526,7 +534,7 @@
      ]
     ],
     "doubt": [],
-    "say": "Roberto De Zerbi says Tosin and Mudryk are not ready, but everyone else is available."
+    "say": "Roberto De Zerbi says Tosin and Mudryk are not ready, but the rest of his squad is available. Luca Williams-Barnett is back."
    },
    "away": {
     "team": "Bournemouth",
@@ -552,12 +560,447 @@
     [
      "Premier Injuries",
      "https://www.premierinjuries.com/injury-table.php"
+    ],
+    [
+     "The False 9, Tottenham v Bournemouth",
+     "https://thefalse9.com/2026/12/tottenham-vs-bournemouth-lineups-team-news-williams-barnett-tosin-26-december.html"
+    ]
+   ]
+  },
+  "2026-12-26-cardiff-city-v-millwall": {
+   "comp": "Championship",
+   "at": "2026-12-25 16:52",
+   "home": {
+    "team": "Cardiff City",
+    "out": [
+     [
+      "Dylan Lawlor",
+      "hamstring"
+     ],
+     [
+      "Gabriel Osho",
+      "injury"
+     ],
+     [
+      "Calum Chambers",
+      "knee"
+     ],
+     [
+      "Perry Ng",
+      "muscle"
+     ],
+     [
+      "Will Fish",
+      "muscle"
+     ]
+    ],
+    "doubt": [
+     [
+      "Joel Colwill",
+      "knock"
+     ],
+     [
+      "Rubin Colwill",
+      "muscle"
+     ]
+    ],
+    "say": "Brian Barry-Murphy is confident Joel Colwill will be fit. Lawlor is out for at least eight more weeks."
+   },
+   "away": {
+    "team": "Millwall",
+    "out": [
+     [
+      "Josh Coburn",
+      "calf"
+     ],
+     [
+      "Massimo Luongo",
+      "muscle"
+     ]
+    ],
+    "doubt": [
+     [
+      "Daniel Kelly",
+      "muscle"
+     ]
+    ],
+    "say": "Zak Sturge is over a slight thigh problem and is expected to start. Alex Neil says Coburn will be out for a while."
+   },
+   "note": "Cardiff are missing five defenders, while Millwall are without Coburn up front.",
+   "src": [
+    [
+     "Dave.Sport, Cardiff",
+     "https://dave.sport/news/cardiff-city-injury-news-millwall-boxing-day/"
+    ],
+    [
+     "LiveScore",
+     "https://livescore.com/en/news/football/england-championship/predictions/championship-predictions-all-12-matchday-23-games"
+    ],
+    [
+     "The72, Millwall",
+     "https://the72.co.uk/2026/12/25/millwall-who-alex-neil-should-start-vs-cardiff-city/"
+    ]
+   ]
+  },
+  "2026-12-26-charlton-athletic-v-southampton": {
+   "comp": "Championship",
+   "at": "2026-12-25 16:52",
+   "home": {
+    "team": "Charlton Athletic",
+    "out": [
+     [
+      "Tyler Bindon",
+      "suspended"
+     ],
+     [
+      "Danny McNamara",
+      "muscle"
+     ],
+     [
+      "Harvey Knibbs",
+      "knee"
+     ],
+     [
+      "Nathaniel Chalobah",
+      "muscle"
+     ],
+     [
+      "Will Mannion",
+      "muscle"
+     ],
+     [
+      "Robert Apter",
+      "knee"
+     ],
+     [
+      "Collins Sichenje",
+      "knee"
+     ],
+     [
+      "Zach Mitchell",
+      "knee"
+     ],
+     [
+      "Micah Mbick",
+      "injury"
+     ]
+    ],
+    "doubt": [],
+    "say": ""
+   },
+   "away": {
+    "team": "Southampton",
+    "out": [
+     [
+      "Welington",
+      "hamstring"
+     ],
+     [
+      "James Bree",
+      "knee"
+     ],
+     [
+      "Flynn Downes",
+      "foot"
+     ]
+    ],
+    "doubt": [],
+    "say": "Tonda Eckert expects Welington to miss around four weeks and Bree two to three months. Caspar Jander is back from a ban."
+   },
+   "note": "Southampton are missing two full-backs in Welington and Bree, while Bindon’s ban weakens Charlton’s defence.",
+   "src": [
+    [
+     "Premier League News Now, Southampton",
+     "https://premierleaguenewsnow.com/2026/12/24/southampton-injury-news-welington-bree-downes/"
+    ],
+    [
+     "LiveScore",
+     "https://livescore.com/en/news/football/england-championship/predictions/championship-predictions-all-12-matchday-23-games"
+    ],
+    [
+     "Dave.Sport, Charlton",
+     "https://dave.sport/news/charlton-injury-news-southampton-tyler-bindon/"
+    ]
+   ]
+  },
+  "2026-12-26-west-ham-united-v-norwich-city": {
+   "comp": "Championship",
+   "at": "2026-12-25 16:52",
+   "home": {
+    "team": "West Ham United",
+    "out": [
+     [
+      "Manor Solomon",
+      "ankle"
+     ],
+     [
+      "Jarrod Bowen",
+      "calf"
+     ],
+     [
+      "Edvin Austbø",
+      "hamstring"
+     ],
+     [
+      "Edson Álvarez",
+      "muscle"
+     ],
+     [
+      "Keiber Lamadrid",
+      "knee"
+     ]
+    ],
+    "doubt": [
+     [
+      "Kyle Walker-Peters",
+      "muscle"
+     ],
+     [
+      "Alphonse Areola",
+      "muscle"
+     ]
+    ],
+    "say": "Scott Parker says Solomon will miss this game, and that it may be too soon for Walker-Peters. Areola is back in full training. Bowen is still a few weeks away."
+   },
+   "away": {
+    "team": "Norwich City",
+    "out": [
+     [
+      "Kenny McLean",
+      "suspended"
+     ],
+     [
+      "Mathias Kvistgaarden",
+      "suspended"
+     ],
+     [
+      "Mohamed Touré",
+      "shoulder"
+     ],
+     [
+      "Anis Ben Slimane",
+      "muscle"
+     ],
+     [
+      "Ruairi McConville",
+      "hamstring"
+     ],
+     [
+      "Oscar Schwartau",
+      "hamstring"
+     ],
+     [
+      "Papa Diallo",
+      "muscle"
+     ],
+     [
+      "Ali Ahmed",
+      "ligament"
+     ],
+     [
+      "Gabe Forsyth",
+      "thigh"
+     ]
+    ],
+    "doubt": [],
+    "say": ""
+   },
+   "note": "West Ham are without Bowen and Solomon in attack, and Norwich lose both McLean and Kvistgaarden to bans.",
+   "src": [
+    [
+     "The72, West Ham",
+     "https://the72.co.uk/2026/12/24/west-ham-manor-solomon-injury-latest-pre-norwich-city/"
+    ],
+    [
+     "Premier League News Now, West Ham v Norwich",
+     "https://premierleaguenewsnow.com/2026/12/24/west-ham-vs-norwich-preview-boxing-day/"
+    ],
+    [
+     "LiveScore",
+     "https://livescore.com/en/news/football/england-championship/predictions/championship-predictions-all-12-matchday-23-games"
+    ],
+    [
+     "The72, West Ham v Norwich",
+     "https://the72.co.uk/2026/12/25/west-ham-team-news-predicted-xi-norwich-city/"
+    ]
+   ]
+  },
+  "2026-12-26-blackburn-rovers-v-birmingham-city": {
+   "comp": "Championship",
+   "at": "2026-12-25 16:52",
+   "home": {
+    "team": "Blackburn Rovers",
+    "out": [
+     [
+      "Gady Beyuku",
+      "suspended"
+     ],
+     [
+      "Mathias Jørgensen",
+      "unavailable"
+     ],
+     [
+      "Scott Wharton",
+      "unavailable"
+     ],
+     [
+      "Balázs Tóth",
+      "unavailable"
+     ],
+     [
+      "Ryan Alebiosu",
+      "unavailable"
+     ]
+    ],
+    "doubt": [
+     [
+      "Tom Atcheson",
+      "groin"
+     ],
+     [
+      "Hayden Carter",
+      "hamstring"
+     ],
+     [
+      "Lewis Miller",
+      "Achilles"
+     ],
+     [
+      "Andri Gudjohnsen",
+      "injury"
+     ],
+     [
+      "Kristi Montgomery",
+      "injury"
+     ],
+     [
+      "Ryoya Morishita",
+      "missed last game"
+     ]
+    ],
+    "say": "Damien Johnson hopes to have several players back, and is checking how Gudjohnsen and Montgomery respond to training. Sam Morsy is available after a ban."
+   },
+   "away": {
+    "team": "Birmingham City",
+    "out": [
+     [
+      "Ethan Laird",
+      "knee"
+     ],
+     [
+      "Marc Leonard",
+      "Achilles"
+     ]
+    ],
+    "doubt": [
+     [
+      "Tomoki Iwata",
+      "dead leg"
+     ]
+    ],
+    "say": "Chris Davies on Iwata: “It was just a heavy knock so it was essentially a dead leg.”"
+   },
+   "note": "Morsy’s return helps Blackburn in midfield, but Beyuku’s ban and Alebiosu’s absence leave a gap at right wing-back.",
+   "src": [
+    [
+     "The72, Blackburn",
+     "https://the72.co.uk/2026/12/25/blackburn-rovers-team-news-predicted-xi-birmingham-city/"
+    ],
+    [
+     "Dave.Sport, Blackburn",
+     "https://dave.sport/news/blackburn-team-news-birmingham-boxing-day/"
+    ],
+    [
+     "Dave.Sport, Birmingham",
+     "https://dave.sport/news/birmingham-city-injury-news-blackburn-boxing-day/"
+    ]
+   ]
+  },
+  "2026-12-26-wolverhampton-wanderers-v-swansea-city": {
+   "comp": "Championship",
+   "at": "2026-12-25 16:52",
+   "home": {
+    "team": "Wolverhampton Wanderers",
+    "out": [
+     [
+      "Nasser Djiga",
+      "ankle"
+     ],
+     [
+      "Raúl Jiménez",
+      "unavailable"
+     ],
+     [
+      "Ghislain Konan",
+      "unavailable"
+     ]
+    ],
+    "doubt": [
+     [
+      "Jordan James",
+      "fitness"
+     ],
+     [
+      "Toti Gomes",
+      "unavailable"
+     ]
+    ],
+    "say": "César Peixoto on James: “If he was available, it would be for a few minutes only.”"
+   },
+   "away": {
+    "team": "Swansea City",
+    "out": [
+     [
+      "Marko Stamenić",
+      "ankle"
+     ],
+     [
+      "Cameron Burgess",
+      "Achilles"
+     ],
+     [
+      "Jay Fulton",
+      "injury"
+     ],
+     [
+      "Gonçalo Franco",
+      "injury"
+     ],
+     [
+      "Tiago Parente",
+      "injury"
+     ],
+     [
+      "Moussa Yeo",
+      "injury"
+     ],
+     [
+      "Adam Idah",
+      "injury"
+     ]
+    ],
+    "doubt": [],
+    "say": "Freyr Alexandersson on Stamenić, who is out for six to eight weeks: “That’s a big blow for him and for us.” Joseph Opoku is ready to play."
+   },
+   "note": "Swansea travel with seven players injured, including midfielders Stamenić, Fulton and Franco, while Wolves are without Djiga in defence.",
+   "src": [
+    [
+     "Swansea Bay News",
+     "https://swanseabaynews.com/swans-stamenic-out-for-up-to-eight-weeks-as-iorpenda-gets-chance/"
+    ],
+    [
+     "Dave.Sport, Wolves",
+     "https://dave.sport/news/wolves-injury-news-swansea-boxing-day/"
+    ],
+    [
+     "Brit Brief",
+     "https://britbrief.co.uk/sports/football/wolves-v-swansea-ten-players-could-miss-boxing-day-clash.html"
     ]
    ]
   },
   "2026-12-27-coventry-city-v-chelsea": {
    "comp": "Premier League",
-   "at": "2026-12-24 16:56",
+   "at": "2026-12-25 16:52",
    "home": {
     "team": "Coventry City",
     "out": [
@@ -634,13 +1077,13 @@
     ],
     [
      "Fantasy Football Hub",
-     "https://www.fantasyfootballhub.co.uk/predicted-lineups"
+     "https://www.fantasyfootballhub.co.uk/premier-league-predicted-lineups"
     ]
    ]
   },
   "2026-12-27-manchester-united-v-nottingham-forest": {
    "comp": "Premier League",
-   "at": "2026-12-24 16:56",
+   "at": "2026-12-25 16:52",
    "home": {
     "team": "Manchester United",
     "out": [
@@ -675,7 +1118,7 @@
       "ankle"
      ]
     ],
-    "say": ""
+    "say": "Mauricio Pochettino is due to speak on Boxing Day afternoon. Martínez failed a fitness test before the last game, at Arsenal."
    },
    "away": {
     "team": "Nottingham Forest",
@@ -697,19 +1140,19 @@
      [
       "Nicolás Domínguez",
       "thigh"
-     ],
-     [
-      "Liam Delap",
-      "cramp"
      ]
     ],
-    "say": "Oliver Glasner thinks McAtee and Domínguez can be in the squad. Murillo is listed as available again after his ban."
+    "say": "Oliver Glasner on Wood: “I think Old Trafford will be too early.” McAtee and Domínguez are back in training, and Murillo has served his ban."
    },
-   "note": "United could be down to very few senior centre-backs if Martínez and De Ligt miss out, while Forest expect to have more players to pick from.",
+   "note": "United will be short of centre-backs if Martínez and De Ligt both miss out alongside Yoro, while Forest have three players close to returning or already back.",
    "src": [
     [
-     "Dave.Sport, Man Utd",
-     "https://dave.sport/news/man-utd-injury-update-martinez-de-ligt/"
+     "The False 9, Man Utd v Forest",
+     "https://thefalse9.com/2026/12/man-utd-vs-nottingham-forest-lineups-team-news-martinez-cunha-27-december.html"
+    ],
+    [
+     "Khel Now",
+     "https://khelnow.com/football/manchester-united-vs-nottingham-forest-preview-premier-league-202612"
     ],
     [
      "Premier Fantasy Tools press conferences",
@@ -727,7 +1170,7 @@
   },
   "2026-12-27-crystal-palace-v-arsenal": {
    "comp": "Premier League",
-   "at": "2026-12-24 16:56",
+   "at": "2026-12-25 16:52",
    "home": {
     "team": "Crystal Palace",
     "out": [
@@ -778,7 +1221,7 @@
       "illness"
      ]
     ],
-    "say": "Thomas Frank on Mateta: “He’s definitely out for Arsenal.” He is positive about Strand Larsen and hopes Mitchell can play."
+    "say": "Thomas Frank on Mateta: “He’s definitely out for Arsenal.” He is positive about Strand Larsen and hopes Mitchell can play. Sarr has trained two days running."
    },
    "away": {
     "team": "Arsenal",
@@ -789,7 +1232,7 @@
      ]
     ],
     "doubt": [],
-    "say": "Mikel Arteta on Saka: “we’re not going to rush him back.”"
+    "say": "Mikel Arteta says Saka will not be rushed back."
    },
    "note": "Palace lose their main striker in Mateta and could have no recognised left-back if Mitchell joins Chilwell on the sidelines, while Saka is Arsenal’s only listed absentee.",
    "src": [
@@ -808,949 +1251,104 @@
     [
      "Premier Injuries",
      "https://www.premierinjuries.com/injury-table.php"
-    ]
-   ]
-  },
-  "2026-12-26-bolton-wanderers-v-burnley": {
-   "comp": "Championship",
-   "at": "2026-12-24 16:56",
-   "home": {
-    "team": "Bolton Wanderers",
-    "out": [
-     [
-      "Gaizka Larrazabal",
-      "suspended"
-     ],
-     [
-      "Akin Famewo",
-      "calf"
-     ],
-     [
-      "John McAtee",
-      "knee"
-     ]
-    ],
-    "doubt": [
-     [
-      "Sam Dalby",
-      "calf"
-     ]
-    ],
-    "say": ""
-   },
-   "away": {
-    "team": "Burnley",
-    "out": [
-     [
-      "Reo Hatate",
-      "hamstring"
-     ],
-     [
-      "Kyle Walker",
-      "muscle"
-     ],
-     [
-      "Hannibal Mejbri",
-      "hamstring"
-     ],
-     [
-      "Jacob Bruun Larsen",
-      "muscle"
-     ],
-     [
-      "Michael Obafemi",
-      "injury"
-     ],
-     [
-      "Mike Trésor",
-      "muscle"
-     ],
-     [
-      "Jordan Beyer",
-      "hamstring"
-     ],
-     [
-      "Ashley Barnes",
-      "muscle"
-     ]
-    ],
-    "doubt": [
-     [
-      "Hjalmar Ekdal",
-      "muscle"
-     ],
-     [
-      "Zeki Amdouni",
-      "knock"
-     ]
-    ],
-    "say": "Fabio Celestini on Hatate: “He has an injury in the hamstring. And it’s for many weeks.”"
-   },
-   "note": "Hatate’s injury adds to a long Burnley list, while Bolton have lost Famewo as well as the banned Larrazabal.",
-   "src": [
-    [
-     "Dave.Sport, Bolton v Burnley",
-     "https://dave.sport/news/bolton-vs-burnley-injury-news/"
     ],
     [
-     "LiveScore",
-     "https://livescore.com/en/news/football/england-championship/predictions/championship-predictions-all-12-matchday-23-games"
-    ],
-    [
-     "Footy Profit team news, 23 December",
-     "https://footyprofit.co.uk/team-news"
-    ]
-   ]
-  },
-  "2026-12-26-sheffield-united-v-middlesbrough": {
-   "comp": "Championship",
-   "at": "2026-12-24 16:56",
-   "home": {
-    "team": "Sheffield United",
-    "out": [
-     [
-      "Tahith Chong",
-      "muscle"
-     ],
-     [
-      "Ryan One",
-      "hamstring"
-     ],
-     [
-      "Matt Doherty",
-      "muscle"
-     ],
-     [
-      "Femi Seriki",
-      "knee"
-     ]
-    ],
-    "doubt": [],
-    "say": "Chris Wilder says Oliver Arblaster is available again, but Chong will not be back until the new year."
-   },
-   "away": {
-    "team": "Middlesbrough",
-    "out": [
-     [
-      "Will Lankshear",
-      "hamstring"
-     ],
-     [
-      "Connor Barron",
-      "muscle"
-     ],
-     [
-      "Myles Peart-Harris",
-      "muscle"
-     ],
-     [
-      "Rokas Pukštas",
-      "hamstring"
-     ]
-    ],
-    "doubt": [
-     [
-      "Tommy Conway",
-      "knock"
-     ],
-     [
-      "Riley McGree",
-      "foot"
-     ],
-     [
-      "Callum Brittain",
-      "knock"
-     ],
-     [
-      "Alfie Jones",
-      "calf"
-     ]
-    ],
-    "say": "Kim Hellberg hopes Brittain will be able to play."
-   },
-   "note": "Arblaster’s return helps United in midfield, while Middlesbrough are without Lankshear and waiting on fellow forward Conway.",
-   "src": [
-    [
-     "Dave.Sport, Sheffield United v Middlesbrough",
-     "https://dave.sport/news/sheffield-united-vs-middlesbrough-injury-news/"
-    ],
-    [
-     "LiveScore",
-     "https://livescore.com/en/news/football/england-championship/predictions/championship-predictions-all-12-matchday-23-games"
-    ],
-    [
-     "Footy Profit team news, 23 December",
-     "https://footyprofit.co.uk/team-news"
-    ]
-   ]
-  },
-  "2026-12-26-cardiff-city-v-millwall": {
-   "comp": "Championship",
-   "at": "2026-12-24 16:56",
-   "home": {
-    "team": "Cardiff City",
-    "out": [
-     [
-      "Dylan Lawlor",
-      "hamstring"
-     ],
-     [
-      "Gabriel Osho",
-      "injury"
-     ],
-     [
-      "Calum Chambers",
-      "knee"
-     ],
-     [
-      "Perry Ng",
-      "muscle"
-     ],
-     [
-      "Will Fish",
-      "muscle"
-     ]
-    ],
-    "doubt": [
-     [
-      "Joel Colwill",
-      "knock"
-     ],
-     [
-      "Rubin Colwill",
-      "muscle"
-     ]
-    ],
-    "say": "Brian Barry-Murphy is confident Joel Colwill will be fit. Lawlor is out for at least eight more weeks."
-   },
-   "away": {
-    "team": "Millwall",
-    "out": [
-     [
-      "Josh Coburn",
-      "calf"
-     ],
-     [
-      "Massimo Luongo",
-      "muscle"
-     ]
-    ],
-    "doubt": [
-     [
-      "Daniel Kelly",
-      "muscle"
-     ],
-     [
-      "Zak Sturge",
-      "thigh"
-     ]
-    ],
-    "say": "Alex Neil says Sturge could be in contention, but Coburn will be out for a while."
-   },
-   "note": "Cardiff are missing five defenders, while Millwall are without Coburn up front.",
-   "src": [
-    [
-     "Dave.Sport, Cardiff",
-     "https://dave.sport/news/cardiff-city-injury-news-millwall-boxing-day/"
-    ],
-    [
-     "LiveScore",
-     "https://livescore.com/en/news/football/england-championship/predictions/championship-predictions-all-12-matchday-23-games"
-    ],
-    [
-     "Footy Profit team news, 23 December",
-     "https://footyprofit.co.uk/team-news"
-    ]
-   ]
-  },
-  "2026-12-26-charlton-athletic-v-southampton": {
-   "comp": "Championship",
-   "at": "2026-12-24 16:56",
-   "home": {
-    "team": "Charlton Athletic",
-    "out": [
-     [
-      "Tyler Bindon",
-      "suspended"
-     ],
-     [
-      "Danny McNamara",
-      "muscle"
-     ],
-     [
-      "Harvey Knibbs",
-      "knee"
-     ],
-     [
-      "Nathaniel Chalobah",
-      "muscle"
-     ],
-     [
-      "Will Mannion",
-      "muscle"
-     ],
-     [
-      "Robert Apter",
-      "knee"
-     ],
-     [
-      "Collins Sichenje",
-      "knee"
-     ]
-    ],
-    "doubt": [],
-    "say": ""
-   },
-   "away": {
-    "team": "Southampton",
-    "out": [
-     [
-      "Welington",
-      "hamstring"
-     ],
-     [
-      "James Bree",
-      "knee"
-     ],
-     [
-      "Flynn Downes",
-      "foot"
-     ]
-    ],
-    "doubt": [],
-    "say": "Tonda Eckert expects Welington to miss around four weeks and Bree two to three months. Caspar Jander is back from a ban."
-   },
-   "note": "Southampton are missing two full-backs in Welington and Bree, while Bindon’s ban weakens Charlton’s defence.",
-   "src": [
-    [
-     "Premier League News Now, Southampton",
-     "https://premierleaguenewsnow.com/2026/12/24/southampton-injury-news-welington-bree-downes/"
-    ],
-    [
-     "LiveScore",
-     "https://livescore.com/en/news/football/england-championship/predictions/championship-predictions-all-12-matchday-23-games"
-    ],
-    [
-     "Footy Profit team news, 23 December",
-     "https://footyprofit.co.uk/team-news"
-    ]
-   ]
-  },
-  "2026-12-26-lincoln-city-v-west-bromwich-albion": {
-   "comp": "Championship",
-   "at": "2026-12-24 16:56",
-   "home": {
-    "team": "Lincoln City",
-    "out": [
-     [
-      "Conor McGrandles",
-      "muscle"
-     ],
-     [
-      "Tendayi Darikwa",
-      "knee"
-     ],
-     [
-      "Deji Elerewe",
-      "injury"
-     ]
-    ],
-    "doubt": [],
-    "say": ""
-   },
-   "away": {
-    "team": "West Bromwich Albion",
-    "out": [
-     [
-      "Conor Townsend",
-      "ankle"
-     ],
-     [
-      "Toby Collyer",
-      "hamstring"
-     ],
-     [
-      "Brayann Pereira",
-      "hamstring"
-     ],
-     [
-      "Ousmane Diakité",
-      "calf"
-     ],
-     [
-      "Nolan Galves",
-      "knee"
-     ]
-    ],
-    "doubt": [
-     [
-      "Isaac Price",
-      "injury"
-     ]
-    ],
-    "say": "James Morrison rates Price about 50-50, and he will have a late fitness check."
-   },
-   "note": "Price would be a boost for West Brom after a month out, but Townsend’s absence leaves a gap at left-back.",
-   "src": [
-    [
-     "Dave.Sport, West Brom",
-     "https://dave.sport/news/west-brom-injury-news-lincoln-boxing-day/"
-    ],
-    [
-     "LiveScore",
-     "https://livescore.com/en/news/football/england-championship/predictions/championship-predictions-all-12-matchday-23-games"
-    ],
-    [
-     "Footy Profit team news, 23 December",
-     "https://footyprofit.co.uk/team-news"
-    ]
-   ]
-  },
-  "2026-12-26-portsmouth-v-watford": {
-   "comp": "Championship",
-   "at": "2026-12-24 16:56",
-   "home": {
-    "team": "Portsmouth",
-    "out": [
-     [
-      "Josh Murphy",
-      "hamstring"
-     ],
-     [
-      "Colby Bishop",
-      "knee"
-     ],
-     [
-      "Thomas Waddingham",
-      "collarbone"
-     ],
-     [
-      "Jayden Meghoma",
-      "ankle"
-     ],
-     [
-      "Marko Milovanović",
-      "muscle"
-     ],
-     [
-      "Connor Ogilvie",
-      "muscle"
-     ],
-     [
-      "Luke Brooke-Smith",
-      "ankle"
-     ],
-     [
-      "Márk Kosznovszky",
-      "knee"
-     ]
-    ],
-    "doubt": [
-     [
-      "Conor Shaughnessy",
-      "calf"
-     ],
-     [
-      "Keshi Anderson",
-      "hamstring"
-     ]
-    ],
-    "say": "John Mousinho wants Shaughnessy to get through a full week of training before deciding."
-   },
-   "away": {
-    "team": "Watford",
-    "out": [
-     [
-      "Jordan Zemura",
-      "hamstring"
-     ],
-     [
-      "Marc Bola",
-      "ankle"
-     ],
-     [
-      "Soumaïla Coulibaly",
-      "muscle"
-     ],
-     [
-      "Jeremy Ngakia",
-      "muscle"
-     ],
-     [
-      "Krépin Diatta",
-      "muscle"
-     ],
-     [
-      "Nikoloz Chikovani",
-      "muscle"
-     ]
-    ],
-    "doubt": [
-     [
-      "Othmane Maamma",
-      "back"
-     ],
-     [
-      "Luca Kjerrumgaard",
-      "ankle"
-     ]
-    ],
-    "say": ""
-   },
-   "note": "Portsmouth are short of forwards without Bishop and Waddingham, and Watford have several defenders out.",
-   "src": [
-    [
-     "Dave.Sport, Portsmouth",
-     "https://dave.sport/news/portsmouth-injury-news-watford-boxing-day/"
-    ],
-    [
-     "LiveScore",
-     "https://livescore.com/en/news/football/england-championship/predictions/championship-predictions-all-12-matchday-23-games"
-    ],
-    [
-     "Footy Profit team news, 23 December",
-     "https://footyprofit.co.uk/team-news"
-    ]
-   ]
-  },
-  "2026-12-26-preston-north-end-v-derby-county": {
-   "comp": "Championship",
-   "at": "2026-12-24 16:56",
-   "home": {
-    "team": "Preston North End",
-    "out": [
-     [
-      "Andrija Vukčević",
-      "groin"
-     ],
-     [
-      "Harry Clarke",
-      "muscle"
-     ],
-     [
-      "Liam Lindsay",
-      "concussion"
-     ],
-     [
-      "Pol Valentín",
-      "muscle"
-     ],
-     [
-      "Liam Gibbs",
-      "thigh"
-     ],
-     [
-      "Johnny Kenny",
-      "hamstring"
-     ],
-     [
-      "Callum Lang",
-      "muscle"
-     ],
-     [
-      "Jusef Erabi",
-      "muscle"
-     ]
-    ],
-    "doubt": [
-     [
-      "Ali McCann",
-      "hamstring"
-     ]
-    ],
-    "say": ""
-   },
-   "away": {
-    "team": "Derby County",
-    "out": [
-     [
-      "David Ozoh",
-      "knee"
-     ],
-     [
-      "Patrick Agyemang",
-      "injury"
-     ],
-     [
-      "Henrik Meister",
-      "shoulder"
-     ],
-     [
-      "Sondre Langås",
-      "groin"
-     ],
-     [
-      "Charlie Taylor",
-      "hamstring"
-     ],
-     [
-      "Craig Forsyth",
-      "knee"
-     ],
-     [
-      "Derry Murkin",
-      "hamstring"
-     ]
-    ],
-    "doubt": [
-     [
-      "Matt Clarke",
-      "strain"
-     ]
-    ],
-    "say": "John Eustace says Clarke’s problem is not as bad as first feared."
-   },
-   "note": "Preston have eight players out, with McCann at best a substitute, and Derby are waiting on Clarke in defence.",
-   "src": [
-    [
-     "Dave.Sport, Preston",
-     "https://dave.sport/news/preston-injury-news-derby-boxing-day/"
-    ],
-    [
-     "LiveScore",
-     "https://livescore.com/en/news/football/england-championship/predictions/championship-predictions-all-12-matchday-23-games"
-    ],
-    [
-     "Footy Profit team news, 23 December",
-     "https://footyprofit.co.uk/team-news"
-    ]
-   ]
-  },
-  "2026-12-26-queens-park-rangers-v-bristol-city": {
-   "comp": "Championship",
-   "at": "2026-12-24 16:56",
-   "home": {
-    "team": "Queens Park Rangers",
-    "out": [
-     [
-      "Jimmy Dunne",
-      "ankle"
-     ],
-     [
-      "Jake Clarke-Salter",
-      "muscle"
-     ],
-     [
-      "Dennis Cirkin",
-      "muscle"
-     ],
-     [
-      "Alfie Lloyd",
-      "muscle"
-     ],
-     [
-      "Amadou Mbengue",
-      "knee"
-     ]
-    ],
-    "doubt": [
-     [
-      "Kwame Poku",
-      "muscle"
-     ]
-    ],
-    "say": ""
-   },
-   "away": {
-    "team": "Bristol City",
-    "out": [
-     [
-      "Scott Twine",
-      "hamstring"
-     ],
-     [
-      "Lorent Tolaj",
-      "muscle"
-     ]
-    ],
-    "doubt": [
-     [
-      "Luke McNally",
-      "knee"
-     ]
-    ],
-    "say": "Louis Carey says Twine will miss four to six weeks. McNally is back in full training."
-   },
-   "note": "QPR are short of defenders, while Bristol City must replace Twine’s creativity.",
-   "src": [
-    [
-     "Dave.Sport, QPR",
-     "https://dave.sport/news/qpr-injury-news-bristol-city-boxing-day/"
-    ],
-    [
-     "Bristol City",
-     "https://www.bcfc.co.uk/city-men-news/preview-qpr-a-2/"
-    ],
-    [
-     "LiveScore",
-     "https://livescore.com/en/news/football/england-championship/predictions/championship-predictions-all-12-matchday-23-games"
-    ],
-    [
-     "Footy Profit team news, 23 December",
-     "https://footyprofit.co.uk/team-news"
-    ]
-   ]
-  },
-  "2026-12-26-stoke-city-v-wrexham": {
-   "comp": "Championship",
-   "at": "2026-12-24 16:56",
-   "home": {
-    "team": "Stoke City",
-    "out": [
-     [
-      "Lamine Cissé",
-      "muscle"
-     ],
-     [
-      "Eric Bocat",
-      "injury"
-     ],
-     [
-      "Djibril Soumaré",
-      "muscle"
-     ],
-     [
-      "Ato Ampah",
-      "knee"
-     ]
-    ],
-    "doubt": [
-     [
-      "Svante Ingelsson",
-      "injury"
-     ]
-    ],
-    "say": ""
-   },
-   "away": {
-    "team": "Wrexham",
-    "out": [
-     [
-      "Ben Sheaf",
-      "hamstring"
-     ],
-     [
-      "Josh Windass",
-      "ankle"
-     ],
-     [
-      "Callum O’Hare",
-      "ankle"
-     ],
-     [
-      "Sam Smith",
-      "knee"
-     ],
-     [
-      "Sebastian Revan",
-      "hamstring"
-     ]
-    ],
-    "doubt": [
-     [
-      "Ollie Rathbone",
-      "leg"
-     ],
-     [
-      "Zak Vyner",
-      "groin"
-     ]
-    ],
-    "say": ""
-   },
-   "note": "Wrexham lose Sheaf from midfield, although Rathbone could return there.",
-   "src": [
-    [
-     "Dave.Sport, Wrexham",
-     "https://dave.sport/news/wrexham-injury-news-stoke-boxing-day/"
-    ],
-    [
-     "LiveScore",
-     "https://livescore.com/en/news/football/england-championship/predictions/championship-predictions-all-12-matchday-23-games"
-    ],
-    [
-     "Footy Profit team news, 23 December",
-     "https://footyprofit.co.uk/team-news"
-    ]
-   ]
-  },
-  "2026-12-26-west-ham-united-v-norwich-city": {
-   "comp": "Championship",
-   "at": "2026-12-24 16:56",
-   "home": {
-    "team": "West Ham United",
-    "out": [
-     [
-      "Manor Solomon",
-      "ankle"
-     ],
-     [
-      "Jarrod Bowen",
-      "calf"
-     ],
-     [
-      "Edvin Austbø",
-      "hamstring"
-     ],
-     [
-      "Edson Álvarez",
-      "muscle"
-     ],
-     [
-      "Keiber Lamadrid",
-      "knee"
-     ]
-    ],
-    "doubt": [
-     [
-      "Kyle Walker-Peters",
-      "muscle"
-     ],
-     [
-      "Alphonse Areola",
-      "muscle"
-     ]
-    ],
-    "say": "Scott Parker: “Manor will miss the game at the weekend.” He thinks it may be too soon for Walker-Peters."
-   },
-   "away": {
-    "team": "Norwich City",
-    "out": [
-     [
-      "Kenny McLean",
-      "suspended"
-     ],
-     [
-      "Mathias Kvistgaarden",
-      "suspended"
-     ],
-     [
-      "Mohamed Touré",
-      "shoulder"
-     ],
-     [
-      "Anis Ben Slimane",
-      "muscle"
-     ],
-     [
-      "Ruairi McConville",
-      "hamstring"
-     ],
-     [
-      "Oscar Schwartau",
-      "hamstring"
-     ],
-     [
-      "Papa Diallo",
-      "muscle"
-     ],
-     [
-      "Ali Ahmed",
-      "ligament"
-     ],
-     [
-      "Gabe Forsyth",
-      "thigh"
-     ]
-    ],
-    "doubt": [],
-    "say": ""
-   },
-   "note": "West Ham are without Bowen and Solomon in attack, and Norwich lose both McLean and Kvistgaarden to bans.",
-   "src": [
-    [
-     "The72, West Ham",
-     "https://the72.co.uk/2026/12/24/west-ham-manor-solomon-injury-latest-pre-norwich-city/"
-    ],
-    [
-     "Premier League News Now, West Ham v Norwich",
-     "https://premierleaguenewsnow.com/2026/12/24/west-ham-vs-norwich-preview-boxing-day/"
-    ],
-    [
-     "LiveScore",
-     "https://livescore.com/en/news/football/england-championship/predictions/championship-predictions-all-12-matchday-23-games"
-    ],
-    [
-     "Footy Profit team news, 23 December",
-     "https://footyprofit.co.uk/team-news"
+     "Dave.Sport, Crystal Palace",
+     "https://dave.sport/news/crystal-palace-injury-update-mateta/"
     ]
    ]
   }
  },
  "articles": [
   {
-   "slug": "premier-league-sunday-team-news-27-december-2026",
-   "title": "Premier League Sunday team news: who is out on 27 December",
-   "desc": "Mateta and Saka miss Palace v Arsenal, Chelsea have two attackers back, and Man Utd wait on three players. Team news for Sunday’s three games.",
-   "at": "2026-12-24 16:56",
+   "slug": "boxing-day-premier-league-team-news-bans-2026",
+   "title": "Boxing Day Premier League team news: who is out on 26 December",
+   "desc": "Eight players are banned for the seven Premier League games on Boxing Day. See who is injured, who is close and which late checks matter.",
+   "at": "2026-12-25 16:52",
    "body": [
     [
      "p",
-     "Crystal Palace will be without striker Jean-Philippe Mateta when Arsenal visit on Sunday. Manager Thomas Frank says a hamstring injury will keep him out for some weeks. Arsenal have their own big absentee, because Bukayo Saka is not ready either."
+     "Eight players are suspended for the Premier League games on Boxing Day, and six of the seven matches are affected. Brentford have to change their goalkeeper. Aston Villa and Leeds each lose a midfielder. Liverpool are missing a centre-back when they may need one most."
     ],
     [
      "p",
-     "Three Premier League games are being played on Sunday 27 December, the day after the Boxing Day matches. Here is who is out, who is close and what it means for each side. All kick-off times are UK time."
+     "Here is the main team news for each game on Saturday 26 December, in kick-off order. All times are UK time."
     ],
     [
      "h",
-     "Coventry City v Chelsea, 2pm"
+     "Aston Villa v Leeds United, 12.30pm"
     ],
     [
      "p",
-     "Chelsea have two attackers back in the picture. Cole Palmer is available, and João Pedro could start. Xabi Alonso expects to decide on João Pedro on Saturday."
-    ],
-    [
-     "p",
-     "The defence is the problem. Levi Colwill is banned after five yellow cards. Reece James has a knee injury and Jorrel Hato has a back problem. Aarón Anselmino is out too, as is forward Emmanuel Emegha."
-    ],
-    [
-     "p",
-     "Coventry are short up front. Haji Wright has a thigh injury and Taiwo Awoniyi is out with a foot problem. Midfielder Josh Eccles is also missing. Jack Rudoni has a shoulder injury, and Frank Lampard says he is still being kept away from most contact work."
+     "João Gomes is banned after his red card at Chelsea. Leeds captain Ethan Ampadu has five yellow cards, so he misses out too. Leeds may also have to cope without Gabriel Gudmundsson and Anton Stach, who are both rated very doubtful. Noah Okafor has trained with the group again after a groin injury."
     ],
     [
      "m",
-     "2026-12-27-coventry-city-v-chelsea"
+     "2026-12-26-aston-villa-v-leeds-united"
     ],
     [
      "h",
-     "Manchester United v Nottingham Forest, 4.30pm"
+     "The four 3pm games"
     ],
     [
      "p",
-     "United had not given a new injury update when we checked on Christmas Eve, so three players remain in doubt. Lisandro Martínez has missed the last four games. Matthijs de Ligt sat out the games against Palace and Arsenal. Bryan Mbeumo was seen limping after the 3-2 defeat at Arsenal."
-    ],
-    [
-     "p",
-     "Leny Yoro is definitely out, so the centre of defence is the area to watch. Benjamin Šeško, Carlos Baleba and Manuel Ugarte are missing as well."
-    ],
-    [
-     "p",
-     "Forest’s news is better. Murillo is listed as available again after a ban. Oliver Glasner thinks James McAtee and Nicolás Domínguez can be in the squad after thigh injuries. Chris Wood and Nicolò Savona are still out."
+     "Everton are without James Garner, who is serving a one-match ban, and Hayden Hackney has a knock. Sunderland have bigger gaps. Granit Xhaka and Brian Brobbey are both out, and six more players need checking."
     ],
     [
      "m",
-     "2026-12-27-manchester-united-v-nottingham-forest"
+     "2026-12-26-everton-v-sunderland"
+    ],
+    [
+     "p",
+     "Fulham lose two players to bans, Antonee Robinson and Shea Charles. Robinson plays at left-back, and Ryan Sessegnon, who can cover there, is injured. Brighton are still without Lewis Dunk and Kaoru Mitoma."
+    ],
+    [
+     "m",
+     "2026-12-26-fulham-v-brighton-hove-albion"
+    ],
+    [
+     "p",
+     "Brentford goalkeeper Caoimhín Kelleher is banned after a red card. Defenders Nathan Collins, Aaron Hickey and Rico Henry are injured, so his stand-in will not have the usual back line. Ipswich are checking on Leif Davis and Jaden Philogene after illness."
+    ],
+    [
+     "m",
+     "2026-12-26-ipswich-town-v-brentford"
+    ],
+    [
+     "p",
+     "Tottenham v Bournemouth is the only game with nobody banned. Spurs are missing Xavi Simons, Wilson Odobert, Sávio, Mykhailo Mudryk and Tosin Adarabioyo. Bournemouth have just two players ruled out, and Alex Scott is fit after a head knock."
+    ],
+    [
+     "m",
+     "2026-12-26-tottenham-hotspur-v-bournemouth"
     ],
     [
      "h",
-     "Crystal Palace v Arsenal, 7pm"
+     "Hull City v Liverpool, 5.30pm"
     ],
     [
      "p",
-     "Mateta is not Palace’s only loss. Ben Chilwell has a minor calf injury and will miss the game. That matters more because Tyrick Mitchell, the other left-back, is only a possibility with a knee problem."
+     "Virgil van Dijk is the big question. He has a knee problem and had not trained when Andoni Iraola spoke on Wednesday, though he was not ruled out. Ronald Araújo is suspended, so Liverpool could be missing two centre-backs. Illness has gone through the squad as well."
     ],
     [
      "p",
-     "Jørgen Strand Larsen is the likeliest stand-in for Mateta. He has had an ankle knock, but Frank is positive about him. Reports differ on Ismaïla Sarr, who has been running again after a groin injury, so we have him down as a doubt."
-    ],
-    [
-     "p",
-     "Saka has been out since October with a thigh injury, and Mikel Arteta says he will not be rushed. He is the only Arsenal player on the injury lists we checked."
+     "Hull have seven players out, including captain Lewie Coyle and striker Oli McBurnie. Left-back Ryan Giles is a doubt."
     ],
     [
      "m",
-     "2026-12-27-crystal-palace-v-arsenal"
+     "2026-12-26-hull-city-v-liverpool"
+    ],
+    [
+     "h",
+     "Newcastle United v Manchester City, 8pm"
+    ],
+    [
+     "p",
+     "Yoane Wissa misses out for Newcastle after his fifth yellow card. Dan Burn has an ankle injury and is a doubt, but Sven Botman is available. City have only Mateo Kovačić ruled out. Erling Haaland is fit, though Enzo Maresca says he cannot play every game."
+    ],
+    [
+     "m",
+     "2026-12-26-newcastle-united-v-manchester-city"
     ],
     [
      "h",
@@ -1758,7 +1356,7 @@
     ],
     [
      "p",
-     "Line-ups are usually confirmed 75 minutes before kick-off. The names to look for first are João Pedro at Coventry, Martínez and De Ligt at Old Trafford, and Mitchell and Strand Larsen at Selhurst Park."
+     "Line-ups are usually confirmed 75 minutes before kick-off. The names to look for first are Stach and Gudmundsson at Villa Park, Van Dijk at Hull and Burn at St James’ Park."
     ]
    ],
    "src": [
@@ -1767,24 +1365,36 @@
      "https://www.premierfantasytools.com/premier-league-press-conferences/"
     ],
     [
-     "Now Arsenal",
-     "https://www.nowarsenal.com/latest-news/arsenal-handed-fresh-boost-as-crystal-palace-confirm-double-injury-blow/"
-    ],
-    [
-     "Football London via AOL",
-     "https://www.aol.co.uk/articles/arsenal-handed-huge-seven-player-095042000.html"
-    ],
-    [
-     "Dave.Sport, Man Utd",
-     "https://dave.sport/news/man-utd-injury-update-martinez-de-ligt/"
-    ],
-    [
      "Premier Injuries",
      "https://www.premierinjuries.com/injury-table.php"
     ],
     [
      "Squawka injury tracker",
      "https://www.squawka.com/us/epl-premier-league/premier-league-injuries-and-suspensions/"
+    ],
+    [
+     "The False 9, Boxing Day fixtures",
+     "https://thefalse9.com/2026/12/boxing-day-fixtures-2026-premier-league-tv-times-bans.html"
+    ],
+    [
+     "The False 9, Leeds",
+     "https://thefalse9.com/2026/12/leeds-news-today-25-december-2026.html"
+    ],
+    [
+     "The False 9, Everton v Sunderland",
+     "https://thefalse9.com/2026/12/everton-vs-sunderland-lineups-team-news-garner-xhaka-26-december.html"
+    ],
+    [
+     "The False 9, Newcastle v Man City",
+     "https://thefalse9.com/2026/12/newcastle-vs-man-city-lineups-team-news-burn-kovacic-26-december.html"
+    ],
+    [
+     "The False 9, Tottenham v Bournemouth",
+     "https://thefalse9.com/2026/12/tottenham-vs-bournemouth-lineups-team-news-williams-barnett-tosin-26-december.html"
+    ],
+    [
+     "Roundtable Sports via Yahoo, Hull v Liverpool",
+     "https://sports.yahoo.com/soccer/articles/hull-city-v-liverpool-predicted-110046035.html"
     ]
    ]
   }
