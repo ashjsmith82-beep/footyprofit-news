@@ -4,6 +4,10 @@
   "/about": {
    "title": "About Footy Profit: How Our Football Tips Work",
    "desc": "Who runs Footy Profit, where our football stats come from, how we work out each tip's chance, and why we publish every result, won or lost."
+  },
+  "/scottish-premiership-predictions": {
+   "title": "Scottish Premiership Predictions, Tips & Stats This Week",
+   "desc": "Scottish Premiership predictions for the next round: win, draw and goals chances for every match, plus corners, cards and form, updated every day."
   }
  },
  "hide": []
