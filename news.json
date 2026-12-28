@@ -396,7 +396,7 @@
   },
   "2026-12-30-fulham-v-arsenal": {
    "comp": "Premier League",
-   "at": "2026-12-28 11:33",
+   "at": "2026-12-28 11:34",
    "home": {
     "team": "Fulham",
     "out": [
@@ -431,6 +431,10 @@
      [
       "Kepa Arrizabalaga",
       "unavailable"
+     ],
+     [
+      "Myles Lewis-Skelly",
+      "back"
      ]
     ],
     "say": "Mikel Arteta says Saka is ahead of schedule, but he must be checked in training first."
@@ -448,6 +452,10 @@
     [
      "Squawka injury tracker",
      "https://www.squawka.com/us/epl-premier-league/premier-league-injuries-and-suspensions/"
+    ],
+    [
+     "Sports Mole, Myles Lewis-Skelly",
+     "https://www.sportsmole.co.uk/football/arsenal/injury-news/news/injury-latest-reason-for-arsenal-stars-absence-revealed-as-timeline-assessed_611915.html"
     ]
    ]
   },
@@ -1083,7 +1091,7 @@
   },
   "2026-12-29-middlesbrough-v-bolton-wanderers": {
    "comp": "Championship",
-   "at": "2026-12-28 11:33",
+   "at": "2026-12-28 11:34",
    "home": {
     "team": "Middlesbrough",
     "out": [
@@ -1104,8 +1112,13 @@
       "hamstring"
      ]
     ],
-    "doubt": [],
-    "say": ""
+    "doubt": [
+     [
+      "Riley McGree",
+      "fitness"
+     ]
+    ],
+    "say": "Kim Hellberg on when McGree will be ready: “I have no clue if it’s tomorrow.”"
    },
    "away": {
     "team": "Bolton Wanderers",
@@ -1140,6 +1153,10 @@
     [
      "Fan Banter injury news",
      "https://fanbanter.co.uk/football-injury-and-suspension-news-25-december-2026"
+    ],
+    [
+     "The72, Riley McGree",
+     "https://the72.co.uk/2026/12/28/middlesbrough-riley-mcgree-injury-update-pre-bolton-wanderers/"
     ]
    ]
   },
