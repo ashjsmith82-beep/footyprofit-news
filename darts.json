@@ -1,0 +1,1685 @@
+{
+ "players": {
+  "ptoversinsoutar": {
+   "n": "1pt over 13.5 180s in Soutar",
+   "avg": 93.17,
+   "m180": 0.29,
+   "co": 36.07
+  },
+  "springeratbestprice": {
+   "n": "Springer at 11/10 (Best Price)",
+   "avg": 92.23,
+   "m180": 0.25,
+   "co": 38.53
+  },
+  "archieself": {
+   "n": "Archie Self",
+   "avg": 88.18,
+   "m180": 0.23,
+   "co": 35.68,
+   "form": [
+    88.31,
+    96.0
+   ]
+  },
+  "andrewgilding": {
+   "n": "Andrew Gilding",
+   "avg": 92.57,
+   "m180": 0.24,
+   "co": 39.24,
+   "form": [
+    96.58,
+    92.6
+   ]
+  },
+  "justinhood": {
+   "n": "Justin Hood",
+   "avg": 94.23,
+   "m180": 0.29,
+   "co": 38.58,
+   "form": [
+    93.6,
+    97.18
+   ]
+  },
+  "garyanderson": {
+   "n": "Gary Anderson",
+   "avg": 97.88,
+   "m180": 0.35,
+   "co": 40.25,
+   "form": [
+    93.94,
+    98.18
+   ]
+  },
+  "rosssmith": {
+   "n": "Ross Smith",
+   "avg": 96.05,
+   "m180": 0.34,
+   "co": 41.65,
+   "form": [
+    99.47,
+    102.0
+   ]
+  },
+  "nielszonneveld": {
+   "n": "Niels Zonneveld",
+   "avg": 94.15,
+   "m180": 0.34,
+   "co": 38.33,
+   "form": [
+    97.73,
+    88.24
+   ]
+  },
+  "lukehumphries": {
+   "n": "Luke Humphries",
+   "avg": 99.77,
+   "m180": 0.34,
+   "co": 40.82,
+   "form": [
+    96.76,
+    98.58
+   ]
+  },
+  "ritchieedhouse": {
+   "n": "Ritchie Edhouse",
+   "avg": 91.57,
+   "m180": 0.21,
+   "co": 38.25,
+   "form": [
+    92.25,
+    95.48
+   ]
+  },
+  "gianvanveen": {
+   "n": "Gian van Veen",
+   "avg": 95.34,
+   "m180": 0.26,
+   "co": 41.83,
+   "form": [
+    100.95,
+    103.64
+   ]
+  },
+  "darylgurney": {
+   "n": "Daryl Gurney",
+   "avg": 91.65,
+   "m180": 0.2,
+   "co": 38.99,
+   "form": [
+    88.41,
+    96.4
+   ]
+  },
+  "ptoversinlittler": {
+   "n": "1pt over 16.5 180s in Littler",
+   "avg": 93.95,
+   "m180": 0.29,
+   "co": 37.52
+  },
+  "williamsatbestprice": {
+   "n": "Williams at 13/10 (Best Price)",
+   "avg": 94.46,
+   "m180": 0.22,
+   "co": 38.6
+  },
+  "beaugreaves": {
+   "n": "Beau Greaves",
+   "avg": 91.45,
+   "m180": 0.31,
+   "co": 39.91,
+   "form": [
+    94.81,
+    97.88,
+    98.97
+   ]
+  },
+  "jackdrayton": {
+   "n": "Jack Drayton",
+   "avg": 87.6,
+   "m180": 0.21,
+   "co": 36.03,
+   "form": [
+    89.84,
+    99.12,
+    95.86
+   ]
+  },
+  "lukelittler": {
+   "n": "Luke Littler",
+   "avg": 101.11,
+   "m180": 0.44,
+   "co": 42.15,
+   "form": [
+    102.1,
+    96.09,
+    102.13
+   ]
+  },
+  "scottwilliams": {
+   "n": "Scott Williams",
+   "avg": 90.89,
+   "m180": 0.27,
+   "co": 37.55,
+   "form": [
+    93.59,
+    93.85,
+    99.2
+   ]
+  },
+  "ptoversingawlas": {
+   "n": "1pt over 12.5 180s in Gawlas",
+   "avg": 88.32,
+   "m180": 0.29,
+   "co": 34.41
+  },
+  "wattimenaatevensbestprice": {
+   "n": "Wattimena at evens (Best Price)",
+   "avg": 94.06,
+   "m180": 0.27,
+   "co": 38.92
+  },
+  "cordekker": {
+   "n": "Cor Dekker",
+   "avg": 88.82,
+   "m180": 0.2,
+   "co": 35.11,
+   "form": [
+    91.98,
+    88.08,
+    97.34
+   ]
+  },
+  "kevindoets": {
+   "n": "Kevin Doets",
+   "avg": 96.02,
+   "m180": 0.35,
+   "co": 40.28,
+   "form": [
+    84.45,
+    100.3,
+    96.56
+   ]
+  },
+  "callanrydz": {
+   "n": "Callan Rydz",
+   "avg": 92.6,
+   "m180": 0.24,
+   "co": 37.29,
+   "form": [
+    93.24,
+    90.96,
+    100.98
+   ]
+  },
+  "robcross": {
+   "n": "Rob Cross",
+   "avg": 95.97,
+   "m180": 0.26,
+   "co": 41.59,
+   "form": [
+    97.11,
+    98.36,
+    102.18
+   ]
+  },
+  "joecullen": {
+   "n": "Joe Cullen",
+   "avg": 93.44,
+   "m180": 0.32,
+   "co": 36.92,
+   "form": [
+    96.96,
+    96.34
+   ]
+  },
+  "tommymorris": {
+   "n": "Tommy Morris",
+   "avg": 90.49,
+   "m180": 0.11,
+   "co": 37.45,
+   "form": [
+    91.54
+   ]
+  },
+  "maxhopp": {
+   "n": "Max Hopp",
+   "avg": 91.17,
+   "m180": 0.26,
+   "co": 39.63,
+   "form": [
+    97.73,
+    100.64
+   ]
+  },
+  "gregritchie": {
+   "n": "Greg Ritchie",
+   "avg": 86.22,
+   "m180": 0.22,
+   "co": 35.62,
+   "form": [
+    93.94
+   ]
+  },
+  "christiankist": {
+   "n": "Christian Kist",
+   "avg": 88.98,
+   "m180": 0.21,
+   "co": 36.68,
+   "form": [
+    91.75
+   ]
+  },
+  "jeffreydegraaf": {
+   "n": "Jeffrey de Graaf",
+   "avg": 93.1,
+   "m180": 0.31,
+   "co": 42.68,
+   "form": [
+    94.98,
+    91.79
+   ]
+  },
+  "davidfidler": {
+   "n": "David Fidler",
+   "avg": 83.29,
+   "m180": 0.16,
+   "co": 34.73,
+   "form": [
+    86.31
+   ]
+  },
+  "maikkuivenhoven": {
+   "n": "Maik Kuivenhoven",
+   "avg": 90.64,
+   "m180": 0.22,
+   "co": 37.79,
+   "form": [
+    83.49
+   ]
+  },
+  "adamsevada": {
+   "n": "Adam Sevada",
+   "avg": 86.61,
+   "m180": 0.15,
+   "co": 36.23,
+   "form": [
+    87.51,
+    87.84
+   ]
+  },
+  "garymawson": {
+   "n": "Gary Mawson",
+   "avg": 80.35,
+   "m180": 0.11,
+   "co": 31.41,
+   "form": [
+    86.42
+   ]
+  },
+  "jameswade": {
+   "n": "James Wade",
+   "avg": 95.15,
+   "m180": 0.24,
+   "co": 43.68,
+   "form": [
+    83.34
+   ]
+  },
+  "gabrielclemens": {
+   "n": "Gabriel Clemens",
+   "avg": 91.54,
+   "m180": 0.28,
+   "co": 35.12,
+   "form": [
+    89.86,
+    89.59
+   ]
+  },
+  "malcuming": {
+   "n": "Mal Cuming",
+   "avg": 86.02,
+   "m180": 0.27,
+   "co": 34.4,
+   "form": [
+    92.18
+   ]
+  },
+  "ptoversincallanrydz": {
+   "n": "1pt over 8.5 180s in Callan Rydz",
+   "avg": 90.89,
+   "m180": 0.27,
+   "co": 37.55
+  },
+  "kayabaysalatgeneral": {
+   "n": "Kaya Baysal at 11/10 (General)",
+   "avg": 89.46,
+   "m180": 0.25,
+   "co": 33.58
+  },
+  "cameronmenzies": {
+   "n": "Cameron Menzies",
+   "avg": 92.8,
+   "m180": 0.27,
+   "co": 38.15,
+   "form": [
+    88.57
+   ]
+  },
+  "kayabaysal": {
+   "n": "Kaya Baysal",
+   "avg": 86.25,
+   "m180": 0.24,
+   "co": 35.59,
+   "form": [
+    92.91
+   ]
+  },
+  "wesselnijman": {
+   "n": "Wessel Nijman",
+   "avg": 97.38,
+   "m180": 0.33,
+   "co": 43.95,
+   "form": [
+    95.55,
+    91.32
+   ]
+  },
+  "jamaivandenherik": {
+   "n": "Jamai van den Herik",
+   "avg": 85.3,
+   "m180": 0.2,
+   "co": 36.98,
+   "form": [
+    93.05
+   ]
+  },
+  "cristoreyes": {
+   "n": "Cristo Reyes",
+   "avg": 93.95,
+   "m180": 0.27,
+   "co": 38.94,
+   "form": [
+    86.46
+   ]
+  },
+  "jameshurrell": {
+   "n": "James Hurrell",
+   "avg": 91.36,
+   "m180": 0.24,
+   "co": 40.64,
+   "form": [
+    90.5
+   ]
+  },
+  "charliemanby": {
+   "n": "Charlie Manby",
+   "avg": 90.43,
+   "m180": 0.21,
+   "co": 36.93,
+   "form": [
+    90.69,
+    94.38
+   ]
+  },
+  "jonnyclayton": {
+   "n": "Jonny Clayton",
+   "avg": 95.59,
+   "m180": 0.3,
+   "co": 42.45,
+   "form": [
+    93.62
+   ]
+  },
+  "joehunt": {
+   "n": "Joe Hunt",
+   "avg": 89.45,
+   "m180": 0.21,
+   "co": 38.19,
+   "form": [
+    87.45,
+    96.13
+   ]
+  },
+  "damonheta": {
+   "n": "Damon Heta",
+   "avg": 94.23,
+   "m180": 0.23,
+   "co": 40.8,
+   "form": [
+    92.09,
+    87.98
+   ]
+  },
+  "antonostlund": {
+   "n": "Anton Ostlund",
+   "avg": 84.13,
+   "m180": 0.18,
+   "co": 33.19,
+   "form": [
+    86.92
+   ]
+  },
+  "ptundersingurney": {
+   "n": "1pt under 3.5 180s in Gurney",
+   "avg": 94.23,
+   "m180": 0.29,
+   "co": 38.58
+  },
+  "borbelyatgeneral": {
+   "n": "Borbely at 9/5 (General)",
+   "avg": 86.8,
+   "m180": 0.17,
+   "co": 38.29
+  },
+  "andrasborbely": {
+   "n": "Andras Borbely",
+   "avg": 81.71,
+   "m180": 0.13,
+   "co": 34.05,
+   "form": [
+    82.9
+   ]
+  },
+  "alansoutar": {
+   "n": "Alan Soutar",
+   "avg": 93.17,
+   "m180": 0.29,
+   "co": 36.07,
+   "form": [
+    96.69,
+    89.35
+   ]
+  },
+  "alexandermerkx": {
+   "n": "Alexander Merkx",
+   "avg": 89.66,
+   "m180": 0.23,
+   "co": 38.36,
+   "form": [
+    89.03
+   ]
+  },
+  "ryansearle": {
+   "n": "Ryan Searle",
+   "avg": 94.56,
+   "m180": 0.25,
+   "co": 40.0,
+   "form": [
+    95.96,
+    93.88
+   ]
+  },
+  "tomsykes": {
+   "n": "Tom Sykes",
+   "avg": 92.34,
+   "m180": 0.3,
+   "co": 37.57,
+   "form": [
+    100.3
+   ]
+  },
+  "karelsedlacek": {
+   "n": "Karel Sedlacek",
+   "avg": 93.18,
+   "m180": 0.25,
+   "co": 37.67,
+   "form": [
+    80.93,
+    94.88
+   ]
+  },
+  "davidmunyua": {
+   "n": "David Munyua",
+   "avg": 75.24,
+   "m180": 0.11,
+   "co": 30.96,
+   "form": [
+    76.27
+   ]
+  },
+  "raymondvanbarneveld": {
+   "n": "Raymond van Barneveld",
+   "avg": 89.22,
+   "m180": 0.2,
+   "co": 38.73,
+   "form": [
+    84.73,
+    93.33
+   ]
+  },
+  "gemmahayter": {
+   "n": "Gemma Hayter",
+   "avg": 78.32,
+   "m180": 0.14,
+   "co": 31.8,
+   "form": [
+    72.82
+   ]
+  },
+  "owenbates": {
+   "n": "Owen Bates",
+   "avg": 88.55,
+   "m180": 0.28,
+   "co": 35.14,
+   "form": [
+    91.84
+   ]
+  },
+  "nikospringer": {
+   "n": "Niko Springer",
+   "avg": 92.23,
+   "m180": 0.25,
+   "co": 38.53,
+   "form": [
+    91.25,
+    92.99
+   ]
+  },
+  "tombissell": {
+   "n": "Tom Bissell",
+   "avg": 92.81,
+   "m180": 0.31,
+   "co": 37.67,
+   "form": [
+    84.55
+   ]
+  },
+  "ptoversinrock": {
+   "n": "1pt over 9.5 180s in Rock",
+   "avg": 91.97,
+   "m180": 0.16,
+   "co": 43.24
+  },
+  "gawlasatbestprice": {
+   "n": "Gawlas at 21/20 (Best Price)",
+   "avg": 84.36,
+   "m180": 0.17,
+   "co": 35.86
+  },
+  "robowen": {
+   "n": "Rob Owen",
+   "avg": 91.1,
+   "m180": 0.24,
+   "co": 37.88,
+   "form": [
+    104.01,
+    92.35
+   ]
+  },
+  "davidcameron": {
+   "n": "David Cameron",
+   "avg": 84.5,
+   "m180": 0.13,
+   "co": 35.05,
+   "form": [
+    92.53
+   ]
+  },
+  "dawidherberg": {
+   "n": "Dawid Herberg",
+   "avg": 78.89,
+   "m180": 0.12,
+   "co": 31.58,
+   "form": [
+    74.1
+   ]
+  },
+  "joshrock": {
+   "n": "Josh Rock",
+   "avg": 94.34,
+   "m180": 0.32,
+   "co": 36.7,
+   "form": [
+    86.97
+   ]
+  },
+  "adamgawlas": {
+   "n": "Adam Gawlas",
+   "avg": 88.32,
+   "m180": 0.29,
+   "co": 34.41,
+   "form": [
+    89.9,
+    94.95,
+    88.79
+   ]
+  },
+  "mickeymansell": {
+   "n": "Mickey Mansell",
+   "avg": 92.09,
+   "m180": 0.19,
+   "co": 40.34,
+   "form": [
+    84.27
+   ]
+  },
+  "camcrabtree": {
+   "n": "Cam Crabtree",
+   "avg": 88.73,
+   "m180": 0.2,
+   "co": 37.16,
+   "form": [
+    86.8,
+    91.23
+   ]
+  },
+  "keanebarry": {
+   "n": "Keane Barry",
+   "avg": 91.86,
+   "m180": 0.18,
+   "co": 39.06,
+   "form": [
+    94.46,
+    99.73
+   ]
+  },
+  "fallonsherrock": {
+   "n": "Fallon Sherrock",
+   "avg": 80.47,
+   "m180": 0.16,
+   "co": 32.42,
+   "form": [
+    85.28
+   ]
+  },
+  "michaelvangerwen": {
+   "n": "Michael van Gerwen",
+   "avg": 96.28,
+   "m180": 0.27,
+   "co": 38.49,
+   "form": [
+    96.19,
+    97.61
+   ]
+  },
+  "josemarques": {
+   "n": "Jose Marques",
+   "avg": 84.82,
+   "m180": 0.16,
+   "co": 39.0,
+   "form": [
+    93.96
+   ]
+  },
+  "williamoconnor": {
+   "n": "William O'Connor",
+   "avg": 93.49,
+   "m180": 0.26,
+   "co": 39.84,
+   "form": [
+    95.53,
+    95.21
+   ]
+  },
+  "lihaowen": {
+   "n": "Lihao Wen",
+   "avg": 76.98,
+   "m180": 0.1,
+   "co": 31.09,
+   "form": [
+    85.17
+   ]
+  },
+  "brendandolan": {
+   "n": "Brendan Dolan",
+   "avg": 90.28,
+   "m180": 0.16,
+   "co": 38.06,
+   "form": [
+    91.28
+   ]
+  },
+  "ryutaarihara": {
+   "n": "Ryuta Arihara",
+   "avg": 86.69,
+   "m180": 0.18,
+   "co": 36.45,
+   "form": [
+    90.99,
+    88.75
+   ]
+  },
+  "ryanjoyce": {
+   "n": "Ryan Joyce",
+   "avg": 90.75,
+   "m180": 0.16,
+   "co": 41.63,
+   "form": [
+    89.49,
+    88.82
+   ]
+  },
+  "leonweber": {
+   "n": "Leon Weber",
+   "avg": 85.27,
+   "m180": 0.19,
+   "co": 35.43,
+   "form": [
+    81.87
+   ]
+  },
+  "peterwright": {
+   "n": "Peter Wright",
+   "avg": 88.3,
+   "m180": 0.2,
+   "co": 37.37,
+   "form": [
+    89.0
+   ]
+  },
+  "henrycoates": {
+   "n": "Henry Coates",
+   "avg": 88.95,
+   "m180": 0.22,
+   "co": 37.0,
+   "form": [
+    99.17,
+    92.78
+   ]
+  },
+  "martinschindler": {
+   "n": "Martin Schindler",
+   "avg": 93.95,
+   "m180": 0.29,
+   "co": 37.52,
+   "form": [
+    95.98,
+    94.88,
+    98.98
+   ]
+  },
+  "mariovandenbogaerde": {
+   "n": "Mario Vandenbogaerde",
+   "avg": 89.99,
+   "m180": 0.17,
+   "co": 38.95,
+   "form": [
+    86.41
+   ]
+  },
+  "mikededecker": {
+   "n": "Mike De Decker",
+   "avg": 91.02,
+   "m180": 0.26,
+   "co": 35.8,
+   "form": [
+    84.54
+   ]
+  },
+  "nitinkumar": {
+   "n": "Nitin Kumar",
+   "avg": 79.31,
+   "m180": 0.13,
+   "co": 34.27,
+   "form": [
+    85.88,
+    78.84
+   ]
+  },
+  "ricardopietreczko": {
+   "n": "Ricardo Pietreczko",
+   "avg": 88.25,
+   "m180": 0.13,
+   "co": 36.66,
+   "form": [
+    92.34,
+    88.47
+   ]
+  },
+  "danielklose": {
+   "n": "Daniel Klose",
+   "avg": 89.85,
+   "m180": 0.15,
+   "co": 39.78,
+   "form": [
+    89.43
+   ]
+  },
+  "nathanaspinall": {
+   "n": "Nathan Aspinall",
+   "avg": 95.93,
+   "m180": 0.36,
+   "co": 38.62,
+   "form": [
+    104.56,
+    97.09
+   ]
+  },
+  "jimmyvanschie": {
+   "n": "Jimmy van Schie",
+   "avg": 89.39,
+   "m180": 0.2,
+   "co": 40.2,
+   "form": [
+    94.95
+   ]
+  },
+  "lukewoodhouse": {
+   "n": "Luke Woodhouse",
+   "avg": 95.3,
+   "m180": 0.3,
+   "co": 38.62,
+   "form": [
+    97.54,
+    93.35
+   ]
+  },
+  "benrobb": {
+   "n": "Ben Robb",
+   "avg": 84.8,
+   "m180": 0.23,
+   "co": 35.1,
+   "form": [
+    85.96
+   ]
+  },
+  "richardveenstra": {
+   "n": "Richard Veenstra",
+   "avg": 92.74,
+   "m180": 0.19,
+   "co": 37.23,
+   "form": [
+    86.48
+   ]
+  },
+  "manlokleung": {
+   "n": "Man Lok Leung",
+   "avg": 86.42,
+   "m180": 0.15,
+   "co": 34.56,
+   "form": [
+    90.23,
+    92.84
+   ]
+  },
+  "davechisnall": {
+   "n": "Dave Chisnall",
+   "avg": 90.35,
+   "m180": 0.26,
+   "co": 36.36,
+   "form": [
+    88.32,
+    94.96
+   ]
+  },
+  "lisaashton": {
+   "n": "Lisa Ashton",
+   "avg": 79.76,
+   "m180": 0.1,
+   "co": 34.36,
+   "form": [
+    80.43
+   ]
+  },
+  "krzysztofratajski": {
+   "n": "Krzysztof Ratajski",
+   "avg": 94.46,
+   "m180": 0.22,
+   "co": 38.6,
+   "form": [
+    97.48,
+    93.76,
+    101.96
+   ]
+  },
+  "jimlong": {
+   "n": "Jim Long",
+   "avg": 86.95,
+   "m180": 0.18,
+   "co": 34.53,
+   "form": [
+    88.33
+   ]
+  },
+  "dannynoppert": {
+   "n": "Danny Noppert",
+   "avg": 94.64,
+   "m180": 0.27,
+   "co": 39.33,
+   "form": [
+    93.19,
+    94.35
+   ]
+  },
+  "braydenhall": {
+   "n": "Brayden Hall",
+   "avg": 77.36,
+   "m180": 0.08,
+   "co": 32.69,
+   "form": [
+    83.63
+   ]
+  },
+  "ptoversincullen": {
+   "n": "1pt over 11.5 180s in Cullen",
+   "avg": 88.82,
+   "m180": 0.2,
+   "co": 35.11
+  },
+  "harukimuramatsu": {
+   "n": "Haruki Muramatsu",
+   "avg": 85.9,
+   "m180": 0.17,
+   "co": 35.0,
+   "form": [
+    92.46,
+    90.11
+   ]
+  },
+  "connorscutt": {
+   "n": "Connor Scutt",
+   "avg": 92.89,
+   "m180": 0.27,
+   "co": 38.89,
+   "form": [
+    100.1,
+    94.03
+   ]
+  },
+  "jermainewattimena": {
+   "n": "Jermaine Wattimena",
+   "avg": 94.06,
+   "m180": 0.27,
+   "co": 38.92,
+   "form": [
+    91.94,
+    89.56,
+    93.58
+   ]
+  },
+  "rickyevans": {
+   "n": "Ricky Evans",
+   "avg": 90.83,
+   "m180": 0.25,
+   "co": 39.38,
+   "form": [
+    88.27,
+    88.19
+   ]
+  },
+  "ptundersinratjaski": {
+   "n": "1pt under 4.5 180s in Ratjaski",
+   "avg": 93.49,
+   "m180": 0.26,
+   "co": 39.84
+  },
+  "petezatbestprice": {
+   "n": "Petez at 7/4 (Best Price)",
+   "avg": 91.57,
+   "m180": 0.21,
+   "co": 38.25
+  },
+  "christianperez": {
+   "n": "Christian Perez",
+   "avg": 84.36,
+   "m180": 0.17,
+   "co": 35.86,
+   "form": [
+    93.1,
+    84.28
+   ]
+  },
+  "bradleybrooks": {
+   "n": "Bradley Brooks",
+   "avg": 92.03,
+   "m180": 0.3,
+   "co": 36.98,
+   "form": [
+    82.68,
+    90.79
+   ]
+  },
+  "ptoversinanderson": {
+   "n": "1pt over 11.5 180s in Anderson",
+   "avg": 91.65,
+   "m180": 0.2,
+   "co": 38.99
+  },
+  "smithatgeneral": {
+   "n": "Smith at 11/10 (General)",
+   "avg": 92.11,
+   "m180": 0.21,
+   "co": 39.7
+  },
+  "paolonebrida": {
+   "n": "Paolo Nebrida",
+   "avg": 86.27,
+   "m180": 0.2,
+   "co": 37.33,
+   "form": [
+    87.22,
+    86.58
+   ]
+  },
+  "stephenbunting": {
+   "n": "Stephen Bunting",
+   "avg": 95.22,
+   "m180": 0.32,
+   "co": 38.01,
+   "form": [
+    86.2,
+    93.19
+   ]
+  },
+  "lukaswenig": {
+   "n": "Lukas Wenig",
+   "avg": 89.98,
+   "m180": 0.21,
+   "co": 35.06,
+   "form": [
+    82.42,
+    83.81
+   ]
+  },
+  "dirkvanduijvenbode": {
+   "n": "Dirk van Duijvenbode",
+   "avg": 95.25,
+   "m180": 0.35,
+   "co": 37.77,
+   "form": [
+    88.92,
+    93.54
+   ]
+  },
+  "michaelsmith": {
+   "n": "Michael Smith",
+   "avg": 90.38,
+   "m180": 0.25,
+   "co": 37.79,
+   "form": [
+    105.98,
+    89.25
+   ]
+  },
+  "ptoversinnijman": {
+   "n": "1pt over 8.5 180s in Nijman",
+   "avg": 97.38,
+   "m180": 0.33,
+   "co": 43.95
+  },
+  "hoppatbestprice": {
+   "n": "Hopp at 21/20 (Best Price)",
+   "avg": 91.17,
+   "m180": 0.26,
+   "co": 39.63
+  },
+  "ptundersinjoyce": {
+   "n": "1pt under 3.5 180s in Joyce",
+   "avg": 92.23,
+   "m180": 0.25,
+   "co": 38.53
+  },
+  "kumaratgeneral": {
+   "n": "Kumar at 6/4 (General)",
+   "avg": 86.69,
+   "m180": 0.18,
+   "co": 36.45
+  },
+  "raymondsmith": {
+   "n": "Raymond Smith",
+   "avg": 89.2,
+   "m180": 0.29,
+   "co": 37.68,
+   "form": [
+    92.52,
+    88.7
+   ]
+  }
+ },
+ "matches": [
+  {
+   "id": "wm646596",
+   "event": "PDC World Darts Championship",
+   "start": "2026-12-27T12:45:00Z",
+   "round": "Third round",
+   "a": "Adam Gawlas",
+   "b": "Jermaine Wattimena",
+   "fmt": "sets",
+   "best": 7,
+   "seeds": [
+    null,
+    20
+   ],
+   "nat": [
+    "CZE",
+    "NED"
+   ],
+   "status": "done",
+   "score": [
+    2,
+    4
+   ],
+   "avg": [
+    88.79,
+    93.58
+   ]
+  },
+  {
+   "id": "wm646592",
+   "event": "PDC World Darts Championship",
+   "start": "2026-12-27T14:15:00Z",
+   "round": "Third round",
+   "a": "Cor Dekker",
+   "b": "Kevin Doets",
+   "fmt": "sets",
+   "best": 7,
+   "seeds": [
+    null,
+    17
+   ],
+   "nat": [
+    "NOR",
+    "NED"
+   ],
+   "status": "done",
+   "score": [
+    4,
+    1
+   ],
+   "avg": [
+    97.34,
+    96.56
+   ]
+  },
+  {
+   "id": "wm646594",
+   "event": "PDC World Darts Championship",
+   "start": "2026-12-27T15:45:00Z",
+   "round": "Third round",
+   "a": "Callan Rydz",
+   "b": "Rob Cross",
+   "fmt": "sets",
+   "best": 7,
+   "seeds": [
+    null,
+    24
+   ],
+   "nat": [
+    "ENG",
+    "ENG"
+   ],
+   "status": "done",
+   "score": [
+    0,
+    4
+   ],
+   "avg": [
+    100.98,
+    102.18
+   ]
+  },
+  {
+   "id": "wm646598",
+   "event": "PDC World Darts Championship",
+   "start": "2026-12-27T19:15:00Z",
+   "round": "Third round",
+   "a": "Martin Schindler",
+   "b": "Krzysztof Ratajski",
+   "fmt": "sets",
+   "best": 7,
+   "seeds": [
+    12,
+    21
+   ],
+   "nat": [
+    "GER",
+    "POL"
+   ],
+   "status": "done",
+   "score": [
+    4,
+    2
+   ],
+   "avg": [
+    98.98,
+    101.96
+   ]
+  },
+  {
+   "id": "wm646593",
+   "event": "PDC World Darts Championship",
+   "start": "2026-12-27T20:45:00Z",
+   "round": "Third round",
+   "a": "Beau Greaves",
+   "b": "Jack Drayton",
+   "fmt": "sets",
+   "best": 7,
+   "seeds": [
+    null,
+    null
+   ],
+   "nat": [
+    "ENG",
+    "ENG"
+   ],
+   "status": "done",
+   "score": [
+    4,
+    2
+   ],
+   "avg": [
+    98.97,
+    95.86
+   ]
+  },
+  {
+   "id": "wm646591",
+   "event": "PDC World Darts Championship",
+   "start": "2026-12-27T22:15:00Z",
+   "round": "Third round",
+   "a": "Luke Littler",
+   "b": "Scott Williams",
+   "fmt": "sets",
+   "best": 7,
+   "seeds": [
+    1,
+    null
+   ],
+   "nat": [
+    "ENG",
+    "ENG"
+   ],
+   "status": "done",
+   "score": [
+    4,
+    2
+   ],
+   "avg": [
+    102.13,
+    99.2
+   ]
+  },
+  {
+   "id": "wm646603",
+   "event": "PDC World Darts Championship",
+   "start": "2026-12-28T12:45:00Z",
+   "round": "Third round",
+   "a": "Alan Soutar",
+   "b": "Niko Springer",
+   "fmt": "sets",
+   "best": 7,
+   "seeds": [
+    null,
+    30
+   ],
+   "nat": [
+    "SCO",
+    "GER"
+   ],
+   "status": "done",
+   "score": [
+    4,
+    1
+   ],
+   "avg": [
+    99.41,
+    87.54
+   ],
+   "x": {
+    "legs": [
+     14,
+     5
+    ],
+    "180": [
+     6,
+     4
+    ],
+    "hco": [
+     72,
+     100
+    ],
+    "leg1": 0
+   }
+  },
+  {
+   "id": "wm646597",
+   "event": "PDC World Darts Championship",
+   "start": "2026-12-28T14:15:00Z",
+   "round": "Third round",
+   "a": "Archie Self",
+   "b": "Andrew Gilding",
+   "fmt": "sets",
+   "best": 7,
+   "seeds": [
+    null,
+    28
+   ],
+   "nat": [
+    "ENG",
+    "ENG"
+   ],
+   "status": "done",
+   "score": [
+    2,
+    4
+   ],
+   "avg": [
+    92.19,
+    96.64
+   ],
+   "x": {
+    "legs": [
+     10,
+     14
+    ],
+    "180": [
+     7,
+     10
+    ],
+    "hco": [
+     81,
+     160
+    ],
+    "leg1": 0
+   }
+  },
+  {
+   "id": "wm646600",
+   "event": "PDC World Darts Championship",
+   "start": "2026-12-28T15:45:00Z",
+   "round": "Third round",
+   "a": "Justin Hood",
+   "b": "Gary Anderson",
+   "fmt": "sets",
+   "best": 7,
+   "seeds": [
+    null,
+    18
+   ],
+   "nat": [
+    "ENG",
+    "SCO"
+   ],
+   "status": "up"
+  },
+  {
+   "id": "wm646601",
+   "event": "PDC World Darts Championship",
+   "start": "2026-12-28T19:15:00Z",
+   "round": "Third round",
+   "a": "Ross Smith",
+   "b": "Niels Zonneveld",
+   "fmt": "sets",
+   "best": 7,
+   "seeds": [
+    7,
+    26
+   ],
+   "nat": [
+    "ENG",
+    "NED"
+   ],
+   "status": "up"
+  },
+  {
+   "id": "wm646595",
+   "event": "PDC World Darts Championship",
+   "start": "2026-12-28T20:45:00Z",
+   "round": "Third round",
+   "a": "Luke Humphries",
+   "b": "Ritchie Edhouse",
+   "fmt": "sets",
+   "best": 7,
+   "seeds": [
+    4,
+    null
+   ],
+   "nat": [
+    "ENG",
+    "ENG"
+   ],
+   "status": "up"
+  },
+  {
+   "id": "wm646599",
+   "event": "PDC World Darts Championship",
+   "start": "2026-12-28T22:15:00Z",
+   "round": "Third round",
+   "a": "Gian van Veen",
+   "b": "Daryl Gurney",
+   "fmt": "sets",
+   "best": 7,
+   "seeds": [
+    2,
+    31
+   ],
+   "nat": [
+    "NED",
+    "NIR"
+   ],
+   "status": "up"
+  },
+  {
+   "id": "wm646604",
+   "event": "PDC World Darts Championship",
+   "start": "2026-12-29T12:45:00Z",
+   "round": "Third round",
+   "a": "Cam Crabtree",
+   "b": "Man-Lok Leung",
+   "fmt": "sets",
+   "best": 7,
+   "seeds": [
+    null,
+    null
+   ],
+   "nat": [
+    "ENG",
+    "HKG"
+   ],
+   "status": "up"
+  },
+  {
+   "id": "wm646606",
+   "event": "PDC World Darts Championship",
+   "start": "2026-12-29T14:15:00Z",
+   "round": "Third round",
+   "a": "Max Hopp",
+   "b": "Dave Chisnall",
+   "fmt": "sets",
+   "best": 7,
+   "seeds": [
+    null,
+    null
+   ],
+   "nat": [
+    "GER",
+    "ENG"
+   ],
+   "status": "up"
+  },
+  {
+   "id": "wm646602",
+   "event": "PDC World Darts Championship",
+   "start": "2026-12-29T15:45:00Z",
+   "round": "Third round",
+   "a": "Stephen Bunting",
+   "b": "Raymond van Barneveld",
+   "fmt": "sets",
+   "best": 7,
+   "seeds": [
+    10,
+    null
+   ],
+   "nat": [
+    "ENG",
+    "NED"
+   ],
+   "status": "up"
+  },
+  {
+   "id": "wm646605",
+   "event": "PDC World Darts Championship",
+   "start": "2026-12-29T19:15:00Z",
+   "round": "Third round",
+   "a": "Michael van Gerwen",
+   "b": "Ryan Joyce",
+   "fmt": "sets",
+   "best": 7,
+   "seeds": [
+    6,
+    27
+   ],
+   "nat": [
+    "NED",
+    "ENG"
+   ],
+   "status": "up"
+  },
+  {
+   "id": "wm646584",
+   "event": "PDC World Darts Championship",
+   "start": "2026-12-29T20:45:00Z",
+   "round": "Last 16",
+   "a": "Beau Greaves",
+   "b": "Rob Cross",
+   "fmt": "sets",
+   "best": 7,
+   "seeds": [
+    null,
+    24
+   ],
+   "nat": [
+    "ENG",
+    "ENG"
+   ],
+   "status": "up"
+  },
+  {
+   "id": "wm646583",
+   "event": "PDC World Darts Championship",
+   "start": "2026-12-29T22:15:00Z",
+   "round": "Last 16",
+   "a": "Luke Littler",
+   "b": "Cor Dekker",
+   "fmt": "sets",
+   "best": 7,
+   "seeds": [
+    1,
+    null
+   ],
+   "nat": [
+    "ENG",
+    "NOR"
+   ],
+   "status": "up"
+  },
+  {
+   "id": "wm646585",
+   "event": "PDC World Darts Championship",
+   "start": "2026-12-30T12:45:00Z",
+   "round": "Last 16",
+   "a": "Humphries / Edhouse",
+   "b": "Jermaine Wattimena",
+   "fmt": "sets",
+   "best": 7,
+   "seeds": [
+    null,
+    20
+   ],
+   "nat": [
+    "",
+    "NED"
+   ],
+   "status": "up"
+  },
+  {
+   "id": "wm646586",
+   "event": "PDC World Darts Championship",
+   "start": "2026-12-30T14:15:00Z",
+   "round": "Last 16",
+   "a": "Self / Gilding",
+   "b": "Martin Schindler",
+   "fmt": "sets",
+   "best": 7,
+   "seeds": [
+    null,
+    12
+   ],
+   "nat": [
+    "",
+    "GER"
+   ],
+   "status": "up"
+  },
+  {
+   "id": "wm646587",
+   "event": "PDC World Darts Championship",
+   "start": "2026-12-30T15:45:00Z",
+   "round": "Last 16",
+   "a": "van Veen / Gurney",
+   "b": "Hood / Anderson",
+   "fmt": "sets",
+   "best": 7,
+   "seeds": [
+    null,
+    null
+   ],
+   "nat": [
+    "",
+    ""
+   ],
+   "status": "up"
+  },
+  {
+   "id": "wm646588",
+   "event": "PDC World Darts Championship",
+   "start": "2026-12-30T19:15:00Z",
+   "round": "Last 16",
+   "a": "Smith / Zonneveld",
+   "b": "Bunting / van Barneveld",
+   "fmt": "sets",
+   "best": 7,
+   "seeds": [
+    null,
+    null
+   ],
+   "nat": [
+    "",
+    ""
+   ],
+   "status": "up"
+  },
+  {
+   "id": "wm646589",
+   "event": "PDC World Darts Championship",
+   "start": "2026-12-30T20:45:00Z",
+   "round": "Last 16",
+   "a": "Alan Soutar",
+   "b": "Crabtree / Leung",
+   "fmt": "sets",
+   "best": 7,
+   "seeds": [
+    null,
+    null
+   ],
+   "nat": [
+    "SCO",
+    ""
+   ],
+   "status": "up"
+  },
+  {
+   "id": "wm646590",
+   "event": "PDC World Darts Championship",
+   "start": "2026-12-30T22:15:00Z",
+   "round": "Last 16",
+   "a": "van Gerwen / Joyce",
+   "b": "Hopp / Chisnall",
+   "fmt": "sets",
+   "best": 7,
+   "seeds": [
+    null,
+    null
+   ],
+   "nat": [
+    "",
+    ""
+   ],
+   "status": "up"
+  }
+ ],
+ "event": {},
+ "updated": "2026-12-28T15:38:26Z"
+}
