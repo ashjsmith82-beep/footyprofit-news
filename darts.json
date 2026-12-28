@@ -60,6 +60,64 @@
    "form": [
     99.47,
     102.0
+   ],
+   "pr": {
+    "rank": 6,
+    "age": 37,
+    "country": "England",
+    "nick": "Smudger",
+    "titles": 21,
+    "finals": 34,
+    "cavg": 95.19,
+    "tvavg": 107.92,
+    "matches": 1571
+   },
+   "last": [
+    [
+     "2026-12-22",
+     "2027 PDC World Championship",
+     "Last 64",
+     "Rob Owen",
+     "W",
+     "3-1",
+     102
+    ],
+    [
+     "2026-12-14",
+     "2027 PDC World Championship",
+     "Last 128",
+     "Rusty-Jake Rodriguez",
+     "W",
+     "3-1",
+     99.47
+    ],
+    [
+     "2026-11-27",
+     "2026 Players Championship Finals",
+     "Last 64",
+     "Michael Smith",
+     "L",
+     "3-6",
+     90.05
+    ],
+    [
+     "2026-11-15",
+     "2026 Grand Slam of Darts",
+     "Round one group",
+     "Gabriel Clemens",
+     "W",
+     "5-4",
+     91.74
+    ],
+    [
+     "2026-11-14",
+     "2026 Grand Slam of Darts",
+     "Round one group",
+     "Rusty-Jake Rodriguez",
+     "L",
+     "3-5",
+     86.51
+    ]
    ]
   },
   "nielszonneveld": {
@@ -70,6 +128,64 @@
    "form": [
     97.73,
     88.24
+   ],
+   "pr": {
+    "rank": 27,
+    "age": 28,
+    "country": "Netherlands",
+    "nick": "Triple Z",
+    "titles": 8,
+    "finals": 14,
+    "cavg": 90.98,
+    "tvavg": 101.62,
+    "matches": 1104
+   },
+   "last": [
+    [
+     "2026-12-22",
+     "2027 PDC World Championship",
+     "Last 64",
+     "Paolo Nebrida",
+     "W",
+     "3-2",
+     88.24
+    ],
+    [
+     "2026-12-12",
+     "2027 PDC World Championship",
+     "Last 128",
+     "Gary Mawson",
+     "W",
+     "3-0",
+     97.73
+    ],
+    [
+     "2026-11-29",
+     "2026 Players Championship Finals",
+     "Quarter-finals",
+     "Martin Schindler",
+     "L",
+     "7-10",
+     101.62
+    ],
+    [
+     "2026-11-28",
+     "2026 Players Championship Finals",
+     "Last 16",
+     "Beau Greaves",
+     "W",
+     "10-6",
+     91.05
+    ],
+    [
+     "2026-11-28",
+     "2026 Players Championship Finals",
+     "Last 32",
+     "Michael Smith",
+     "W",
+     "6-3",
+     95.12
+    ]
    ]
   },
   "lukehumphries": {
@@ -80,6 +196,64 @@
    "form": [
     96.76,
     98.58
+   ],
+   "pr": {
+    "rank": 4,
+    "age": 31,
+    "country": "England",
+    "nick": "Cool Hand Luke",
+    "titles": 47,
+    "finals": 80,
+    "cavg": 96.92,
+    "tvavg": 118.43,
+    "matches": 1630
+   },
+   "last": [
+    [
+     "2026-12-21",
+     "2027 PDC World Championship",
+     "Last 64",
+     "Bradley Brooks",
+     "W",
+     "3-0",
+     98.58
+    ],
+    [
+     "2026-12-16",
+     "2027 PDC World Championship",
+     "Last 128",
+     "Owen Bates",
+     "W",
+     "3-0",
+     96.76
+    ],
+    [
+     "2026-11-28",
+     "2026 Players Championship Finals",
+     "Last 16",
+     "Jonny Clayton",
+     "L",
+     "9-10",
+     97.97
+    ],
+    [
+     "2026-11-28",
+     "2026 Players Championship Finals",
+     "Last 32",
+     "Damon Heta",
+     "W",
+     "6-3",
+     106.48
+    ],
+    [
+     "2026-11-27",
+     "2026 Players Championship Finals",
+     "Last 64",
+     "Darryl Pilgrim",
+     "W",
+     "6-3",
+     93.32
+    ]
    ]
   },
   "ritchieedhouse": {
@@ -90,6 +264,64 @@
    "form": [
     92.25,
     95.48
+   ],
+   "pr": {
+    "rank": 58,
+    "age": 43,
+    "country": "England",
+    "nick": "Madhouse",
+    "titles": 5,
+    "finals": 6,
+    "cavg": 91.36,
+    "tvavg": 109.48,
+    "matches": 1118
+   },
+   "last": [
+    [
+     "2026-12-21",
+     "2027 PDC World Championship",
+     "Last 64",
+     "William O'Connor",
+     "W",
+     "3-2",
+     95.48
+    ],
+    [
+     "2026-12-17",
+     "2027 PDC World Championship",
+     "Last 128",
+     "Darius Labanauskas",
+     "W",
+     "3-1",
+     92.25
+    ],
+    [
+     "2026-11-27",
+     "2026 Players Championship Finals",
+     "Last 64",
+     "Kevin Doets",
+     "L",
+     "1-6",
+     99.16
+    ],
+    [
+     "2026-11-06",
+     "2026 Grand Slam of Darts Qualifier",
+     "Qualifier Last 40",
+     "Rusty-Jake Rodriguez",
+     "L",
+     "1-5",
+     87.03
+    ],
+    [
+     "2026-11-06",
+     "2026 Grand Slam of Darts Qualifier",
+     "Qualifier Last 80",
+     "Ryan Meikle",
+     "W",
+     "5-2",
+     91.16
+    ]
    ]
   },
   "gianvanveen": {
@@ -100,6 +332,64 @@
    "form": [
     100.95,
     103.64
+   ],
+   "pr": {
+    "rank": 2,
+    "age": 24,
+    "country": "Netherlands",
+    "nick": "The Giant",
+    "titles": 18,
+    "finals": 38,
+    "cavg": 92.08,
+    "tvavg": 114.71,
+    "matches": 1213
+   },
+   "last": [
+    [
+     "2026-12-22",
+     "2027 PDC World Championship",
+     "Last 64",
+     "Henry Coates",
+     "W",
+     "3-0",
+     103.64
+    ],
+    [
+     "2026-12-13",
+     "2027 PDC World Championship",
+     "Last 128",
+     "Fred Krueger",
+     "W",
+     "3-0",
+     100.95
+    ],
+    [
+     "2026-11-27",
+     "2026 Players Championship Finals",
+     "Last 64",
+     "Jeffrey de Graaf",
+     "L",
+     "4-6",
+     91.18
+    ],
+    [
+     "2026-11-22",
+     "2026 Grand Slam of Darts",
+     "Final",
+     "Gerwyn Price",
+     "L",
+     "11-16",
+     94.76
+    ],
+    [
+     "2026-11-22",
+     "2026 Grand Slam of Darts",
+     "Semi-finals",
+     "Michael van Gerwen",
+     "W",
+     "16-11",
+     98.66
+    ]
    ]
   },
   "darylgurney": {
@@ -110,6 +400,64 @@
    "form": [
     88.41,
     96.4
+   ],
+   "pr": {
+    "rank": 32,
+    "age": 40,
+    "country": "Northern Ireland",
+    "nick": "Superchin",
+    "titles": 11,
+    "finals": 23,
+    "cavg": 94.18,
+    "tvavg": 108.81,
+    "matches": 1772
+   },
+   "last": [
+    [
+     "2026-12-22",
+     "2027 PDC World Championship",
+     "Last 64",
+     "Mensur Suljovic",
+     "W",
+     "3-2",
+     96.4
+    ],
+    [
+     "2026-12-15",
+     "2027 PDC World Championship",
+     "Last 128",
+     "András Borbély",
+     "W",
+     "3-0",
+     88.41
+    ],
+    [
+     "2026-11-27",
+     "2026 Players Championship Finals",
+     "Last 64",
+     "Maik Kuivenhoven",
+     "L",
+     "4-6",
+     83.01
+    ],
+    [
+     "2026-11-06",
+     "2026 Grand Slam of Darts Qualifier",
+     "Qualifier Last 80",
+     "Carl Sneyd",
+     "L",
+     "4-5",
+     88.73
+    ],
+    [
+     "2026-11-05",
+     "2026 PC 34 Leicester Players Championships",
+     "Last 16",
+     "Danny Noppert",
+     "L",
+     "3-6",
+     90.45
+    ]
    ]
   },
   "ptoversinlittler": {
@@ -133,6 +481,64 @@
     94.81,
     97.88,
     98.97
+   ],
+   "pr": {
+    "rank": 70,
+    "age": 22,
+    "country": "England",
+    "nick": "Beau 'n' Arrow",
+    "titles": 168,
+    "finals": 195,
+    "cavg": 88.56,
+    "tvavg": 105.85,
+    "matches": 1441
+   },
+   "last": [
+    [
+     "2026-12-27",
+     "2027 PDC World Championship",
+     "Last 32",
+     "Jack Drayton",
+     "W",
+     "4-2",
+     98.97
+    ],
+    [
+     "2026-12-20",
+     "2027 PDC World Championship",
+     "Last 64",
+     "Gabriel Clemens",
+     "W",
+     "3-2",
+     97.88
+    ],
+    [
+     "2026-12-12",
+     "2027 PDC World Championship",
+     "Last 128",
+     "James Wade",
+     "W",
+     "3-0",
+     94.81
+    ],
+    [
+     "2026-11-28",
+     "2026 Players Championship Finals",
+     "Last 16",
+     "Niels Zonneveld",
+     "L",
+     "6-10",
+     87.91
+    ],
+    [
+     "2026-11-28",
+     "2026 Players Championship Finals",
+     "Last 32",
+     "Rob Owen",
+     "W",
+     "6-4",
+     88.7
+    ]
    ]
   },
   "jackdrayton": {
@@ -155,6 +561,64 @@
     102.1,
     96.09,
     102.13
+   ],
+   "pr": {
+    "rank": 1,
+    "age": 19,
+    "country": "England",
+    "nick": "The Nuke",
+    "titles": 72,
+    "finals": 86,
+    "cavg": 97.6,
+    "tvavg": 115.96,
+    "matches": 835
+   },
+   "last": [
+    [
+     "2026-12-27",
+     "2027 PDC World Championship",
+     "Last 32",
+     "Scott Williams",
+     "W",
+     "4-2",
+     102.13
+    ],
+    [
+     "2026-12-20",
+     "2027 PDC World Championship",
+     "Last 64",
+     "Adam Sevada",
+     "W",
+     "3-0",
+     96.09
+    ],
+    [
+     "2026-12-11",
+     "2027 PDC World Championship",
+     "Last 128",
+     "Christian Kist",
+     "W",
+     "3-0",
+     102.1
+    ],
+    [
+     "2026-11-18",
+     "2026 Grand Slam of Darts",
+     "Last 16",
+     "Jermaine Wattimena",
+     "L",
+     "8-10",
+     101.38
+    ],
+    [
+     "2026-11-16",
+     "2026 Grand Slam of Darts",
+     "Round one group",
+     "Niels Zonneveld",
+     "L",
+     "4-5",
+     104.36
+    ]
    ]
   },
   "scottwilliams": {
@@ -189,6 +653,64 @@
     91.98,
     88.08,
     97.34
+   ],
+   "pr": {
+    "rank": 80,
+    "age": 39,
+    "country": "Norway",
+    "nick": "The Sheriff",
+    "titles": 4,
+    "finals": 11,
+    "cavg": 86.59,
+    "tvavg": 94.88,
+    "matches": 539
+   },
+   "last": [
+    [
+     "2026-12-27",
+     "2027 PDC World Championship",
+     "Last 32",
+     "Kevin Doets",
+     "W",
+     "4-1",
+     97.34
+    ],
+    [
+     "2026-12-20",
+     "2027 PDC World Championship",
+     "Last 64",
+     "Ian White",
+     "W",
+     "3-1",
+     88.31
+    ],
+    [
+     "2026-12-13",
+     "2027 PDC World Championship",
+     "Last 128",
+     "Chris Dobey",
+     "W",
+     "3-2",
+     91.9
+    ],
+    [
+     "2026-11-06",
+     "2026 Grand Slam of Darts Qualifier",
+     "Qualifier Last 80",
+     "Wesley Plaisier",
+     "L",
+     "4-5",
+     78.06
+    ],
+    [
+     "2026-11-05",
+     "2026 PC 34 Leicester Players Championships",
+     "Last 128",
+     "Charlie Manby",
+     "L",
+     "5-6",
+     96.2
+    ]
    ]
   },
   "kevindoets": {
@@ -222,6 +744,64 @@
     97.11,
     98.36,
     102.18
+   ],
+   "pr": {
+    "rank": 24,
+    "age": 36,
+    "country": "England",
+    "nick": "Voltage",
+    "titles": 26,
+    "finals": 54,
+    "cavg": 96.63,
+    "tvavg": 114.32,
+    "matches": 1543
+   },
+   "last": [
+    [
+     "2026-12-27",
+     "2027 PDC World Championship",
+     "Last 32",
+     "Callan Rydz",
+     "W",
+     "4-0",
+     102.18
+    ],
+    [
+     "2026-12-21",
+     "2027 PDC World Championship",
+     "Last 64",
+     "Ricardo Pietreczko",
+     "W",
+     "3-0",
+     98.36
+    ],
+    [
+     "2026-12-14",
+     "2027 PDC World Championship",
+     "Last 128",
+     "Derek Coulson",
+     "W",
+     "3-0",
+     97.11
+    ],
+    [
+     "2026-11-27",
+     "2026 Players Championship Finals",
+     "Last 64",
+     "Mickey Mansell",
+     "L",
+     "5-6",
+     87.09
+    ],
+    [
+     "2026-11-18",
+     "2026 Grand Slam of Darts",
+     "Last 16",
+     "Niko Springer",
+     "L",
+     "8-10",
+     96.05
+    ]
    ]
   },
   "joecullen": {
@@ -251,6 +831,64 @@
    "form": [
     97.73,
     100.64
+   ],
+   "pr": {
+    "rank": 64,
+    "age": 30,
+    "country": "Germany",
+    "nick": "Maximiser",
+    "titles": 9,
+    "finals": 20,
+    "cavg": 89.54,
+    "tvavg": 106.62,
+    "matches": 1450
+   },
+   "last": [
+    [
+     "2026-12-23",
+     "2027 PDC World Championship",
+     "Last 64",
+     "Wessel Nijman",
+     "W",
+     "3-0",
+     100.64
+    ],
+    [
+     "2026-12-11",
+     "2027 PDC World Championship",
+     "Last 128",
+     "Greg Ritchie",
+     "W",
+     "3-2",
+     97.73
+    ],
+    [
+     "2026-11-27",
+     "2026 Players Championship Finals",
+     "Last 64",
+     "Stephen Bunting",
+     "L",
+     "5-6",
+     80.79
+    ],
+    [
+     "2026-11-06",
+     "2026 Grand Slam of Darts Qualifier",
+     "Qualifier Last 80",
+     "Chris Landman",
+     "L",
+     "4-5",
+     88.78
+    ],
+    [
+     "2026-11-05",
+     "2026 PC 34 Leicester Players Championships",
+     "Last 128",
+     "Cam Crabtree",
+     "L",
+     "2-6",
+     79.58
+    ]
    ]
   },
   "gregritchie": {
@@ -490,6 +1128,64 @@
    "form": [
     96.69,
     89.35
+   ],
+   "pr": {
+    "rank": 54,
+    "age": 48,
+    "country": "Scotland",
+    "nick": "Soots",
+    "titles": 4,
+    "finals": 15,
+    "cavg": 91.83,
+    "tvavg": 103.88,
+    "matches": 695
+   },
+   "last": [
+    [
+     "2026-12-23",
+     "2027 PDC World Championship",
+     "Last 64",
+     "Raymond Smith",
+     "W",
+     "3-2",
+     89.35
+    ],
+    [
+     "2026-12-15",
+     "2027 PDC World Championship",
+     "Last 128",
+     "Alexander Merkx",
+     "W",
+     "3-0",
+     96.69
+    ],
+    [
+     "2026-11-27",
+     "2026 Players Championship Finals",
+     "Last 64",
+     "Dirk van Duijvenbode",
+     "L",
+     "4-6",
+     88.13
+    ],
+    [
+     "2026-11-16",
+     "2026 Grand Slam of Darts",
+     "Round one group",
+     "Jermaine Wattimena",
+     "L",
+     "4-5",
+     98.19
+    ],
+    [
+     "2026-11-15",
+     "2026 Grand Slam of Darts",
+     "Round one group",
+     "Lisa Ashton",
+     "W",
+     "5-2",
+     84.85
+    ]
    ]
   },
   "alexandermerkx": {
@@ -547,6 +1243,64 @@
    "form": [
     84.73,
     93.33
+   ],
+   "pr": {
+    "rank": 50,
+    "age": 59,
+    "country": "Netherlands",
+    "nick": "Barney",
+    "titles": 85,
+    "finals": 136,
+    "cavg": 94.47,
+    "tvavg": 113.38,
+    "matches": 2459
+   },
+   "last": [
+    [
+     "2026-12-22",
+     "2027 PDC World Championship",
+     "Last 64",
+     "Dirk van Duijvenbode",
+     "W",
+     "3-1",
+     93.33
+    ],
+    [
+     "2026-12-16",
+     "2027 PDC World Championship",
+     "Last 128",
+     "Gemma Hayter",
+     "W",
+     "3-1",
+     84.73
+    ],
+    [
+     "2026-11-06",
+     "2026 Grand Slam of Darts Qualifier",
+     "Qualifier Last 40",
+     "Andy Boulton",
+     "L",
+     "3-5",
+     85.46
+    ],
+    [
+     "2026-11-06",
+     "2026 Grand Slam of Darts Qualifier",
+     "Qualifier Last 80",
+     "Filip Bereza",
+     "W",
+     "5-1",
+     93.58
+    ],
+    [
+     "2026-11-05",
+     "2026 PC 34 Leicester Players Championships",
+     "Last 64",
+     "Chris Dobey",
+     "L",
+     "3-6",
+     93.12
+    ]
    ]
   },
   "gemmahayter": {
@@ -663,6 +1417,64 @@
    "form": [
     86.8,
     91.23
+   ],
+   "pr": {
+    "rank": 63,
+    "age": 23,
+    "country": "England",
+    "nick": "Shazam",
+    "titles": 11,
+    "finals": 18,
+    "cavg": 87.52,
+    "tvavg": 102.07,
+    "matches": 1101
+   },
+   "last": [
+    [
+     "2026-12-23",
+     "2027 PDC World Championship",
+     "Last 64",
+     "Ryan Searle",
+     "W",
+     "3-1",
+     91.23
+    ],
+    [
+     "2026-12-18",
+     "2027 PDC World Championship",
+     "Last 128",
+     "Mickey Mansell",
+     "W",
+     "3-0",
+     86.8
+    ],
+    [
+     "2026-11-29",
+     "2026 PDC World Championship Youth",
+     "Final",
+     "Jan Schmidt",
+     "W",
+     "6-4",
+     88.51
+    ],
+    [
+     "2026-11-15",
+     "2026 Grand Slam of Darts",
+     "Round one group",
+     "Ricky Evans",
+     "L",
+     "4-5",
+     87.32
+    ],
+    [
+     "2026-11-14",
+     "2026 Grand Slam of Darts",
+     "Round one group",
+     "James Wade",
+     "L",
+     "1-5",
+     96.5
+    ]
    ]
   },
   "keanebarry": {
@@ -692,6 +1504,64 @@
    "form": [
     96.19,
     97.61
+   ],
+   "pr": {
+    "rank": 7,
+    "age": 37,
+    "country": "Netherlands",
+    "nick": "Mighty Mike",
+    "titles": 187,
+    "finals": 247,
+    "cavg": 99.31,
+    "tvavg": 123.4,
+    "matches": 3218
+   },
+   "last": [
+    [
+     "2026-12-23",
+     "2027 PDC World Championship",
+     "Last 64",
+     "Keane Barry",
+     "W",
+     "3-1",
+     97.61
+    ],
+    [
+     "2026-12-18",
+     "2027 PDC World Championship",
+     "Last 128",
+     "José Marques",
+     "W",
+     "3-0",
+     96.19
+    ],
+    [
+     "2026-11-29",
+     "2026 Players Championship Finals",
+     "Semi-finals",
+     "Kevin Doets",
+     "L",
+     "9-11",
+     93.58
+    ],
+    [
+     "2026-11-29",
+     "2026 Players Championship Finals",
+     "Quarter-finals",
+     "Jonny Clayton",
+     "W",
+     "10-8",
+     97.33
+    ],
+    [
+     "2026-11-28",
+     "2026 Players Championship Finals",
+     "Last 16",
+     "Chris Dobey",
+     "W",
+     "10-3",
+     100.06
+    ]
    ]
   },
   "josemarques": {
@@ -749,6 +1619,64 @@
    "form": [
     89.49,
     88.82
+   ],
+   "pr": {
+    "rank": 28,
+    "age": 41,
+    "country": "England",
+    "nick": "Relentless",
+    "titles": 5,
+    "finals": 13,
+    "cavg": 92.86,
+    "tvavg": 108.11,
+    "matches": 951
+   },
+   "last": [
+    [
+     "2026-12-23",
+     "2027 PDC World Championship",
+     "Last 64",
+     "Nitin Kumar",
+     "W",
+     "3-0",
+     88.82
+    ],
+    [
+     "2026-12-18",
+     "2027 PDC World Championship",
+     "Last 128",
+     "Leon Weber",
+     "W",
+     "3-2",
+     89.49
+    ],
+    [
+     "2026-11-06",
+     "2026 Grand Slam of Darts Qualifier",
+     "Qualifier Last 40",
+     "Stefaan Henderyck",
+     "L",
+     "3-5",
+     94.57
+    ],
+    [
+     "2026-11-06",
+     "2026 Grand Slam of Darts Qualifier",
+     "Qualifier Last 80",
+     "Connor Scutt",
+     "W",
+     "5-4",
+     96.56
+    ],
+    [
+     "2026-11-05",
+     "2026 PC 34 Leicester Players Championships",
+     "Last 128",
+     "Ricardo Pietreczko",
+     "L",
+     "4-6",
+     86.56
+    ]
    ]
   },
   "leonweber": {
@@ -788,6 +1716,64 @@
     95.98,
     94.88,
     98.98
+   ],
+   "pr": {
+    "rank": 13,
+    "age": 30,
+    "country": "Germany",
+    "nick": "The Wall",
+    "titles": 11,
+    "finals": 16,
+    "cavg": 93.66,
+    "tvavg": 110,
+    "matches": 1425
+   },
+   "last": [
+    [
+     "2026-12-27",
+     "2027 PDC World Championship",
+     "Last 32",
+     "Krzysztof Ratajski",
+     "W",
+     "4-2",
+     98.98
+    ],
+    [
+     "2026-12-21",
+     "2027 PDC World Championship",
+     "Last 64",
+     "Karel Sedláček",
+     "W",
+     "3-0",
+     94.88
+    ],
+    [
+     "2026-12-18",
+     "2027 PDC World Championship",
+     "Last 128",
+     "Mario Vandenbogaerde",
+     "W",
+     "3-1",
+     95.98
+    ],
+    [
+     "2026-11-29",
+     "2026 Players Championship Finals",
+     "Final",
+     "Kevin Doets",
+     "W",
+     "11-8",
+     100.11
+    ],
+    [
+     "2026-11-29",
+     "2026 Players Championship Finals",
+     "Semi-finals",
+     "Tommy Morris",
+     "W",
+     "11-8",
+     97.43
+    ]
    ]
   },
   "mariovandenbogaerde": {
@@ -892,6 +1878,63 @@
    "form": [
     90.23,
     92.84
+   ],
+   "pr": {
+    "age": 27,
+    "country": "Hong Kong",
+    "nick": "The Challenger",
+    "titles": 11,
+    "finals": 17,
+    "cavg": 85.67,
+    "tvavg": 100.2,
+    "matches": 420
+   },
+   "last": [
+    [
+     "2026-12-23",
+     "2027 PDC World Championship",
+     "Last 64",
+     "Luke Woodhouse",
+     "W",
+     "3-2",
+     92.84
+    ],
+    [
+     "2026-12-19",
+     "2027 PDC World Championship",
+     "Last 128",
+     "Richard Veenstra",
+     "W",
+     "3-0",
+     90.23
+    ],
+    [
+     "2026-09-14",
+     "2026 PDC Asian Championship",
+     "Last 32",
+     "Sonny Millo Balagat",
+     "L",
+     "1-2",
+     87.04
+    ],
+    [
+     "2026-09-14",
+     "2026 PDC Asian Championship",
+     "Round one group",
+     "Sho Okano",
+     "W",
+     "5-2",
+     92.49
+    ],
+    [
+     "2026-09-14",
+     "2026 PDC Asian Championship",
+     "Round one group",
+     "Muhammad-Asrimin Bin-Awg-Haji-Alim",
+     "W",
+     "5-0",
+     87.38
+    ]
    ]
   },
   "davechisnall": {
@@ -902,6 +1945,64 @@
    "form": [
     88.32,
     94.96
+   ],
+   "pr": {
+    "rank": 33,
+    "age": 46,
+    "country": "England",
+    "nick": "Chizzy",
+    "titles": 33,
+    "finals": 68,
+    "cavg": 95.56,
+    "tvavg": 114.17,
+    "matches": 2268
+   },
+   "last": [
+    [
+     "2026-12-23",
+     "2027 PDC World Championship",
+     "Last 64",
+     "Damon Heta",
+     "W",
+     "3-1",
+     94.96
+    ],
+    [
+     "2026-12-19",
+     "2027 PDC World Championship",
+     "Last 128",
+     "Lisa Ashton",
+     "W",
+     "3-0",
+     88.32
+    ],
+    [
+     "2026-11-27",
+     "2026 Players Championship Finals",
+     "Last 64",
+     "Gabriel Clemens",
+     "L",
+     "4-6",
+     87.99
+    ],
+    [
+     "2026-11-06",
+     "2026 Grand Slam of Darts Qualifier",
+     "Qualifier Final round",
+     "Bradley Brooks",
+     "L",
+     "2-5",
+     88.47
+    ],
+    [
+     "2026-11-06",
+     "2026 Grand Slam of Darts Qualifier",
+     "Qualifier Last 40",
+     "Sietse Lap",
+     "W",
+     "5-3",
+     86.19
+    ]
    ]
   },
   "lisaashton": {
@@ -987,6 +2088,64 @@
     91.94,
     89.56,
     93.58
+   ],
+   "pr": {
+    "rank": 20,
+    "age": 38,
+    "country": "Netherlands",
+    "nick": "The Machine Gun",
+    "titles": 6,
+    "finals": 14,
+    "cavg": 93.69,
+    "tvavg": 108.94,
+    "matches": 1404
+   },
+   "last": [
+    [
+     "2026-12-27",
+     "2027 PDC World Championship",
+     "Last 32",
+     "Adam Gawlas",
+     "W",
+     "4-2",
+     93.58
+    ],
+    [
+     "2026-12-20",
+     "2027 PDC World Championship",
+     "Last 64",
+     "Ricky Evans",
+     "W",
+     "3-0",
+     89.56
+    ],
+    [
+     "2026-12-17",
+     "2027 PDC World Championship",
+     "Last 128",
+     "Jesus Salate",
+     "W",
+     "3-0",
+     91.94
+    ],
+    [
+     "2026-11-28",
+     "2026 Players Championship Finals",
+     "Last 32",
+     "Ryan Searle",
+     "L",
+     "3-6",
+     97.62
+    ],
+    [
+     "2026-11-27",
+     "2026 Players Championship Finals",
+     "Last 64",
+     "Keane Barry",
+     "W",
+     "6-5",
+     94.13
+    ]
    ]
   },
   "rickyevans": {
@@ -1061,6 +2220,64 @@
    "form": [
     86.2,
     93.19
+   ],
+   "pr": {
+    "rank": 9,
+    "age": 41,
+    "country": "England",
+    "nick": "The Bullet",
+    "titles": 46,
+    "finals": 77,
+    "cavg": 95.07,
+    "tvavg": 111.33,
+    "matches": 1859
+   },
+   "last": [
+    [
+     "2026-12-22",
+     "2027 PDC World Championship",
+     "Last 64",
+     "Lukas Wenig",
+     "W",
+     "3-0",
+     93.19
+    ],
+    [
+     "2026-12-17",
+     "2027 PDC World Championship",
+     "Last 128",
+     "Motomu Sakai",
+     "W",
+     "3-0",
+     86.2
+    ],
+    [
+     "2026-11-29",
+     "2026 Players Championship Finals",
+     "Quarter-finals",
+     "Tommy Morris",
+     "L",
+     "6-10",
+     97.27
+    ],
+    [
+     "2026-11-28",
+     "2026 Players Championship Finals",
+     "Last 16",
+     "Sebastian Białecki",
+     "W",
+     "10-9",
+     99.88
+    ],
+    [
+     "2026-11-28",
+     "2026 Players Championship Finals",
+     "Last 32",
+     "Luke Woodhouse",
+     "W",
+     "6-2",
+     104.71
+    ]
    ]
   },
   "lukaswenig": {
@@ -1316,22 +2533,7 @@
    "avg": [
     99.41,
     87.54
-   ],
-   "x": {
-    "legs": [
-     14,
-     5
-    ],
-    "180": [
-     6,
-     4
-    ],
-    "hco": [
-     72,
-     100
-    ],
-    "leg1": 0
-   }
+   ]
   },
   {
    "id": "wm646597",
@@ -1358,22 +2560,7 @@
    "avg": [
     92.19,
     96.64
-   ],
-   "x": {
-    "legs": [
-     10,
-     14
-    ],
-    "180": [
-     7,
-     10
-    ],
-    "hco": [
-     81,
-     160
-    ],
-    "leg1": 0
-   }
+   ]
   },
   {
    "id": "wm646600",
@@ -1680,6 +2867,961 @@
    "status": "up"
   }
  ],
- "event": {},
- "updated": "2026-12-28T15:38:26Z"
+ "updated": "2026-12-28T15:48:41Z",
+ "events": {
+  "PDC World Darts Championship": {
+   "from": "2026-12-11",
+   "to": "2027-01-03",
+   "venue": "Alexandra Palace",
+   "city": "London",
+   "tv": "Sky Sports",
+   "prize": "£1,000,000",
+   "field": "128 players",
+   "holder": "Luke Littler",
+   "about": "The biggest event in darts, held at Alexandra Palace every Christmas and New Year. This year it has moved into the Great Hall, which holds more than 5,000 fans a session. Everyone starts in the first round, and the winner needs seven wins.",
+   "format": [
+    [
+     "First and second round",
+     "Best of 5 sets"
+    ],
+    [
+     "Third round and last 16",
+     "Best of 7 sets"
+    ],
+    [
+     "Quarter-finals",
+     "Best of 9 sets"
+    ],
+    [
+     "Semi-finals",
+     "Best of 11 sets"
+    ],
+    [
+     "Final",
+     "Best of 13 sets"
+    ]
+   ],
+   "photos": [],
+   "results": [
+    [
+     "First round",
+     "Joe Cullen",
+     "Tommy Morris",
+     3,
+     1,
+     96.96,
+     91.54
+    ],
+    [
+     "First round",
+     "Max Hopp",
+     "Greg Ritchie",
+     3,
+     2,
+     97.73,
+     93.94
+    ],
+    [
+     "First round",
+     "Luke Littler",
+     "Christian Kist",
+     3,
+     0,
+     102.1,
+     91.75
+    ],
+    [
+     "First round",
+     "Jeffrey de Graaf",
+     "David Fidler",
+     3,
+     0,
+     94.98,
+     86.31
+    ],
+    [
+     "First round",
+     "Scott Williams",
+     "Jeffrey de Zwaan",
+     3,
+     0,
+     93.59,
+     85.27
+    ],
+    [
+     "First round",
+     "Cameron Menzies",
+     "Jack Drayton",
+     0,
+     3,
+     88.57,
+     89.84
+    ],
+    [
+     "First round",
+     "Callan Rydz",
+     "Kaya Baysal",
+     3,
+     0,
+     93.24,
+     92.91
+    ],
+    [
+     "First round",
+     "Wessel Nijman",
+     "Jamai van den Herik",
+     3,
+     2,
+     95.55,
+     93.05
+    ],
+    [
+     "First round",
+     "Maik Kuivenhoven",
+     "Adam Sevada",
+     2,
+     3,
+     83.49,
+     87.51
+    ],
+    [
+     "First round",
+     "Niels Zonneveld",
+     "Gary Mawson",
+     3,
+     0,
+     97.73,
+     86.42
+    ],
+    [
+     "First round",
+     "James Wade",
+     "Beau Greaves",
+     0,
+     3,
+     83.34,
+     94.81
+    ],
+    [
+     "First round",
+     "Gabriel Clemens",
+     "Mal Cuming",
+     3,
+     2,
+     89.86,
+     92.18
+    ],
+    [
+     "First round",
+     "Ian White",
+     "Kam Weng Cheng",
+     3,
+     0,
+     96.39,
+     85.97
+    ],
+    [
+     "First round",
+     "Connor Scutt",
+     "Carl Wilson",
+     3,
+     1,
+     100.1,
+     80.76
+    ],
+    [
+     "First round",
+     "Andrew Gilding",
+     "Lok Yin Lee",
+     3,
+     0,
+     96.58,
+     84.91
+    ],
+    [
+     "First round",
+     "Chris Dobey",
+     "Cor Dekker",
+     2,
+     3,
+     96.58,
+     91.98
+    ],
+    [
+     "First round",
+     "Madars Razma",
+     "Paolo Nebrida",
+     1,
+     3,
+     85.23,
+     87.22
+    ],
+    [
+     "First round",
+     "Lukas Wenig",
+     "Vicky Pruim",
+     3,
+     0,
+     82.42,
+     75.31
+    ],
+    [
+     "First round",
+     "Gian van Veen",
+     "Fred Krueger",
+     3,
+     0,
+     100.95,
+     78.02
+    ],
+    [
+     "First round",
+     "Gary Anderson",
+     "Jurjen van der Velde",
+     3,
+     0,
+     93.94,
+     77.89
+    ],
+    [
+     "First round",
+     "Kim Huybrechts",
+     "Haruki Muramatsu",
+     0,
+     3,
+     86.93,
+     92.46
+    ],
+    [
+     "First round",
+     "Rob Cross",
+     "Derek Coulson",
+     3,
+     0,
+     97.11,
+     89.81
+    ],
+    [
+     "First round",
+     "Ross Smith",
+     "Rusty-Jake Rodriguez",
+     3,
+     1,
+     99.47,
+     90.57
+    ],
+    [
+     "First round",
+     "Michael Smith",
+     "Brody Klinge",
+     3,
+     0,
+     105.98,
+     89.3
+    ],
+    [
+     "First round",
+     "Justin Hood",
+     "Daniel Larsson",
+     3,
+     1,
+     93.6,
+     86.8
+    ],
+    [
+     "First round",
+     "Daryl Gurney",
+     "Andras Borbely",
+     3,
+     0,
+     88.41,
+     82.9
+    ],
+    [
+     "First round",
+     "Alan Soutar",
+     "Alexander Merkx",
+     3,
+     0,
+     96.69,
+     89.03
+    ],
+    [
+     "First round",
+     "Ryan Searle",
+     "Tom Sykes",
+     3,
+     2,
+     95.96,
+     100.3
+    ],
+    [
+     "First round",
+     "Cristo Reyes",
+     "Archie Self",
+     1,
+     3,
+     86.46,
+     88.31
+    ],
+    [
+     "First round",
+     "James Hurrell",
+     "Charlie Manby",
+     2,
+     3,
+     90.5,
+     90.69
+    ],
+    [
+     "First round",
+     "Jonny Clayton",
+     "Joe Hunt",
+     2,
+     3,
+     93.62,
+     87.45
+    ],
+    [
+     "First round",
+     "Damon Heta",
+     "Anton Ostlund",
+     3,
+     2,
+     92.09,
+     86.92
+    ],
+    [
+     "First round",
+     "Sebastian Bialecki",
+     "Christian Perez",
+     1,
+     3,
+     89.7,
+     93.1
+    ],
+    [
+     "First round",
+     "Rob Owen",
+     "David Cameron",
+     3,
+     0,
+     104.01,
+     92.53
+    ],
+    [
+     "First round",
+     "Kevin Doets",
+     "Dawid Herberg",
+     3,
+     0,
+     84.45,
+     74.1
+    ],
+    [
+     "First round",
+     "Josh Rock",
+     "Adam Gawlas",
+     1,
+     3,
+     86.97,
+     89.9
+    ],
+    [
+     "First round",
+     "Karel Sedlacek",
+     "David Munyua",
+     3,
+     0,
+     80.93,
+     76.27
+    ],
+    [
+     "First round",
+     "Raymond van Barneveld",
+     "Gemma Hayter",
+     3,
+     1,
+     84.73,
+     72.82
+    ],
+    [
+     "First round",
+     "Luke Humphries",
+     "Owen Bates",
+     3,
+     0,
+     96.76,
+     91.84
+    ],
+    [
+     "First round",
+     "Niko Springer",
+     "Tom Bissell",
+     3,
+     2,
+     91.25,
+     84.55
+    ],
+    [
+     "First round",
+     "Mensur Suljovic",
+     "Stef Kosters",
+     3,
+     0,
+     88.2,
+     81.74
+    ],
+    [
+     "First round",
+     "Ritchie Edhouse",
+     "Darius Labanauskas",
+     3,
+     1,
+     92.25,
+     88.36
+    ],
+    [
+     "First round",
+     "Dirk van Duijvenbode",
+     "Rudie van Staden",
+     3,
+     1,
+     88.92,
+     88.83
+    ],
+    [
+     "First round",
+     "Stephen Bunting",
+     "Motomu Sakai",
+     3,
+     0,
+     86.2,
+     82.87
+    ],
+    [
+     "First round",
+     "Bradley Brooks",
+     "Paul Krohne",
+     3,
+     2,
+     82.68,
+     83.13
+    ],
+    [
+     "First round",
+     "Jermaine Wattimena",
+     "Jesus Salate",
+     3,
+     0,
+     91.94,
+     88.25
+    ],
+    [
+     "First round",
+     "Gerwyn Price",
+     "Raymond Smith",
+     2,
+     3,
+     90.11,
+     92.52
+    ],
+    [
+     "First round",
+     "Ricky Evans",
+     "Darryl Pilgrim",
+     3,
+     0,
+     88.27,
+     86.1
+    ],
+    [
+     "First round",
+     "Brendan Dolan",
+     "Ryuta Arihara",
+     2,
+     3,
+     91.28,
+     90.99
+    ],
+    [
+     "First round",
+     "Ryan Joyce",
+     "Leon Weber",
+     3,
+     2,
+     89.49,
+     81.87
+    ],
+    [
+     "First round",
+     "Peter Wright",
+     "Henry Coates",
+     1,
+     3,
+     89.0,
+     99.17
+    ],
+    [
+     "First round",
+     "Martin Schindler",
+     "Mario Vandenbogaerde",
+     3,
+     1,
+     95.98,
+     86.41
+    ],
+    [
+     "First round",
+     "Mickey Mansell",
+     "Cam Crabtree",
+     0,
+     3,
+     84.27,
+     86.8
+    ],
+    [
+     "First round",
+     "Keane Barry",
+     "Fallon Sherrock",
+     3,
+     1,
+     94.46,
+     85.28
+    ],
+    [
+     "First round",
+     "Michael van Gerwen",
+     "Jose Marques",
+     3,
+     0,
+     96.19,
+     93.96
+    ],
+    [
+     "First round",
+     "William O'Connor",
+     "Lihao Wen",
+     3,
+     0,
+     95.53,
+     85.17
+    ],
+    [
+     "First round",
+     "Richard Veenstra",
+     "Man Lok Leung",
+     0,
+     3,
+     86.48,
+     90.23
+    ],
+    [
+     "First round",
+     "Dave Chisnall",
+     "Lisa Ashton",
+     3,
+     0,
+     88.32,
+     80.43
+    ],
+    [
+     "First round",
+     "Krzysztof Ratajski",
+     "Jim Long",
+     3,
+     0,
+     97.48,
+     88.33
+    ],
+    [
+     "First round",
+     "Danny Noppert",
+     "Brayden Hall",
+     3,
+     2,
+     93.19,
+     83.63
+    ],
+    [
+     "First round",
+     "Mike De Decker",
+     "Nitin Kumar",
+     2,
+     3,
+     84.54,
+     85.88
+    ],
+    [
+     "First round",
+     "Ricardo Pietreczko",
+     "Daniel Klose",
+     3,
+     0,
+     92.34,
+     89.43
+    ],
+    [
+     "First round",
+     "Nathan Aspinall",
+     "Jimmy van Schie",
+     3,
+     1,
+     104.56,
+     94.95
+    ],
+    [
+     "First round",
+     "Luke Woodhouse",
+     "Ben Robb",
+     3,
+     1,
+     97.54,
+     85.96
+    ],
+    [
+     "Second round",
+     "Cor Dekker",
+     "Ian White",
+     3,
+     1,
+     88.08,
+     88.76
+    ],
+    [
+     "Second round",
+     "Andrew Gilding",
+     "Haruki Muramatsu",
+     3,
+     1,
+     92.6,
+     90.11
+    ],
+    [
+     "Second round",
+     "Jack Drayton",
+     "Jeffrey de Graaf",
+     3,
+     2,
+     99.12,
+     91.79
+    ],
+    [
+     "Second round",
+     "Joe Cullen",
+     "Scott Williams",
+     0,
+     3,
+     96.34,
+     93.85
+    ],
+    [
+     "Second round",
+     "Kevin Doets",
+     "Connor Scutt",
+     3,
+     1,
+     100.3,
+     94.03
+    ],
+    [
+     "Second round",
+     "Beau Greaves",
+     "Gabriel Clemens",
+     3,
+     2,
+     97.88,
+     89.59
+    ],
+    [
+     "Second round",
+     "Luke Littler",
+     "Adam Sevada",
+     3,
+     0,
+     96.09,
+     87.84
+    ],
+    [
+     "Second round",
+     "Jermaine Wattimena",
+     "Ricky Evans",
+     3,
+     0,
+     89.56,
+     88.19
+    ],
+    [
+     "Second round",
+     "William O'Connor",
+     "Ritchie Edhouse",
+     2,
+     3,
+     95.21,
+     95.48
+    ],
+    [
+     "Second round",
+     "Krzysztof Ratajski",
+     "Christian Perez",
+     3,
+     1,
+     93.76,
+     84.28
+    ],
+    [
+     "Second round",
+     "Adam Gawlas",
+     "Charlie Manby",
+     3,
+     1,
+     94.95,
+     94.38
+    ],
+    [
+     "Second round",
+     "Rob Cross",
+     "Ricardo Pietreczko",
+     3,
+     0,
+     98.36,
+     88.47
+    ],
+    [
+     "Second round",
+     "Martin Schindler",
+     "Karel Sedlacek",
+     3,
+     0,
+     94.88,
+     94.88
+    ],
+    [
+     "Second round",
+     "Joe Hunt",
+     "Archie Self",
+     2,
+     3,
+     96.13,
+     96.0
+    ],
+    [
+     "Second round",
+     "Luke Humphries",
+     "Bradley Brooks",
+     3,
+     0,
+     98.58,
+     90.79
+    ],
+    [
+     "Second round",
+     "Nathan Aspinall",
+     "Callan Rydz",
+     1,
+     3,
+     97.09,
+     90.96
+    ],
+    [
+     "Second round",
+     "Daryl Gurney",
+     "Mensur Suljovic",
+     3,
+     2,
+     96.4,
+     96.31
+    ],
+    [
+     "Second round",
+     "Niels Zonneveld",
+     "Paolo Nebrida",
+     3,
+     2,
+     88.24,
+     86.58
+    ],
+    [
+     "Second round",
+     "Danny Noppert",
+     "Justin Hood",
+     1,
+     3,
+     94.35,
+     97.18
+    ],
+    [
+     "Second round",
+     "Stephen Bunting",
+     "Lukas Wenig",
+     3,
+     0,
+     93.19,
+     83.81
+    ],
+    [
+     "Second round",
+     "Dirk van Duijvenbode",
+     "Raymond van Barneveld",
+     1,
+     3,
+     93.54,
+     93.33
+    ],
+    [
+     "Second round",
+     "Gary Anderson",
+     "Michael Smith",
+     3,
+     0,
+     98.18,
+     89.25
+    ],
+    [
+     "Second round",
+     "Gian van Veen",
+     "Henry Coates",
+     3,
+     0,
+     103.64,
+     92.78
+    ],
+    [
+     "Second round",
+     "Ross Smith",
+     "Rob Owen",
+     3,
+     1,
+     102.0,
+     92.35
+    ],
+    [
+     "Second round",
+     "Niko Springer",
+     "Ryuta Arihara",
+     3,
+     1,
+     92.99,
+     88.75
+    ],
+    [
+     "Second round",
+     "Ryan Joyce",
+     "Nitin Kumar",
+     3,
+     0,
+     88.82,
+     78.84
+    ],
+    [
+     "Second round",
+     "Raymond Smith",
+     "Alan Soutar",
+     2,
+     3,
+     88.7,
+     89.35
+    ],
+    [
+     "Second round",
+     "Luke Woodhouse",
+     "Man Lok Leung",
+     2,
+     3,
+     93.35,
+     92.84
+    ],
+    [
+     "Second round",
+     "Wessel Nijman",
+     "Max Hopp",
+     0,
+     3,
+     91.32,
+     100.64
+    ],
+    [
+     "Second round",
+     "Ryan Searle",
+     "Cam Crabtree",
+     1,
+     3,
+     93.88,
+     91.23
+    ],
+    [
+     "Second round",
+     "Michael van Gerwen",
+     "Keane Barry",
+     3,
+     1,
+     97.61,
+     99.73
+    ],
+    [
+     "Second round",
+     "Damon Heta",
+     "Dave Chisnall",
+     1,
+     3,
+     87.98,
+     94.96
+    ],
+    [
+     "Third round",
+     "Adam Gawlas",
+     "Jermaine Wattimena",
+     2,
+     4,
+     88.79,
+     93.58
+    ],
+    [
+     "Third round",
+     "Cor Dekker",
+     "Kevin Doets",
+     4,
+     1,
+     97.34,
+     96.56
+    ],
+    [
+     "Third round",
+     "Callan Rydz",
+     "Rob Cross",
+     0,
+     4,
+     100.98,
+     102.18
+    ],
+    [
+     "Third round",
+     "Martin Schindler",
+     "Krzysztof Ratajski",
+     4,
+     2,
+     98.98,
+     101.96
+    ],
+    [
+     "Third round",
+     "Beau Greaves",
+     "Jack Drayton",
+     4,
+     2,
+     98.97,
+     95.86
+    ],
+    [
+     "Third round",
+     "Luke Littler",
+     "Scott Williams",
+     4,
+     2,
+     102.13,
+     99.2
+    ]
+   ]
+  }
+ }
 }
