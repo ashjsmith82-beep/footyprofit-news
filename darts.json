@@ -2901,7 +2901,29 @@
      "Best of 13 sets"
     ]
    ],
-   "photos": [],
+   "photos": [
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/PDC_World_Darts_Championship_2016.jpg/1280px-PDC_World_Darts_Championship_2016.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:PDC_World_Darts_Championship_2016.jpg",
+     "by": "TWsk",
+     "lic": "CC BY-SA 4.0",
+     "alt": "The World Championship stage in December 2015"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Crowd_in_Alexandra_Palace_%284236250773%29.jpg/1280px-Crowd_in_Alexandra_Palace_%284236250773%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Crowd_in_Alexandra_Palace_(4236250773).jpg",
+     "by": "sachab",
+     "lic": "CC BY 2.0",
+     "alt": "Darts fans at Alexandra Palace"
+    },
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/4/41/Great_Hall_Alexandra_Palace_-_geograph.org.uk_-_41020.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Great_Hall_Alexandra_Palace_-_geograph.org.uk_-_41020.jpg",
+     "by": "Christine Matthews",
+     "lic": "CC BY-SA 2.0",
+     "alt": "The Great Hall, this year’s venue"
+    }
+   ],
    "results": [
     [
      "First round",
