@@ -19,7 +19,8 @@
    "co": 35.68,
    "form": [
     88.31,
-    96.0
+    96.0,
+    92.19
    ]
   },
   "andrewgilding": {
@@ -29,7 +30,8 @@
    "co": 39.24,
    "form": [
     96.58,
-    92.6
+    92.6,
+    96.64
    ],
    "pr": {
     "rank": 26,
@@ -43,6 +45,15 @@
     "matches": 1505
    },
    "last": [
+    [
+     "2026-12-28",
+     "2027 PDC World Championship",
+     "Last 32",
+     "Archie Self",
+     "W",
+     "4-2",
+     96.64
+    ],
     [
      "2026-12-20",
      "2027 PDC World Championship",
@@ -78,15 +89,6 @@
      "L",
      "1-5",
      89.1
-    ],
-    [
-     "2026-11-15",
-     "2026 Grand Slam of Darts",
-     "Round one group",
-     "Charlie Manby",
-     "W",
-     "5-4",
-     81.51
     ]
    ]
   },
@@ -97,7 +99,8 @@
    "co": 38.58,
    "form": [
     93.6,
-    97.18
+    97.18,
+    93.44
    ]
   },
   "garyanderson": {
@@ -107,7 +110,8 @@
    "co": 40.25,
    "form": [
     93.94,
-    98.18
+    98.18,
+    103.23
    ],
    "pr": {
     "rank": 19,
@@ -121,6 +125,15 @@
     "matches": 2425
    },
    "last": [
+    [
+     "2026-12-28",
+     "2027 PDC World Championship",
+     "Last 32",
+     "Justin Hood",
+     "W",
+     "4-1",
+     103.23
+    ],
     [
      "2026-12-22",
      "2027 PDC World Championship",
@@ -156,15 +169,6 @@
      "L",
      "3-6",
      85.97
-    ],
-    [
-     "2026-11-05",
-     "2026 PC 34 Leicester Players Championships",
-     "Last 128",
-     "Andy Boulton",
-     "W",
-     "6-2",
-     96.86
     ]
    ]
   },
@@ -175,7 +179,8 @@
    "co": 41.65,
    "form": [
     99.47,
-    102.0
+    102.0,
+    102.92
    ],
    "pr": {
     "rank": 6,
@@ -189,6 +194,15 @@
     "matches": 1571
    },
    "last": [
+    [
+     "2026-12-28",
+     "2027 PDC World Championship",
+     "Last 32",
+     "Niels Zonneveld",
+     "W",
+     "4-1",
+     102.92
+    ],
     [
      "2026-12-22",
      "2027 PDC World Championship",
@@ -224,15 +238,6 @@
      "W",
      "5-4",
      91.74
-    ],
-    [
-     "2026-11-14",
-     "2026 Grand Slam of Darts",
-     "Round one group",
-     "Rusty-Jake Rodriguez",
-     "L",
-     "3-5",
-     86.51
     ]
    ]
   },
@@ -243,7 +248,8 @@
    "co": 38.33,
    "form": [
     97.73,
-    88.24
+    88.24,
+    99.94
    ],
    "pr": {
     "rank": 27,
@@ -311,7 +317,8 @@
    "co": 40.82,
    "form": [
     96.76,
-    98.58
+    98.58,
+    102.32
    ],
    "pr": {
     "rank": 4,
@@ -325,6 +332,15 @@
     "matches": 1630
    },
    "last": [
+    [
+     "2026-12-28",
+     "2027 PDC World Championship",
+     "Last 32",
+     "Ritchie Edhouse",
+     "W",
+     "4-0",
+     102.75
+    ],
     [
      "2026-12-21",
      "2027 PDC World Championship",
@@ -360,15 +376,6 @@
      "W",
      "6-3",
      106.48
-    ],
-    [
-     "2026-11-27",
-     "2026 Players Championship Finals",
-     "Last 64",
-     "Darryl Pilgrim",
-     "W",
-     "6-3",
-     93.32
     ]
    ]
   },
@@ -379,7 +386,8 @@
    "co": 38.25,
    "form": [
     92.25,
-    95.48
+    95.48,
+    93.72
    ],
    "pr": {
     "rank": 58,
@@ -447,7 +455,8 @@
    "co": 41.83,
    "form": [
     100.95,
-    103.64
+    103.64,
+    94.83
    ],
    "pr": {
     "rank": 2,
@@ -515,7 +524,8 @@
    "co": 38.99,
    "form": [
     88.41,
-    96.4
+    96.4,
+    96.36
    ],
    "pr": {
     "rank": 32,
@@ -529,6 +539,15 @@
     "matches": 1772
    },
    "last": [
+    [
+     "2026-12-28",
+     "2027 PDC World Championship",
+     "Last 32",
+     "Gian van Veen",
+     "W",
+     "4-3",
+     96.36
+    ],
     [
      "2026-12-22",
      "2027 PDC World Championship",
@@ -564,15 +583,6 @@
      "L",
      "4-5",
      88.73
-    ],
-    [
-     "2026-11-05",
-     "2026 PC 34 Leicester Players Championships",
-     "Last 16",
-     "Danny Noppert",
-     "L",
-     "3-6",
-     90.45
     ]
    ]
   },
@@ -605,9 +615,9 @@
     "nick": "Beau 'n' Arrow",
     "titles": 168,
     "finals": 195,
-    "cavg": 88.56,
+    "cavg": 88.57,
     "tvavg": 105.85,
-    "matches": 1441
+    "matches": 1442
    },
    "last": [
     [
@@ -685,9 +695,9 @@
     "nick": "The Nuke",
     "titles": 72,
     "finals": 86,
-    "cavg": 97.6,
+    "cavg": 97.61,
     "tvavg": 115.96,
-    "matches": 835
+    "matches": 836
    },
    "last": [
     [
@@ -777,9 +787,9 @@
     "nick": "The Sheriff",
     "titles": 4,
     "finals": 11,
-    "cavg": 86.59,
-    "tvavg": 94.88,
-    "matches": 539
+    "cavg": 86.61,
+    "tvavg": 97.34,
+    "matches": 540
    },
    "last": [
     [
@@ -868,9 +878,9 @@
     "nick": "Voltage",
     "titles": 26,
     "finals": 54,
-    "cavg": 96.63,
+    "cavg": 96.64,
     "tvavg": 114.32,
-    "matches": 1543
+    "matches": 1544
    },
    "last": [
     [
@@ -1243,7 +1253,8 @@
    "co": 36.07,
    "form": [
     96.69,
-    89.35
+    89.35,
+    99.41
    ],
    "pr": {
     "rank": 54,
@@ -1252,11 +1263,20 @@
     "nick": "Soots",
     "titles": 4,
     "finals": 15,
-    "cavg": 91.83,
+    "cavg": 91.84,
     "tvavg": 103.88,
-    "matches": 695
+    "matches": 696
    },
    "last": [
+    [
+     "2026-12-28",
+     "2027 PDC World Championship",
+     "Last 32",
+     "Niko Springer",
+     "W",
+     "4-1",
+     99.41
+    ],
     [
      "2026-12-23",
      "2027 PDC World Championship",
@@ -1292,15 +1312,6 @@
      "L",
      "4-5",
      98.19
-    ],
-    [
-     "2026-11-15",
-     "2026 Grand Slam of Darts",
-     "Round one group",
-     "Lisa Ashton",
-     "W",
-     "5-2",
-     84.85
     ]
    ]
   },
@@ -1444,7 +1455,8 @@
    "co": 38.53,
    "form": [
     91.25,
-    92.99
+    92.99,
+    87.54
    ]
   },
   "tombissell": {
@@ -1840,9 +1852,9 @@
     "nick": "The Wall",
     "titles": 11,
     "finals": 16,
-    "cavg": 93.66,
+    "cavg": 93.67,
     "tvavg": 110,
-    "matches": 1425
+    "matches": 1426
    },
    "last": [
     [
@@ -2214,7 +2226,7 @@
     "finals": 14,
     "cavg": 93.69,
     "tvavg": 108.94,
-    "matches": 1404
+    "matches": 1405
    },
    "last": [
     [
@@ -2459,6 +2471,30 @@
     92.52,
     88.7
    ]
+  },
+  "ptoversinsmith": {
+   "n": "1pt over 17.5 180s in Smith",
+   "avg": 96.05,
+   "m180": 0.34,
+   "co": 41.65
+  },
+  "zonneveldatevensbestprice": {
+   "n": "Zonneveld at evens (Best Price)",
+   "avg": 94.15,
+   "m180": 0.34,
+   "co": 38.33
+  },
+  "ptundersinmvg": {
+   "n": "1pt under 8.5 180s in MVG",
+   "avg": 96.28,
+   "m180": 0.27,
+   "co": 38.49
+  },
+  "joyceatgeneral": {
+   "n": "Joyce at 11/8 (General)",
+   "avg": 90.75,
+   "m180": 0.16,
+   "co": 41.63
   }
  },
  "matches": [
@@ -2862,7 +2898,15 @@
     "ENG",
     "NED"
    ],
-   "status": "up"
+   "status": "done",
+   "score": [
+    4,
+    1
+   ],
+   "avg": [
+    102.92,
+    99.94
+   ]
   },
   {
    "id": "wm646595",
@@ -2881,7 +2925,15 @@
     "ENG",
     "ENG"
    ],
-   "status": "up"
+   "status": "done",
+   "score": [
+    4,
+    0
+   ],
+   "avg": [
+    102.75,
+    93.72
+   ]
   },
   {
    "id": "wm646599",
@@ -2900,7 +2952,15 @@
     "NED",
     "NIR"
    ],
-   "status": "up"
+   "status": "done",
+   "score": [
+    3,
+    4
+   ],
+   "avg": [
+    94.83,
+    96.36
+   ]
   },
   {
    "id": "wm646604",
@@ -2919,7 +2979,15 @@
     "ENG",
     "HKG"
    ],
-   "status": "up"
+   "status": "done",
+   "score": [
+    4,
+    2
+   ],
+   "avg": [
+    93.58,
+    88.53
+   ]
   },
   {
    "id": "wm646606",
@@ -2938,7 +3006,15 @@
     "GER",
     "ENG"
    ],
-   "status": "up"
+   "status": "done",
+   "score": [
+    2,
+    4
+   ],
+   "avg": [
+    88.19,
+    93.52
+   ]
   },
   {
    "id": "wm646602",
@@ -2957,7 +3033,15 @@
     "ENG",
     "NED"
    ],
-   "status": "up"
+   "status": "done",
+   "score": [
+    4,
+    1
+   ],
+   "avg": [
+    98.32,
+    92.79
+   ]
   },
   {
    "id": "wm646605",
@@ -3021,17 +3105,36 @@
    "event": "PDC World Darts Championship",
    "start": "2026-12-30T12:45:00Z",
    "round": "Last 16",
-   "a": "Humphries / Edhouse",
+   "a": "Luke Humphries",
    "b": "Jermaine Wattimena",
    "fmt": "sets",
    "best": 7,
    "seeds": [
-    null,
+    4,
     20
    ],
    "nat": [
-    "",
+    "ENG",
     "NED"
+   ],
+   "status": "up"
+  },
+  {
+   "id": "wm646589",
+   "event": "PDC World Darts Championship",
+   "start": "2026-12-30T12:45:00Z",
+   "round": "Last 16",
+   "a": "Alan Soutar",
+   "b": "Cam Crabtree",
+   "fmt": "sets",
+   "best": 7,
+   "seeds": [
+    null,
+    null
+   ],
+   "nat": [
+    "SCO",
+    "ENG"
    ],
    "status": "up"
   },
@@ -3059,16 +3162,16 @@
    "event": "PDC World Darts Championship",
    "start": "2026-12-30T15:45:00Z",
    "round": "Last 16",
-   "a": "van Veen / Gurney",
+   "a": "Daryl Gurney",
    "b": "Gary Anderson",
    "fmt": "sets",
    "best": 7,
    "seeds": [
-    null,
+    31,
     18
    ],
    "nat": [
-    "",
+    "NIR",
     "SCO"
    ],
    "status": "up"
@@ -3078,36 +3181,17 @@
    "event": "PDC World Darts Championship",
    "start": "2026-12-30T19:15:00Z",
    "round": "Last 16",
-   "a": "Smith / Zonneveld",
-   "b": "Bunting / van Barneveld",
+   "a": "Ross Smith",
+   "b": "Stephen Bunting",
    "fmt": "sets",
    "best": 7,
    "seeds": [
-    null,
-    null
+    7,
+    10
    ],
    "nat": [
-    "",
-    ""
-   ],
-   "status": "up"
-  },
-  {
-   "id": "wm646589",
-   "event": "PDC World Darts Championship",
-   "start": "2026-12-30T20:45:00Z",
-   "round": "Last 16",
-   "a": "Alan Soutar",
-   "b": "Crabtree / Leung",
-   "fmt": "sets",
-   "best": 7,
-   "seeds": [
-    null,
-    null
-   ],
-   "nat": [
-    "SCO",
-    ""
+    "ENG",
+    "ENG"
    ],
    "status": "up"
   },
@@ -3117,7 +3201,7 @@
    "start": "2026-12-30T22:15:00Z",
    "round": "Last 16",
    "a": "van Gerwen / Joyce",
-   "b": "Hopp / Chisnall",
+   "b": "Dave Chisnall",
    "fmt": "sets",
    "best": 7,
    "seeds": [
@@ -3126,12 +3210,12 @@
    ],
    "nat": [
     "",
-    ""
+    "ENG"
    ],
    "status": "up"
   }
  ],
- "updated": "2026-12-28T18:42:34Z",
+ "updated": "2026-12-29T17:14:54Z",
  "events": {
   "PDC World Darts Championship": {
    "from": "2026-12-11",
@@ -4106,6 +4190,60 @@
      2,
      102.13,
      99.2
+    ],
+    [
+     "Third round",
+     "Alan Soutar",
+     "Niko Springer",
+     4,
+     1,
+     99.41,
+     87.54
+    ],
+    [
+     "Third round",
+     "Archie Self",
+     "Andrew Gilding",
+     2,
+     4,
+     92.19,
+     96.64
+    ],
+    [
+     "Third round",
+     "Justin Hood",
+     "Gary Anderson",
+     1,
+     4,
+     93.44,
+     103.23
+    ],
+    [
+     "Third round",
+     "Ross Smith",
+     "Niels Zonneveld",
+     4,
+     1,
+     102.92,
+     99.94
+    ],
+    [
+     "Third round",
+     "Luke Humphries",
+     "Ritchie Edhouse",
+     4,
+     0,
+     102.32,
+     93.72
+    ],
+    [
+     "Third round",
+     "Gian van Veen",
+     "Daryl Gurney",
+     3,
+     4,
+     94.83,
+     96.36
     ]
    ]
   }
