@@ -2524,7 +2524,55 @@
     88.79,
     93.58
    ],
-   "rep": "Wattimena won the first set in a deciding leg and Gawlas the second. Gawlas won the third to lead 2–1, but Wattimena raced through the fourth and won the next two. Missed doubles in the fifth set cost Gawlas."
+   "rep": "Wattimena won the first set in a deciding leg and Gawlas the second. Gawlas won the third to lead 2–1, but Wattimena raced through the fourth and won the next two. Missed doubles in the fifth set cost Gawlas.",
+   "x": {
+    "180": [
+     8,
+     6
+    ],
+    "hco": [
+     120,
+     116
+    ],
+    "legs": [
+     11,
+     14
+    ],
+    "tons": [
+     1,
+     2
+    ],
+    "co": [
+     40.7,
+     42.4
+    ],
+    "sets": [
+     [
+      2,
+      3
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      3,
+      0
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      1,
+      3
+     ]
+    ]
+   }
   },
   {
    "id": "wm646592",
@@ -2564,6 +2612,36 @@
     "co": [
      56.0,
      22.2
+    ],
+    "hco": [
+     120,
+     87
+    ],
+    "tons": [
+     1,
+     0
+    ],
+    "sets": [
+     [
+      3,
+      1
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      3,
+      0
+     ]
     ]
    },
    "rep": "Doets hit more than twice as many 180s but couldn’t finish. Dekker had a 120 checkout and won the second set in a deciding leg with a 76. Doets came from 2–0 down to take the third, then Dekker won the next two."
@@ -2598,6 +2676,40 @@
     "legs": [
      3,
      12
+    ],
+    "180": [
+     7,
+     6
+    ],
+    "hco": [
+     164,
+     145
+    ],
+    "tons": [
+     1,
+     2
+    ],
+    "co": [
+     30.0,
+     60.0
+    ],
+    "sets": [
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      1,
+      3
+     ]
     ]
    },
    "rep": "Cross was close to flawless, hitting about 60 per cent of his doubles, with finishes of 145 and 101. He averaged 119 in the third set. Rydz played well but missed darts at double 20 and double 10 that would have kept him in it."
@@ -2628,7 +2740,55 @@
     98.98,
     101.96
    ],
-   "rep": "Ratajski won the first set with a 139 finish. Schindler replied with finishes of 164 and 144, then hit a nine-dart leg to win the fifth set, the first of this tournament. A 112 finish from Ratajski only delayed the end."
+   "rep": "Ratajski won the first set with a 139 finish. Schindler replied with finishes of 164 and 144, then hit a nine-dart leg to win the fifth set, the first of this tournament. A 112 finish from Ratajski only delayed the end.",
+   "x": {
+    "180": [
+     9,
+     5
+    ],
+    "hco": [
+     164,
+     139
+    ],
+    "legs": [
+     15,
+     12
+    ],
+    "tons": [
+     3,
+     3
+    ],
+    "co": [
+     50.0,
+     40.0
+    ],
+    "sets": [
+     [
+      2,
+      3
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      3,
+      0
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      3,
+      2
+     ]
+    ]
+   }
   },
   {
    "id": "wm646593",
@@ -2656,7 +2816,56 @@
     98.97,
     95.86
    ],
-   "rep": "Drayton started six from six on his doubles and led 2–1 in sets. Then he began to miss. Greaves won the fourth set in a deciding leg and pulled away, with ten 180s and finishes of 108, 138 and 104."
+   "rep": "Drayton started six from six on his doubles and led 2–1 in sets. Then he began to miss. Greaves won the fourth set in a deciding leg and pulled away, with ten 180s and finishes of 108, 138 and 104.",
+   "x": {
+    "180": [
+     10,
+     7
+    ],
+    "hco": [
+     138,
+     150
+    ],
+    "legs": [
+     13,
+     10
+    ],
+    "tons": [
+     3,
+     3
+    ],
+    "leg1": 0,
+    "co": [
+     43.3,
+     37.0
+    ],
+    "sets": [
+     [
+      3,
+      1
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      3,
+      0
+     ]
+    ]
+   }
   },
   {
    "id": "wm646591",
@@ -2688,6 +2897,45 @@
     "hco": [
      154,
      161
+    ],
+    "180": [
+     14,
+     7
+    ],
+    "legs": [
+     15,
+     12
+    ],
+    "leg1": 1,
+    "co": [
+     39.5,
+     42.9
+    ],
+    "sets": [
+     [
+      1,
+      3
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      3,
+      2
+     ]
     ]
    },
    "rep": "Williams took the first set with a 161 finish. Littler hit 14 180s, plus finishes of 154 and 132, to lead 3–1. Williams won a close fifth set, but Littler closed it out with an 85 finish."
@@ -2821,9 +3069,25 @@
       1,
       3
      ]
+    ],
+    "180": [
+     7,
+     10
+    ],
+    "hco": [
+     81,
+     160
+    ],
+    "tons": [
+     0,
+     2
+    ],
+    "co": [
+     27.8,
+     35.0
     ]
    },
-   "rep": "Self, 17, took the first set, but Gilding won a high-class second in a deciding leg and then two more. Gilding hit a 160 finish and ten 180s. Self had a 146 finish, but missed three darts at a double early in the last set."
+   "rep": "Self, 17, took the first set, but Gilding won the second in a deciding leg and then two more. Self won the fifth to stay in it. Missed doubles hurt him in the last set, and Gilding closed it out. Gilding also had a 146 finish."
   },
   {
    "id": "wm646600",
@@ -2877,6 +3141,23 @@
       0,
       3
      ]
+    ],
+    "180": [
+     6,
+     6
+    ],
+    "hco": [
+     64,
+     167
+    ],
+    "tons": [
+     0,
+     2
+    ],
+    "leg1": 0,
+    "co": [
+     13.6,
+     86.7
     ]
    },
    "rep": "Hood won the first set, then didn’t win another leg. Anderson took 12 in a row, missing only two of 15 darts at a double. He hit a 130 finish and won the match with a 167. Hood’s missed doubles let him in."
@@ -2906,7 +3187,53 @@
    "avg": [
     102.92,
     99.94
-   ]
+   ],
+   "x": {
+    "180": [
+     9,
+     7
+    ],
+    "hco": [
+     96,
+     134
+    ],
+    "legs": [
+     12,
+     8
+    ],
+    "tons": [
+     0,
+     1
+    ],
+    "leg1": 1,
+    "co": [
+     50.0,
+     47.1
+    ],
+    "sets": [
+     [
+      0,
+      3
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      3,
+      0
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      3,
+      2
+     ]
+    ]
+   },
+   "rep": "Zonneveld won the first set without losing a leg. Smith levelled in a deciding leg with an 84 finish and took over, winning six legs in a row. Zonneveld pushed the fifth set all the way, but Smith won it with an 11-dart leg."
   },
   {
    "id": "wm646595",
@@ -2933,7 +3260,48 @@
    "avg": [
     102.75,
     93.72
-   ]
+   ],
+   "x": {
+    "180": [
+     6,
+     1
+    ],
+    "hco": [
+     74,
+     146
+    ],
+    "legs": [
+     12,
+     5
+    ],
+    "tons": [
+     0,
+     2
+    ],
+    "co": [
+     42.9,
+     45.5
+    ],
+    "sets": [
+     [
+      3,
+      1
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      3,
+      1
+     ]
+    ]
+   },
+   "rep": "Humphries won the first two sets with little trouble. Edhouse came from two legs down to level the third, but Humphries took the decider in 13 darts. Edhouse led early in the fourth, then missed four darts at a double, and Humphries finished with a 12-dart leg."
   },
   {
    "id": "wm646599",
@@ -2960,7 +3328,61 @@
    "avg": [
     94.83,
     96.36
-   ]
+   ],
+   "x": {
+    "180": [
+     9,
+     2
+    ],
+    "hco": [
+     110,
+     164
+    ],
+    "legs": [
+     11,
+     14
+    ],
+    "tons": [
+     1,
+     4
+    ],
+    "leg1": 0,
+    "co": [
+     28.2,
+     41.2
+    ],
+    "sets": [
+     [
+      1,
+      3
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      3,
+      0
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      3
+     ]
+    ]
+   },
+   "rep": "Van Veen lost a scrappy first set, then won three in a row. Gurney won nine of the last ten legs, helped by finishes of 164, 104 and 110. Van Veen missed 28 darts at a double, including five in the final set."
   },
   {
    "id": "wm646604",
@@ -2987,7 +3409,57 @@
    "avg": [
     93.58,
     88.53
-   ]
+   ],
+   "x": {
+    "180": [
+     7,
+     8
+    ],
+    "hco": [
+     136,
+     130
+    ],
+    "legs": [
+     16,
+     9
+    ],
+    "tons": [
+     1,
+     2
+    ],
+    "leg1": 0,
+    "co": [
+     30.8,
+     24.3
+    ],
+    "sets": [
+     [
+      3,
+      0
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      3,
+      0
+     ]
+    ]
+   },
+   "rep": "Leung missed 11 darts at a double in the first set but levelled at 1–1. Crabtree won a tight third set in a deciding leg and pulled clear, missed a match dart in the fifth, then broke in the sixth after Leung missed ten doubles in one leg."
   },
   {
    "id": "wm646606",
@@ -3014,7 +3486,57 @@
    "avg": [
     88.19,
     93.52
-   ]
+   ],
+   "x": {
+    "180": [
+     6,
+     6
+    ],
+    "hco": [
+     112,
+     86
+    ],
+    "legs": [
+     12,
+     13
+    ],
+    "tons": [
+     1,
+     0
+    ],
+    "leg1": 1,
+    "co": [
+     32.4,
+     37.1
+    ],
+    "sets": [
+     [
+      3,
+      1
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      3,
+      0
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      2,
+      3
+     ]
+    ]
+   },
+   "rep": "Hopp took the first set but paid for missed doubles in the second. Chisnall won the third with a 13-dart leg, and Hopp hit back to level again. Chisnall broke to win the fifth, then took the deciding leg of the sixth in 11 darts."
   },
   {
    "id": "wm646602",
@@ -3041,7 +3563,49 @@
    "avg": [
     98.32,
     92.79
-   ]
+   ],
+   "x": {
+    "180": [
+     8,
+     5
+    ],
+    "hco": [
+     131,
+     116
+    ],
+    "legs": [
+     14,
+     6
+    ],
+    "tons": [
+     2,
+     1
+    ],
+    "leg1": 1,
+    "sets": [
+     [
+      3,
+      1
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      3,
+      0
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      3,
+      0
+     ]
+    ]
+   },
+   "rep": "Bunting punished van Barneveld’s missed doubles to win the first three sets. Van Barneveld survived a match dart and took the fourth with a 61 finish. Bunting didn’t lose another leg and won it with a 130 finish on the bull."
   },
   {
    "id": "wm646605",
@@ -3060,7 +3624,11 @@
     "NED",
     "ENG"
    ],
-   "status": "up"
+   "status": "up",
+   "h2h": [
+    10,
+    4
+   ]
   },
   {
    "id": "wm646584",
@@ -3079,7 +3647,11 @@
     "ENG",
     "ENG"
    ],
-   "status": "up"
+   "status": "up",
+   "h2h": [
+    1,
+    2
+   ]
   },
   {
    "id": "wm646583",
@@ -3155,7 +3727,11 @@
     "ENG",
     "GER"
    ],
-   "status": "up"
+   "status": "up",
+   "h2h": [
+    5,
+    0
+   ]
   },
   {
    "id": "wm646587",
@@ -3215,7 +3791,7 @@
    "status": "up"
   }
  ],
- "updated": "2026-12-29T17:14:54Z",
+ "updated": "2026-12-29T17:19:49Z",
  "events": {
   "PDC World Darts Championship": {
    "from": "2026-12-11",
