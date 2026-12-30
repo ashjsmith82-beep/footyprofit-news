@@ -4243,10 +4243,18 @@
     "ENG",
     "ENG"
    ],
-   "status": "up",
+   "status": "done",
    "h2h": [
     9,
     5
+   ],
+   "score": [
+    4,
+    3
+   ],
+   "avg": [
+    94.66,
+    92.2
    ]
   },
   {
@@ -4266,7 +4274,11 @@
     "ENG",
     "ENG"
    ],
-   "status": "up"
+   "status": "up",
+   "h2h": [
+    14,
+    3
+   ]
   },
   {
    "id": "wm646580",
@@ -4326,7 +4338,7 @@
    "status": "up"
   }
  ],
- "updated": "2026-12-30T23:21:38Z",
+ "updated": "2026-12-30T23:41:59Z",
  "events": {
   "PDC World Darts Championship": {
    "from": "2026-12-11",
