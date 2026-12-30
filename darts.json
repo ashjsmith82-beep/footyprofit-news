@@ -40,9 +40,9 @@
     "nick": "Goldfinger",
     "titles": 6,
     "finals": 17,
-    "cavg": 92.42,
+    "cavg": 92.43,
     "tvavg": 108.37,
-    "matches": 1505
+    "matches": 1506
    },
    "last": [
     [
@@ -122,7 +122,7 @@
     "finals": 139,
     "cavg": 97.54,
     "tvavg": 113.44,
-    "matches": 2425
+    "matches": 2426
    },
    "last": [
     [
@@ -191,7 +191,7 @@
     "finals": 34,
     "cavg": 95.19,
     "tvavg": 107.92,
-    "matches": 1571
+    "matches": 1572
    },
    "last": [
     [
@@ -327,9 +327,9 @@
     "nick": "Cool Hand Luke",
     "titles": 47,
     "finals": 80,
-    "cavg": 96.92,
+    "cavg": 96.93,
     "tvavg": 118.43,
-    "matches": 1630
+    "matches": 1631
    },
    "last": [
     [
@@ -536,7 +536,7 @@
     "finals": 23,
     "cavg": 94.18,
     "tvavg": 108.81,
-    "matches": 1772
+    "matches": 1773
    },
    "last": [
     [
@@ -1553,11 +1553,20 @@
     "nick": "Shazam",
     "titles": 11,
     "finals": 18,
-    "cavg": 87.52,
+    "cavg": 87.53,
     "tvavg": 102.07,
-    "matches": 1101
+    "matches": 1102
    },
    "last": [
+    [
+     "2026-12-29",
+     "2027 PDC World Championship",
+     "Last 32",
+     "Man-Lok Leung",
+     "W",
+     "4-2",
+     93.58
+    ],
     [
      "2026-12-23",
      "2027 PDC World Championship",
@@ -1593,15 +1602,6 @@
      "L",
      "4-5",
      87.32
-    ],
-    [
-     "2026-11-14",
-     "2026 Grand Slam of Darts",
-     "Round one group",
-     "James Wade",
-     "L",
-     "1-5",
-     96.5
     ]
    ]
   },
@@ -1761,6 +1761,15 @@
    },
    "last": [
     [
+     "2026-12-29",
+     "2027 PDC World Championship",
+     "Last 32",
+     "Michael van Gerwen",
+     "W",
+     "4-2",
+     92.29
+    ],
+    [
      "2026-12-23",
      "2027 PDC World Championship",
      "Last 64",
@@ -1795,15 +1804,6 @@
      "W",
      "5-4",
      96.56
-    ],
-    [
-     "2026-11-05",
-     "2026 PC 34 Leicester Players Championships",
-     "Last 128",
-     "Ricardo Pietreczko",
-     "L",
-     "4-6",
-     86.56
     ]
    ]
   },
@@ -2083,9 +2083,18 @@
     "finals": 68,
     "cavg": 95.56,
     "tvavg": 114.17,
-    "matches": 2268
+    "matches": 2269
    },
    "last": [
+    [
+     "2026-12-29",
+     "2027 PDC World Championship",
+     "Last 32",
+     "Max Hopp",
+     "W",
+     "4-2",
+     93.52
+    ],
     [
      "2026-12-23",
      "2027 PDC World Championship",
@@ -2121,15 +2130,6 @@
      "L",
      "2-5",
      88.47
-    ],
-    [
-     "2026-11-06",
-     "2026 Grand Slam of Darts Qualifier",
-     "Qualifier Last 40",
-     "Sietse Lap",
-     "W",
-     "5-3",
-     86.19
     ]
    ]
   },
@@ -2358,9 +2358,18 @@
     "finals": 77,
     "cavg": 95.07,
     "tvavg": 111.33,
-    "matches": 1859
+    "matches": 1860
    },
    "last": [
+    [
+     "2026-12-29",
+     "2027 PDC World Championship",
+     "Last 32",
+     "Raymond van Barneveld",
+     "W",
+     "4-1",
+     98.32
+    ],
     [
      "2026-12-22",
      "2027 PDC World Championship",
@@ -2396,15 +2405,6 @@
      "W",
      "10-9",
      99.88
-    ],
-    [
-     "2026-11-28",
-     "2026 Players Championship Finals",
-     "Last 32",
-     "Luke Woodhouse",
-     "W",
-     "6-2",
-     104.71
     ]
    ]
   },
@@ -3905,7 +3905,11 @@
     "NIR",
     "SCO"
    ],
-   "status": "up"
+   "status": "up",
+   "h2h": [
+    13,
+    14
+   ]
   },
   {
    "id": "wm646588",
@@ -3965,7 +3969,7 @@
    "status": "up"
   }
  ],
- "updated": "2026-12-29T23:24:11Z",
+ "updated": "2026-12-30T06:14:56Z",
  "events": {
   "PDC World Darts Championship": {
    "from": "2026-12-11",
