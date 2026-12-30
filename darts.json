@@ -606,7 +606,8 @@
    "form": [
     94.81,
     97.88,
-    98.97
+    98.97,
+    90.96
    ],
    "pr": {
     "rank": 70,
@@ -686,20 +687,30 @@
    "form": [
     102.1,
     96.09,
-    102.13
+    102.13,
+    103.46
    ],
    "pr": {
     "rank": 1,
     "age": 19,
     "country": "England",
     "nick": "The Nuke",
-    "titles": 72,
-    "finals": 86,
+    "titles": 73,
+    "finals": 87,
     "cavg": 97.61,
     "tvavg": 115.96,
     "matches": 836
    },
    "last": [
+    [
+     "2026-12-29",
+     "2027 PDC World Championship",
+     "Last 16",
+     "Cor Dekker",
+     "W",
+     "4-1",
+     103.46
+    ],
     [
      "2026-12-27",
      "2027 PDC World Championship",
@@ -735,15 +746,6 @@
      "L",
      "8-10",
      101.38
-    ],
-    [
-     "2026-11-16",
-     "2026 Grand Slam of Darts",
-     "Round one group",
-     "Niels Zonneveld",
-     "L",
-     "4-5",
-     104.36
     ]
    ]
   },
@@ -778,7 +780,8 @@
    "form": [
     91.98,
     88.08,
-    97.34
+    97.34,
+    90.79
    ],
    "pr": {
     "rank": 80,
@@ -869,7 +872,8 @@
    "form": [
     97.11,
     98.36,
-    102.18
+    102.18,
+    103.48
    ],
    "pr": {
     "rank": 24,
@@ -883,6 +887,15 @@
     "matches": 1544
    },
    "last": [
+    [
+     "2026-12-29",
+     "2027 PDC World Championship",
+     "Last 16",
+     "Beau Greaves",
+     "W",
+     "4-2",
+     103.48
+    ],
     [
      "2026-12-27",
      "2027 PDC World Championship",
@@ -918,15 +931,6 @@
      "L",
      "5-6",
      87.09
-    ],
-    [
-     "2026-11-18",
-     "2026 Grand Slam of Darts",
-     "Last 16",
-     "Niko Springer",
-     "L",
-     "8-10",
-     96.05
     ]
    ]
   },
@@ -956,7 +960,8 @@
    "co": 39.63,
    "form": [
     97.73,
-    100.64
+    100.64,
+    88.19
    ],
    "pr": {
     "rank": 64,
@@ -1369,7 +1374,8 @@
    "co": 38.73,
    "form": [
     84.73,
-    93.33
+    93.33,
+    92.79
    ],
    "pr": {
     "rank": 50,
@@ -1544,7 +1550,8 @@
    "co": 37.16,
    "form": [
     86.8,
-    91.23
+    91.23,
+    93.58
    ],
    "pr": {
     "rank": 63,
@@ -1631,7 +1638,8 @@
    "co": 38.49,
    "form": [
     96.19,
-    97.61
+    97.61,
+    89.99
    ],
    "pr": {
     "rank": 7,
@@ -1746,7 +1754,8 @@
    "co": 41.63,
    "form": [
     89.49,
-    88.82
+    88.82,
+    92.29
    ],
    "pr": {
     "rank": 28,
@@ -2005,7 +2014,8 @@
    "co": 34.56,
    "form": [
     90.23,
-    92.84
+    92.84,
+    88.53
    ],
    "pr": {
     "age": 27,
@@ -2072,7 +2082,8 @@
    "co": 36.36,
    "form": [
     88.32,
-    94.96
+    94.96,
+    93.52
    ],
    "pr": {
     "rank": 33,
@@ -2347,7 +2358,8 @@
    "co": 38.01,
    "form": [
     86.2,
-    93.19
+    93.19,
+    98.32
    ],
    "pr": {
     "rank": 9,
@@ -3863,7 +3875,69 @@
     "SCO",
     "ENG"
    ],
-   "status": "up"
+   "status": "done",
+   "score": [
+    4,
+    3
+   ],
+   "avg": [
+    91.04,
+    96.92
+   ],
+   "x": {
+    "180": [
+     4,
+     9
+    ],
+    "hco": [
+     111,
+     146
+    ],
+    "legs": [
+     13,
+     15
+    ],
+    "tons": [
+     2,
+     3
+    ],
+    "leg1": 1,
+    "co": [
+     37.1,
+     40.5
+    ],
+    "sets": [
+     [
+      1,
+      3
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      3,
+      1
+     ]
+    ]
+   },
+   "rep": "Crabtree won six legs in a row to lead 3–1. Soutar took the fifth set, then finished 98 in a deciding leg to win the sixth and level. He broke early in the last set, and a 121 finish from Crabtree wasn’t enough to stop him."
   },
   {
    "id": "wm646586",
@@ -3882,11 +3956,73 @@
     "ENG",
     "GER"
    ],
-   "status": "up",
+   "status": "done",
    "h2h": [
     5,
     0
-   ]
+   ],
+   "score": [
+    4,
+    3
+   ],
+   "avg": [
+    92.92,
+    94.82
+   ],
+   "x": {
+    "180": [
+     6,
+     7
+    ],
+    "hco": [
+     160,
+     137
+    ],
+    "legs": [
+     16,
+     11
+    ],
+    "tons": [
+     1,
+     3
+    ],
+    "leg1": 1,
+    "co": [
+     36.4,
+     32.4
+    ],
+    "sets": [
+     [
+      2,
+      3
+     ],
+     [
+      3,
+      0
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      3,
+      0
+     ]
+    ]
+   },
+   "rep": "Schindler led 2–1 in sets, but Gilding won the next two to go ahead. Gilding then missed several match darts in the sixth, and Schindler took it in a deciding leg. Gilding put that behind him and won the last set without losing a leg."
   },
   {
    "id": "wm646587",
@@ -3905,11 +4041,57 @@
     "NIR",
     "SCO"
    ],
-   "status": "up",
+   "status": "done",
    "h2h": [
     13,
     14
-   ]
+   ],
+   "score": [
+    0,
+    4
+   ],
+   "avg": [
+    93.98,
+    100.82
+   ],
+   "x": {
+    "180": [
+     2,
+     8
+    ],
+    "hco": [
+     170,
+     80
+    ],
+    "legs": [
+     3,
+     12
+    ],
+    "tons": [
+     1,
+     0
+    ],
+    "leg1": 1,
+    "sets": [
+     [
+      0,
+      3
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      1,
+      3
+     ]
+    ]
+   },
+   "rep": "Anderson won the first set without losing a leg. Gurney led 2–1 in the second and missed a dart to win it, and Anderson took the deciding leg on double 6. Gurney’s big finish in the fourth set only held Anderson up."
   },
   {
    "id": "wm646588",
@@ -3928,7 +4110,11 @@
     "ENG",
     "ENG"
    ],
-   "status": "up"
+   "status": "up",
+   "h2h": [
+    6,
+    13
+   ]
   },
   {
    "id": "wm646585",
@@ -3947,7 +4133,11 @@
     "ENG",
     "NED"
    ],
-   "status": "up"
+   "status": "up",
+   "h2h": [
+    11,
+    5
+   ]
   },
   {
    "id": "wm646590",
@@ -3966,10 +4156,90 @@
     "ENG",
     "ENG"
    ],
+   "status": "up",
+   "h2h": [
+    9,
+    5
+   ]
+  },
+  {
+   "id": "wm646579",
+   "event": "PDC World Darts Championship",
+   "start": "2027-01-01T12:45:00Z",
+   "round": "Quarter-final",
+   "a": "Luke Littler",
+   "b": "Rob Cross",
+   "fmt": "sets",
+   "best": 9,
+   "seeds": [
+    1,
+    24
+   ],
+   "nat": [
+    "ENG",
+    "ENG"
+   ],
+   "status": "up"
+  },
+  {
+   "id": "wm646580",
+   "event": "PDC World Darts Championship",
+   "start": "2027-01-01T14:45:00Z",
+   "round": "Quarter-final",
+   "a": "Humphries / Wattimena",
+   "b": "Andrew Gilding",
+   "fmt": "sets",
+   "best": 9,
+   "seeds": [
+    null,
+    28
+   ],
+   "nat": [
+    "",
+    "ENG"
+   ],
+   "status": "up"
+  },
+  {
+   "id": "wm646581",
+   "event": "PDC World Darts Championship",
+   "start": "2027-01-01T19:15:00Z",
+   "round": "Quarter-final",
+   "a": "Gary Anderson",
+   "b": "Smith / Bunting",
+   "fmt": "sets",
+   "best": 9,
+   "seeds": [
+    18,
+    null
+   ],
+   "nat": [
+    "SCO",
+    ""
+   ],
+   "status": "up"
+  },
+  {
+   "id": "wm646582",
+   "event": "PDC World Darts Championship",
+   "start": "2027-01-01T21:15:00Z",
+   "round": "Quarter-final",
+   "a": "Alan Soutar",
+   "b": "Joyce / Chisnall",
+   "fmt": "sets",
+   "best": 9,
+   "seeds": [
+    null,
+    null
+   ],
+   "nat": [
+    "SCO",
+    ""
+   ],
    "status": "up"
   }
  ],
- "updated": "2026-12-30T06:14:56Z",
+ "updated": "2026-12-30T17:14:55Z",
  "events": {
   "PDC World Darts Championship": {
    "from": "2026-12-11",
@@ -4998,6 +5268,60 @@
      4,
      94.83,
      96.36
+    ],
+    [
+     "Third round",
+     "Cam Crabtree",
+     "Man Lok Leung",
+     4,
+     2,
+     93.58,
+     88.53
+    ],
+    [
+     "Third round",
+     "Max Hopp",
+     "Dave Chisnall",
+     2,
+     4,
+     88.19,
+     93.52
+    ],
+    [
+     "Third round",
+     "Stephen Bunting",
+     "Raymond van Barneveld",
+     4,
+     1,
+     98.32,
+     92.79
+    ],
+    [
+     "Third round",
+     "Michael van Gerwen",
+     "Ryan Joyce",
+     2,
+     4,
+     89.99,
+     92.29
+    ],
+    [
+     "Fourth round",
+     "Beau Greaves",
+     "Rob Cross",
+     2,
+     4,
+     90.96,
+     103.48
+    ],
+    [
+     "Fourth round",
+     "Luke Littler",
+     "Cor Dekker",
+     4,
+     1,
+     103.46,
+     90.79
     ]
    ]
   }
