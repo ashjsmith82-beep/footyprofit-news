@@ -2,71 +2,832 @@
  "matches": {
   "2027-01-01-leeds-united-v-everton": {
    "comp": "Premier League",
-   "at": "2026-12-30 16:53",
+   "at": "2026-12-31 16:54",
    "home": {
     "team": "Leeds United",
     "out": [
      [
-      "Mateo Joseph",
-      "knee"
+      "Brenden Aaronson",
+      "foot"
      ],
      [
-      "Brenden Aaronson",
-      "ankle"
+      "Mateo Joseph",
+      "knee"
      ]
     ],
-    "doubt": [],
-    "say": ""
+    "doubt": [
+     [
+      "Gabriel Gudmundsson",
+      "fitness"
+     ],
+     [
+      "Anton Stach",
+      "fitness"
+     ],
+     [
+      "Noah Okafor",
+      "fitness"
+     ],
+     [
+      "Joe Rodon",
+      "fitness"
+     ]
+    ],
+    "say": "Daniel Farke on Gudmundsson, who is just back from injury: “we have to be a bit careful”."
    },
    "away": {
     "team": "Everton",
     "out": [
      [
       "Christian Nørgaard",
+      "Achilles"
+     ]
+    ],
+    "doubt": [],
+    "say": "David Moyes says Harrison Armstrong only had cramp on Tuesday and is fine."
+   },
+   "note": "Leeds have no new injuries but may have to rest players who are just back, while Everton have only one known absentee and can use Jack Grealish again.",
+   "src": [
+    [
+     "Fantasy Football Scout, 31 December",
+     "https://www.fantasyfootballscout.co.uk/2026/12/31/fpl-gameweek-19-team-news-thursdays-live-injury-updates"
+    ],
+    [
+     "Presserwire, press conference notes",
+     "https://presserwire.com/epl/"
+    ],
+    [
+     "The Stats Zone, weekend team news",
+     "https://www.thestatszone.com/nottingham-forest-vs-fulham-preview-team-news-prediction-257983"
+    ]
+   ]
+  },
+  "2027-01-02-brighton-hove-albion-v-manchester-united": {
+   "comp": "Premier League",
+   "at": "2026-12-31 16:54",
+   "home": {
+    "team": "Brighton & Hove Albion",
+    "out": [
+     [
+      "Lewis Dunk",
+      "groin"
+     ],
+     [
+      "Kaoru Mitoma",
+      "hamstring"
+     ],
+     [
+      "Evan Ferguson",
+      "ankle"
+     ],
+     [
+      "Malick Yalcouye",
+      "knee"
+     ],
+     [
+      "Zadok Yohanna",
+      "thigh"
+     ]
+    ],
+    "doubt": [
+     [
+      "Stefanos Tzimas",
+      "knee"
+     ]
+    ],
+    "say": "Fabian Hürzeler expects Dunk back in the first two weeks of January and says Olivier Boscagli is available."
+   },
+   "away": {
+    "team": "Manchester United",
+    "out": [
+     [
+      "Andrey Santos",
+      "suspended"
+     ],
+     [
+      "Mason Mount",
+      "injury"
+     ],
+     [
+      "Benjamin Šeško",
+      "shin"
+     ],
+     [
+      "Manuel Ugarte",
+      "knee"
+     ],
+     [
+      "Leny Yoro",
+      "hamstring"
+     ],
+     [
+      "Carlos Baleba",
+      "hamstring"
+     ]
+    ],
+    "doubt": [
+     [
+      "Matheus Cunha",
+      "illness"
+     ],
+     [
+      "Matthijs de Ligt",
+      "knock"
+     ],
+     [
+      "Lisandro Martínez",
+      "fitness"
+     ]
+    ],
+    "say": "Mauricio Pochettino expects Mount to be out for a few weeks."
+   },
+   "note": "United are short in midfield with Santos banned and Mount, Ugarte and Baleba injured, and Brighton are still without defender Dunk.",
+   "src": [
+    [
+     "Sports Mole, Brighton v Man United",
+     "https://www.sportsmole.co.uk/football/man-utd/preview/brighton-vs-man-utd-prediction-team-news-lineups_612221.html"
+    ],
+    [
+     "Sports Mole, Man United injury list",
+     "https://sportsmole.co.uk/football/man-utd/injury-news/injuries-and-suspensions/mount-blow-cunha-latest-man-united-injury-suspension-list-vs-brighton_612088.html"
+    ],
+    [
+     "Presserwire, press conference notes",
+     "https://presserwire.com/epl/"
+    ],
+    [
+     "Fantasy Football Scout, 31 December",
+     "https://www.fantasyfootballscout.co.uk/2026/12/31/fpl-gameweek-19-team-news-thursdays-live-injury-updates"
+    ]
+   ]
+  },
+  "2027-01-02-arsenal-v-ipswich-town": {
+   "comp": "Premier League",
+   "at": "2026-12-31 16:54",
+   "home": {
+    "team": "Arsenal",
+    "out": [],
+    "doubt": [
+     [
+      "Bukayo Saka",
+      "thigh"
+     ]
+    ],
+    "say": ""
+   },
+   "away": {
+    "team": "Ipswich Town",
+    "out": [
+     [
+      "Exequiel Palacios",
+      "hamstring"
+     ],
+     [
+      "Darnell Furlong",
+      "knee"
+     ]
+    ],
+    "doubt": [
+     [
+      "Saša Lukić",
+      "hamstring"
+     ]
+    ],
+    "say": "Interim boss Sone Aluko doubts that Lukić will be available."
+   },
+   "note": "Saka is the only fitness worry reported for Arsenal, while Ipswich could lose Lukić from midfield as well as Palacios.",
+   "src": [
+    [
+     "Sports Mole, Arsenal v Ipswich",
+     "https://www.sportsmole.co.uk/football/arsenal/preview/arsenal-vs-ipswich-prediction-team-news-lineups_612161.html"
+    ],
+    [
+     "Fantasy Football Scout, 31 December",
+     "https://www.fantasyfootballscout.co.uk/2026/12/31/fpl-gameweek-19-team-news-thursdays-live-injury-updates"
+    ]
+   ]
+  },
+  "2027-01-02-brentford-v-crystal-palace": {
+   "comp": "Premier League",
+   "at": "2026-12-31 16:54",
+   "home": {
+    "team": "Brentford",
+    "out": [
+     [
+      "Nathan Collins",
+      "knee"
+     ],
+     [
+      "Jannik Schuster",
+      "ankle"
+     ],
+     [
+      "Aaron Hickey",
+      "hamstring"
+     ],
+     [
+      "Rico Henry",
+      "hip"
+     ],
+     [
+      "Callum Wilson",
+      "hamstring"
+     ],
+     [
+      "Mathias Jensen",
+      "knock"
+     ]
+    ],
+    "doubt": [],
+    "say": ""
+   },
+   "away": {
+    "team": "Crystal Palace",
+    "out": [
+     [
+      "Daichi Kamada",
+      "suspended"
+     ],
+     [
+      "Jean-Philippe Mateta",
+      "hamstring"
+     ],
+     [
+      "Ismaïla Sarr",
+      "groin"
+     ],
+     [
+      "Ben Chilwell",
+      "calf"
+     ],
+     [
+      "Honest Ahanor",
+      "hamstring"
+     ],
+     [
+      "Chadi Riad",
+      "knee"
+     ]
+    ],
+    "doubt": [
+     [
+      "Quinten Timber",
+      "ankle"
+     ],
+     [
+      "Cheick Doucouré",
+      "muscle"
+     ]
+    ],
+    "say": "Thomas Frank says Sarr is probably still a week or two away and hopes Timber can train soon."
+   },
+   "note": "Kamada’s ban leaves a gap in Palace’s midfield, with Mateta and Sarr also missing in attack, and Brentford still have six players out.",
+   "src": [
+    [
+     "Sports Mole, Brentford v Palace",
+     "https://www.sportsmole.co.uk/football/brentford/preview/brentford-vs-crystal-palace-prediction-team-news-lineups_612172.html"
+    ],
+    [
+     "Fantasy Football Scout, 31 December",
+     "https://www.fantasyfootballscout.co.uk/2026/12/31/fpl-gameweek-19-team-news-thursdays-live-injury-updates"
+    ],
+    [
+     "Fantasy Football Scout injuries",
+     "https://www.fantasyfootballscout.co.uk/fantasy-football-injuries"
+    ],
+    [
+     "The Stats Zone, weekend team news",
+     "https://www.thestatszone.com/nottingham-forest-vs-fulham-preview-team-news-prediction-257983"
+    ]
+   ]
+  },
+  "2027-01-02-liverpool-v-coventry-city": {
+   "comp": "Premier League",
+   "at": "2026-12-31 16:54",
+   "home": {
+    "team": "Liverpool",
+    "out": [
+     [
+      "Hugo Ekitike",
+      "Achilles"
+     ],
+     [
+      "Conor Bradley",
+      "knee"
+     ],
+     [
+      "Wataru Endo",
+      "calf"
+     ],
+     [
+      "Ryan Gravenberch",
+      "heel"
+     ]
+    ],
+    "doubt": [
+     [
+      "Virgil van Dijk",
+      "knee"
+     ],
+     [
+      "Bradley Barcola",
+      "leg"
+     ],
+     [
+      "Cody Gakpo",
+      "illness"
+     ],
+     [
+      "Víctor Muñoz",
+      "illness"
+     ]
+    ],
+    "say": ""
+   },
+   "away": {
+    "team": "Coventry City",
+    "out": [
+     [
+      "Frank Onyeka",
+      "suspended"
+     ],
+     [
+      "Taiwo Awoniyi",
+      "ankle"
+     ],
+     [
+      "Haji Wright",
+      "thigh"
+     ],
+     [
+      "Josh Eccles",
+      "injury"
+     ]
+    ],
+    "doubt": [
+     [
+      "Luke Woolfenden",
+      "injury"
+     ]
+    ],
+    "say": ""
+   },
+   "note": "Liverpool are waiting on Van Dijk and Barcola but get Milos Kerkez back from a ban, while Coventry lose Onyeka just as Caleb Yirenkyi’s ban ends.",
+   "src": [
+    [
+     "Sports Mole, Liverpool injury list",
+     "https://www.sportsmole.co.uk/football/liverpool/injury-news/injuries-and-suspensions/van-dijk-munoz-barcola-latest-liverpool-injury-suspension-list-vs-coventry_612146.html"
+    ],
+    [
+     "Fantasy Football Scout injuries",
+     "https://www.fantasyfootballscout.co.uk/fantasy-football-injuries"
+    ],
+    [
+     "Squawka injury tracker",
+     "https://www.squawka.com/us/epl-premier-league/premier-league-injuries-and-suspensions/"
+    ],
+    [
+     "The Stats Zone, weekend team news",
+     "https://www.thestatszone.com/nottingham-forest-vs-fulham-preview-team-news-prediction-257983"
+    ]
+   ]
+  },
+  "2027-01-02-nottingham-forest-v-fulham": {
+   "comp": "Premier League",
+   "at": "2026-12-31 16:54",
+   "home": {
+    "team": "Nottingham Forest",
+    "out": [
+     [
+      "Dan Ndoye",
+      "hip"
+     ],
+     [
+      "Nicolò Savona",
+      "knee"
+     ]
+    ],
+    "doubt": [
+     [
+      "Daniel Muñoz",
+      "knee"
+     ],
+     [
+      "Ousmane Diomande",
+      "illness"
+     ],
+     [
+      "Nikola Milenković",
+      "ankle"
+     ],
+     [
+      "Jair Cunha",
+      "knee"
+     ]
+    ],
+    "say": "Oliver Glasner: “I think Dan Ndoye will miss the next couple of games.”"
+   },
+   "away": {
+    "team": "Fulham",
+    "out": [
+     [
+      "Josh King",
+      "ankle"
+     ],
+     [
+      "Ryan Sessegnon",
+      "thigh"
+     ],
+     [
+      "Oscar Bobb",
+      "groin"
+     ],
+     [
+      "Benjamin Lecomte",
+      "Achilles"
+     ]
+    ],
+    "doubt": [],
+    "say": ""
+   },
+   "note": "Forest expect to be without Ndoye and have several checks to make in defence, and we found no new injuries reported for Fulham.",
+   "src": [
+    [
+     "Premier League News Now, Forest",
+     "https://premierleaguenewsnow.com/2026/12/31/nottingham-forest-predicted-lineup-fulham-ndoye/"
+    ],
+    [
+     "Fantasy Football Scout, 31 December",
+     "https://www.fantasyfootballscout.co.uk/2026/12/31/fpl-gameweek-19-team-news-thursdays-live-injury-updates"
+    ],
+    [
+     "Fantasy Football Scout injuries",
+     "https://www.fantasyfootballscout.co.uk/fantasy-football-injuries"
+    ],
+    [
+     "Squawka injury tracker",
+     "https://www.squawka.com/us/epl-premier-league/premier-league-injuries-and-suspensions/"
+    ]
+   ]
+  },
+  "2027-01-02-sunderland-v-hull-city": {
+   "comp": "Premier League",
+   "at": "2026-12-31 16:54",
+   "home": {
+    "team": "Sunderland",
+    "out": [
+     [
+      "Granit Xhaka",
+      "calf"
+     ],
+     [
+      "Brian Brobbey",
+      "thigh"
+     ],
+     [
+      "Chemsdine Talbi",
+      "thigh"
+     ],
+     [
+      "Romaine Mundle",
+      "knee"
+     ],
+     [
+      "Alan Browne",
+      "ankle"
+     ]
+    ],
+    "doubt": [
+     [
+      "Habib Diarra",
+      "knock"
+     ],
+     [
+      "Dayann Methalie",
+      "injury"
+     ],
+     [
+      "Thomas Meunier",
+      "injury"
+     ],
+     [
+      "Chris Rigg",
+      "injury"
+     ],
+     [
+      "Omar Alderete",
+      "illness"
+     ]
+    ],
+    "say": "Régis Le Bris on Diarra and Methalie: “we don’t know yet the timeline.”"
+   },
+   "away": {
+    "team": "Hull City",
+    "out": [
+     [
+      "Oli McBurnie",
+      "thigh"
+     ],
+     [
+      "Tim Iroegbunam",
+      "hamstring"
+     ],
+     [
+      "Hidemasa Morita",
+      "groin"
+     ],
+     [
+      "Eliot Matazo",
+      "knee"
+     ],
+     [
+      "Nobel Mendy",
+      "hamstring"
+     ],
+     [
+      "Matt Targett",
+      "ankle"
+     ]
+    ],
+    "doubt": [
+     [
+      "Elliot Stroud",
+      "calf"
+     ],
+     [
+      "Darko Gyabi",
+      "injury"
+     ]
+    ],
+    "say": "Sergej Jakirović says Lewie Coyle is fine again after concussion."
+   },
+   "note": "Both squads are stretched, but Hull get Coyle back along with Brooke Norton-Cuffy and Lucas Gourna-Douath, whose bans are over.",
+   "src": [
+    [
+     "Roundtable via Yahoo, Sunderland",
+     "https://sports.yahoo.com/soccer/articles/regis-le-bris-explains-why-073022572.html"
+    ],
+    [
+     "Fantasy Football Scout, 31 December",
+     "https://www.fantasyfootballscout.co.uk/2026/12/31/fpl-gameweek-19-team-news-thursdays-live-injury-updates"
+    ],
+    [
+     "Fantasy Football Scout injuries",
+     "https://www.fantasyfootballscout.co.uk/fantasy-football-injuries"
+    ],
+    [
+     "Squawka injury tracker",
+     "https://www.squawka.com/us/epl-premier-league/premier-league-injuries-and-suspensions/"
+    ],
+    [
+     "The Stats Zone, weekend team news",
+     "https://www.thestatszone.com/nottingham-forest-vs-fulham-preview-team-news-prediction-257983"
+    ]
+   ]
+  },
+  "2027-01-02-bournemouth-v-aston-villa": {
+   "comp": "Premier League",
+   "at": "2026-12-31 16:54",
+   "home": {
+    "team": "Bournemouth",
+    "out": [
+     [
+      "Ryan Christie",
+      "suspended"
+     ],
+     [
+      "Alex Tóth",
+      "hamstring"
+     ],
+     [
+      "Juanlu Sánchez",
+      "ankle"
+     ],
+     [
+      "Ben Gannon-Doak",
+      "concussion"
+     ],
+     [
+      "Julián Araujo",
+      "thigh"
+     ]
+    ],
+    "doubt": [
+     [
+      "James Hill",
+      "face"
+     ],
+     [
+      "Amine Adli",
+      "illness"
+     ]
+    ],
+    "say": "Marco Rose thinks Adli is ready to return after illness."
+   },
+   "away": {
+    "team": "Aston Villa",
+    "out": [
+     [
+      "Tyrone Mings",
+      "suspended"
+     ],
+     [
+      "Leon Goretzka",
+      "hamstring"
+     ],
+     [
+      "Amadou Onana",
+      "knee"
+     ]
+    ],
+    "doubt": [
+     [
+      "Victor Lindelöf",
+      "hamstring"
+     ]
+    ],
+    "say": ""
+   },
+   "note": "Villa have lost Mings to a ban with Lindelöf also in doubt in defence, while Bournemouth swap one ban for another as Christie misses out and Adrien Truffert returns.",
+   "src": [
+    [
+     "Sports Mole, Bournemouth v Villa",
+     "https://www.sportsmole.co.uk/football/bournemouth/injury-news/team-news/bournemouth-vs-aston-villa-injury-suspension-list-predicted-xis_612208.html"
+    ],
+    [
+     "Fantasy Football Scout, 31 December",
+     "https://www.fantasyfootballscout.co.uk/2026/12/31/fpl-gameweek-19-team-news-thursdays-live-injury-updates"
+    ],
+    [
+     "Fantasy Football Scout injuries",
+     "https://www.fantasyfootballscout.co.uk/fantasy-football-injuries"
+    ],
+    [
+     "Squawka injury tracker",
+     "https://www.squawka.com/us/epl-premier-league/premier-league-injuries-and-suspensions/"
+    ]
+   ]
+  },
+  "2027-01-03-chelsea-v-newcastle-united": {
+   "comp": "Premier League",
+   "at": "2026-12-31 16:54",
+   "home": {
+    "team": "Chelsea",
+    "out": [
+     [
+      "Reece James",
+      "knee"
+     ],
+     [
+      "Marco Palestra",
+      "injury"
+     ],
+     [
+      "Emmanuel Emegha",
+      "hamstring"
+     ],
+     [
+      "Aarón Anselmino",
+      "thigh"
+     ],
+     [
+      "Jorrel Hato",
+      "back"
+     ]
+    ],
+    "doubt": [
+     [
+      "Danny Welbeck",
+      "knock"
+     ]
+    ],
+    "say": ""
+   },
+   "away": {
+    "team": "Newcastle United",
+    "out": [
+     [
+      "Dan Burn",
+      "suspended"
+     ],
+     [
+      "Tino Livramento",
+      "thigh"
+     ],
+     [
+      "Ewen Jaouen",
+      "thigh"
+     ]
+    ],
+    "doubt": [],
+    "say": ""
+   },
+   "note": "Newcastle must change their defence because Burn is banned and Livramento is still injured, and Chelsea are waiting on Welbeck up front.",
+   "src": [
+    [
+     "The Stats Zone, Chelsea v Newcastle",
+     "https://www.thestatszone.com/chelsea-vs-newcastle-preview-team-news-prediction-258158"
+    ],
+    [
+     "Fantasy Football Scout injuries",
+     "https://www.fantasyfootballscout.co.uk/fantasy-football-injuries"
+    ],
+    [
+     "Squawka injury tracker",
+     "https://www.squawka.com/us/epl-premier-league/premier-league-injuries-and-suspensions/"
+    ]
+   ]
+  },
+  "2027-01-03-manchester-city-v-tottenham-hotspur": {
+   "comp": "Premier League",
+   "at": "2026-12-31 16:54",
+   "home": {
+    "team": "Manchester City",
+    "out": [
+     [
+      "Mateo Kovačić",
       "calf"
      ]
     ],
     "doubt": [],
     "say": ""
    },
-   "note": "Both sides have few absences, and Jack Grealish can play for Everton again after being ineligible against his parent club Manchester City.",
+   "away": {
+    "team": "Tottenham Hotspur",
+    "out": [
+     [
+      "Xavi Simons",
+      "knee"
+     ],
+     [
+      "Wilson Odobert",
+      "knee"
+     ],
+     [
+      "Savinho",
+      "thigh"
+     ],
+     [
+      "Tosin Adarabioyo",
+      "calf"
+     ],
+     [
+      "Martin Dúbravka",
+      "knee"
+     ],
+     [
+      "Brandon Austin",
+      "injury"
+     ],
+     [
+      "Mykhailo Mudryk",
+      "unavailable"
+     ],
+     [
+      "Omar Marmoush",
+      "unavailable"
+     ]
+    ],
+    "doubt": [
+     [
+      "Sandro Tonali",
+      "illness"
+     ],
+     [
+      "Mohammed Kudus",
+      "knee"
+     ]
+    ],
+    "say": ""
+   },
+   "note": "City have one known absentee, while Spurs have eight players missing, including two goalkeepers.",
    "src": [
     [
-     "Sports Mole, Leeds line-up",
-     "https://www.sportsmole.co.uk/football/everton/top-four-race/predicted-lineups/farke-to-make-two-changes-how-leeds-could-line-up-vs-everton_612106.html"
+     "The Stats Zone, Man City v Spurs",
+     "https://www.thestatszone.com/man-city-vs-tottenham-preview-team-news-prediction-258206"
     ],
     [
-     "Sports Mole, Everton line-up",
-     "https://www.sportsmole.co.uk/football/leeds-united/relegation-battle/predicted-lineups/grealish-barry-decisions-how-everton-could-line-up-vs-leeds_612105.html"
+     "Fantasy Football Scout injuries",
+     "https://www.fantasyfootballscout.co.uk/fantasy-football-injuries"
+    ],
+    [
+     "Squawka injury tracker",
+     "https://www.squawka.com/us/epl-premier-league/premier-league-injuries-and-suspensions/"
     ]
    ]
   },
   "2027-01-01-millwall-v-wolverhampton-wanderers": {
    "comp": "Championship",
-   "at": "2026-12-30 16:53",
+   "at": "2026-12-31 16:54",
    "home": {
     "team": "Millwall",
     "out": [
-     [
-      "Massimo Luongo",
-      "injury"
-     ]
-    ],
-    "doubt": [
-     [
-      "Alfie Doughty",
-      "injury"
-     ],
-     [
-      "Jordi Osei-Tutu",
-      "injury"
-     ],
      [
       "Zak Sturge",
       "thigh"
      ],
      [
-      "Daniel Kelly",
+      "Caleb Taylor",
       "muscle"
      ],
      [
@@ -74,11 +835,29 @@
       "calf"
      ],
      [
+      "Daniel Kelly",
+      "muscle"
+     ],
+     [
+      "Massimo Luongo",
+      "muscle"
+     ]
+    ],
+    "doubt": [
+     [
+      "Alfie Doughty",
+      "muscle"
+     ],
+     [
+      "Jordi Osei-Tutu",
+      "muscle"
+     ],
+     [
       "Filip Marschall",
       "ankle"
      ]
     ],
-    "say": ""
+    "say": "Alex Neil on Sturge: “He’s not fully recovered, he’s still feeling it.”"
    },
    "away": {
     "team": "Wolverhampton Wanderers",
@@ -108,8 +887,12 @@
     ],
     "say": ""
    },
-   "note": "Wolves lose top scorer Armstrong to a ban with Jiménez also out, while Millwall may need a stand-in left-back.",
+   "note": "Millwall may need a stand-in at left-back because Sturge is likely to miss out and Doughty is a doubt, while Wolves lose top scorer Armstrong to a ban.",
    "src": [
+    [
+     "The72, Zak Sturge",
+     "https://the72.co.uk/2026/12/30/millwall-zak-sturge-injury-update-pre-wolves/"
+    ],
     [
      "Sports Mole, Millwall v Wolves",
      "https://www.sportsmole.co.uk/football/wolves/preview/millwall-vs-wolves-prediction-team-news-lineups_612058.html"
@@ -127,312 +910,69 @@
      "https://www.sportsmole.co.uk/football/wolves/preview/watford-vs-wolves-prediction-team-news-lineups_611871.html"
     ],
     [
-     "Soccernews list, seen 28 December",
-     "https://www.soccernews.com/soccer-stats/english-championship/injuries-suspensions/"
-    ]
-   ]
-  },
-  "2027-01-01-southampton-v-cardiff-city": {
-   "comp": "Championship",
-   "at": "2026-12-30 16:53",
-   "home": {
-    "team": "Southampton",
-    "out": [
-     [
-      "James Bree",
-      "hamstring"
-     ],
-     [
-      "Welington",
-      "hamstring"
-     ],
-     [
-      "Flynn Downes",
-      "foot"
-     ]
-    ],
-    "doubt": [],
-    "say": ""
-   },
-   "away": {
-    "team": "Cardiff City",
-    "out": [
-     [
-      "Yousef Salech",
-      "suspended"
-     ],
-     [
-      "Calum Chambers",
-      "knee"
-     ],
-     [
-      "Dylan Lawlor",
-      "hamstring"
-     ],
-     [
-      "Gabriel Osho",
-      "injury"
-     ]
-    ],
-    "doubt": [
-     [
-      "Perry Ng",
-      "muscle"
-     ],
-     [
-      "Will Fish",
-      "muscle"
-     ]
-    ],
-    "say": ""
-   },
-   "note": "Cardiff must find a new striker because Salech is banned, and Southampton are still without two full-backs.",
-   "src": [
-    [
-     "Sports Mole, Southampton v Cardiff",
-     "https://www.sportsmole.co.uk/football/southampton/preview/southampton-vs-cardiff-prediction-team-news-lineups_612061.html"
-    ],
-    [
-     "Sports Mole, Cardiff on 28 December",
-     "https://www.sportsmole.co.uk/football/birmingham-city/preview/birmingham-vs-cardiff-prediction-team-news-lineups_611916.html"
-    ],
-    [
-     "Sports Mole, Southampton on 28 December",
-     "https://www.sportsmole.co.uk/football/southampton/preview/southampton-vs-west-ham-prediction-team-news-lineups_611929.html"
-    ],
-    [
-     "Soccernews list, seen 28 December",
-     "https://www.soccernews.com/soccer-stats/english-championship/injuries-suspensions/"
-    ]
-   ]
-  },
-  "2027-01-01-swansea-city-v-charlton-athletic": {
-   "comp": "Championship",
-   "at": "2026-12-30 16:53",
-   "home": {
-    "team": "Swansea City",
-    "out": [
-     [
-      "Marko Stamenić",
-      "ankle"
-     ],
-     [
-      "Jay Fulton",
-      "calf"
-     ],
-     [
-      "Gonçalo Franco",
-      "muscle"
-     ],
-     [
-      "Adam Idah",
-      "ankle"
-     ],
-     [
-      "Cameron Burgess",
-      "knee"
-     ]
-    ],
-    "doubt": [
-     [
-      "Moussa Yeo",
-      "muscle"
-     ],
-     [
-      "Tiago Parente",
-      "muscle"
-     ]
-    ],
-    "say": ""
-   },
-   "away": {
-    "team": "Charlton Athletic",
-    "out": [
-     [
-      "Collins Sichenje",
-      "knee"
-     ],
-     [
-      "Harvey Knibbs",
-      "knee"
-     ],
-     [
-      "Robert Apter",
-      "knee"
-     ]
-    ],
-    "doubt": [
-     [
-      "Nathaniel Chalobah",
-      "muscle"
-     ],
-     [
-      "Joe Rankin-Costello",
-      "muscle"
-     ],
-     [
-      "Will Mannion",
-      "muscle"
-     ],
-     [
-      "Zach Mitchell",
-      "knee"
-     ],
-     [
-      "Micah Mbick",
-      "injury"
-     ],
-     [
-      "Tyler Bindon",
-      "ban length unclear"
-     ]
-    ],
-    "say": ""
-   },
-   "note": "Swansea are short in midfield with Stamenić, Fulton and Franco all out, and Charlton have injuries of their own to manage.",
-   "src": [
-    [
-     "Sports Mole, Swansea v Charlton",
-     "https://www.sportsmole.co.uk/football/swansea-city/preview/swansea-vs-charlton-prediction-team-news-lineups_612108.html"
-    ],
-    [
-     "Sports Mole, Swansea on 28 December",
-     "https://www.sportsmole.co.uk/football/swansea-city/preview/swansea-vs-qpr-prediction-team-news-lineups_611908.html"
-    ],
-    [
-     "Sports Mole, Charlton on 28 December",
-     "https://www.sportsmole.co.uk/football/norwich-city/preview/norwich-vs-charlton-prediction-team-news-lineups_611870.html"
-    ],
-    [
-     "Soccernews list, seen 28 December",
-     "https://www.soccernews.com/soccer-stats/english-championship/injuries-suspensions/"
-    ]
-   ]
-  },
-  "2027-01-01-norwich-city-v-lincoln-city": {
-   "comp": "Championship",
-   "at": "2026-12-30 16:53",
-   "home": {
-    "team": "Norwich City",
-    "out": [
-     [
-      "Kenny McLean",
-      "suspended"
-     ],
-     [
-      "Anis Ben Slimane",
-      "muscle"
-     ],
-     [
-      "Oscar Schwartau",
-      "hamstring"
-     ],
-     [
-      "Mohamed Touré",
-      "shoulder"
-     ]
-    ],
-    "doubt": [
-     [
-      "Ali Ahmed",
-      "ligament"
-     ],
-     [
-      "Ruairi McConville",
-      "hamstring"
-     ],
-     [
-      "Gabe Forsyth",
-      "thigh"
-     ]
-    ],
-    "say": ""
-   },
-   "away": {
-    "team": "Lincoln City",
-    "out": [
-     [
-      "Tendayi Darikwa",
-      "knee"
-     ],
-     [
-      "Deji Elerewe",
-      "muscle"
-     ],
-     [
-      "Daniel Oyegoke",
-      "muscle"
-     ],
-     [
-      "Conor McGrandles",
-      "muscle"
-     ]
-    ],
-    "doubt": [],
-    "say": ""
-   },
-   "note": "McLean misses out for Norwich for the last time in his three-match ban, and Lincoln are missing the same four players as in midweek.",
-   "src": [
-    [
-     "Sports Mole, Norwich v Lincoln",
-     "https://www.sportsmole.co.uk/football/norwich-city/preview/norwich-vs-lincoln-prediction-team-news-lineups_612060.html"
-    ],
-    [
-     "Sports Mole, Norwich on 28 December",
-     "https://www.sportsmole.co.uk/football/norwich-city/preview/norwich-vs-charlton-prediction-team-news-lineups_611870.html"
-    ],
-    [
-     "Sports Mole, Lincoln on 28 December",
-     "https://www.sportsmole.co.uk/football/burnley/preview/burnley-vs-lincoln-prediction-team-news-lineups_611868.html"
-    ],
-    [
-     "Soccernews list, seen 28 December",
+     "Soccernews list, 30 December",
      "https://www.soccernews.com/soccer-stats/english-championship/injuries-suspensions/"
     ]
    ]
   },
   "2027-01-01-derby-county-v-blackburn-rovers": {
    "comp": "Championship",
-   "at": "2026-12-30 16:53",
+   "at": "2026-12-31 16:54",
    "home": {
     "team": "Derby County",
     "out": [
-     [
-      "Derry Murkin",
-      "hamstring"
-     ]
-    ],
-    "doubt": [
      [
       "Alex Mowatt",
       "not stated"
      ],
      [
-      "Jack Robinson",
+      "Lewis Travis",
       "not stated"
+     ],
+     [
+      "David Ozoh",
+      "knee"
+     ],
+     [
+      "Patrick Agyemang",
+      "knee"
+     ],
+     [
+      "Matt Clarke",
+      "calf"
+     ],
+     [
+      "Sondre Langås",
+      "groin"
      ],
      [
       "Craig Forsyth",
       "knee"
      ],
      [
-      "Charlie Taylor",
+      "Filip Bilbija",
+      "not stated"
+     ]
+    ],
+    "doubt": [
+     [
+      "Derry Murkin",
       "hamstring"
      ],
      [
-      "David Ozoh",
-      "muscle"
+      "Charlie Taylor",
+      "fitness"
      ],
      [
-      "Matt Clarke",
-      "muscle"
+      "Ryan Hedges",
+      "injury"
      ],
      [
-      "Sondre Langås",
-      "groin"
+      "Jack Robinson",
+      "not stated"
      ]
     ],
-    "say": ""
+    "say": "John Eustace says Mowatt will be out for a couple of weeks."
    },
    "away": {
     "team": "Blackburn Rovers",
@@ -472,10 +1012,18 @@
       "muscle"
      ]
     ],
-    "say": "Interim boss Damien Johnson: “It’s difficult to say at the minute; Hayden’s going to be assessed.”"
+    "say": "Interim boss Damien Johnson says Hayden Carter will be assessed before the game."
    },
-   "note": "Mowatt could return to Derby’s midfield, while Blackburn are waiting on Carter after he came off late in the win at Wrexham.",
+   "note": "Derby are without midfielders Mowatt, Travis and Ozoh, and Blackburn are waiting on Carter after he came off late at Wrexham.",
    "src": [
+    [
+     "The72, Alex Mowatt",
+     "https://the72.co.uk/2026/12/31/derby-county-injury-update-alex-mowatt/"
+    ],
+    [
+     "Derbyshire Live via Yahoo, Derby injury list",
+     "https://uk.sports.yahoo.com/news/derby-countys-injury-list-full-050000919.html"
+    ],
     [
      "Sports Mole, Derby v Blackburn",
      "https://www.sportsmole.co.uk/football/derby-county/preview/derby-vs-blackburn-prediction-team-news-lineups_612059.html"
@@ -497,17 +1045,21 @@
      "https://www.sportsmole.co.uk/football/wrexham/preview/wrexham-vs-blackburn-prediction-team-news-lineups_611885.html"
     ],
     [
-     "Soccernews list, seen 28 December",
+     "Soccernews list, 30 December",
      "https://www.soccernews.com/soccer-stats/english-championship/injuries-suspensions/"
     ]
    ]
   },
   "2027-01-01-burnley-v-sheffield-united": {
    "comp": "Championship",
-   "at": "2026-12-30 16:53",
+   "at": "2026-12-31 16:54",
    "home": {
     "team": "Burnley",
     "out": [
+     [
+      "Josh Cullen",
+      "suspended"
+     ],
      [
       "Kyle Walker",
       "muscle"
@@ -515,10 +1067,6 @@
      [
       "Jordan Beyer",
       "hamstring"
-     ],
-     [
-      "Hjalmar Ekdal",
-      "muscle"
      ],
      [
       "Shurandy Sambo",
@@ -551,16 +1099,20 @@
      [
       "Reo Hatate",
       "hamstring"
-     ],
-     [
-      "Hannibal Mejbri",
-      "hamstring"
      ]
     ],
     "doubt": [
      [
       "Zeki Amdouni",
       "discomfort"
+     ],
+     [
+      "Hjalmar Ekdal",
+      "muscle"
+     ],
+     [
+      "Hannibal Mejbri",
+      "hamstring"
      ]
     ],
     "say": ""
@@ -601,8 +1153,12 @@
     ],
     "say": "Chris Wilder on Cooper: “We’re positive that he’s got a chance for Burnley.”"
    },
-   "note": "Burnley are reported to have 12 players out, and Sheffield United hope to have goalkeeper Cooper back after he missed two games.",
+   "note": "Burnley lose midfielder Cullen to a ban on top of a long injury list, and Sheffield United are waiting on goalkeeper Cooper, who has missed two games.",
    "src": [
+    [
+     "Sports Mole, Burnley v Sheffield United",
+     "https://www.sportsmole.co.uk/football/burnley/preview/burnley-vs-sheff-utd-prediction-team-news-lineups_612112.html"
+    ],
     [
      "Freetips, Burnley v Sheffield United",
      "https://www.freetips.com/football/burnley-vs-sheffield-united-live-stream-tips-20261230-0017/"
@@ -620,14 +1176,474 @@
      "https://www.sportsmole.co.uk/football/derby-county/preview/derby-vs-sheff-utd-prediction-team-news-lineups_611887.html"
     ],
     [
-     "Soccernews list, seen 28 December",
+     "Soccernews list, 30 December",
+     "https://www.soccernews.com/soccer-stats/english-championship/injuries-suspensions/"
+    ]
+   ]
+  },
+  "2027-01-01-west-bromwich-albion-v-stoke-city": {
+   "comp": "Championship",
+   "at": "2026-12-31 16:54",
+   "home": {
+    "team": "West Bromwich Albion",
+    "out": [
+     [
+      "Tammer Bany",
+      "hamstring"
+     ],
+     [
+      "Conor Townsend",
+      "muscle"
+     ],
+     [
+      "Toby Collyer",
+      "hamstring"
+     ],
+     [
+      "Brayann Pereira",
+      "hamstring"
+     ],
+     [
+      "Ousmane Diakité",
+      "calf"
+     ],
+     [
+      "Nolan Galves",
+      "knee"
+     ]
+    ],
+    "doubt": [
+     [
+      "Harry Whitwell",
+      "muscle"
+     ],
+     [
+      "Jayson Molumby",
+      "injury"
+     ],
+     [
+      "Nat Phillips",
+      "muscle"
+     ],
+     [
+      "Isaac Price",
+      "knee"
+     ]
+    ],
+    "say": ""
+   },
+   "away": {
+    "team": "Stoke City",
+    "out": [
+     [
+      "Eric Bocat",
+      "muscle"
+     ],
+     [
+      "Lamine Cissé",
+      "muscle"
+     ],
+     [
+      "Djibril Soumaré",
+      "muscle"
+     ],
+     [
+      "Ato Ampah",
+      "knee"
+     ]
+    ],
+    "doubt": [
+     [
+      "Jack McGlynn",
+      "muscle"
+     ]
+    ],
+    "say": ""
+   },
+   "note": "West Brom had three players forced off in Tuesday’s 6-0 defeat by Preston but have Rabby Nzingoula back from a ban, and Stoke could be without McGlynn.",
+   "src": [
+    [
+     "Sports Mole, West Brom v Stoke",
+     "https://www.sportsmole.co.uk/football/west-brom-albion/preview/west-brom-vs-stoke-prediction-team-news-lineups_612114.html"
+    ],
+    [
+     "Sports Mole, West Brom on 28 December",
+     "https://www.sportsmole.co.uk/football/west-brom-albion/preview/west-brom-vs-preston-prediction-team-news-lineups_611914.html"
+    ],
+    [
+     "Sports Mole, Stoke on 28 December",
+     "https://www.sportsmole.co.uk/football/bristol-city/preview/bristol-city-vs-stoke-prediction-team-news-lineups_611886.html"
+    ],
+    [
+     "Soccernews list, 30 December",
+     "https://www.soccernews.com/soccer-stats/english-championship/injuries-suspensions/"
+    ]
+   ]
+  },
+  "2027-01-01-birmingham-city-v-portsmouth": {
+   "comp": "Championship",
+   "at": "2026-12-31 16:54",
+   "home": {
+    "team": "Birmingham City",
+    "out": [
+     [
+      "Marc Leonard",
+      "Achilles"
+     ],
+     [
+      "Ethan Laird",
+      "knee"
+     ]
+    ],
+    "doubt": [],
+    "say": ""
+   },
+   "away": {
+    "team": "Portsmouth",
+    "out": [
+     [
+      "Nicolas Schmid",
+      "muscle"
+     ],
+     [
+      "Colby Bishop",
+      "knee"
+     ],
+     [
+      "Thomas Waddingham",
+      "collarbone"
+     ],
+     [
+      "Luke Brooke-Smith",
+      "ankle"
+     ],
+     [
+      "Josh Murphy",
+      "hamstring"
+     ],
+     [
+      "Connor Ogilvie",
+      "injury"
+     ],
+     [
+      "Jayden Meghoma",
+      "ankle"
+     ],
+     [
+      "Benjamin Arthur",
+      "injury"
+     ],
+     [
+      "Márk Kosznovszky",
+      "knee"
+     ],
+     [
+      "Marko Milovanović",
+      "muscle"
+     ],
+     [
+      "Keshi Anderson",
+      "hamstring"
+     ]
+    ],
+    "doubt": [
+     [
+      "Iyad Mohamed",
+      "calf"
+     ],
+     [
+      "Marlon Pack",
+      "illness"
+     ],
+     [
+      "Tyrese Shade",
+      "muscle"
+     ]
+    ],
+    "say": ""
+   },
+   "note": "Portsmouth have 11 players out, including first-choice goalkeeper Schmid, while Birmingham have only two known absentees.",
+   "src": [
+    [
+     "Sports Mole, Birmingham v Portsmouth",
+     "https://www.sportsmole.co.uk/football/birmingham-city/preview/birmingham-vs-portsmouth-prediction-team-news-lineups_612110.html"
+    ],
+    [
+     "FanBanter injury list",
+     "https://fanbanter.co.uk/football-injury-and-suspension-news-28-december-2026"
+    ],
+    [
+     "Sports Mole, Birmingham on 28 December",
+     "https://www.sportsmole.co.uk/football/birmingham-city/preview/birmingham-vs-cardiff-prediction-team-news-lineups_611916.html"
+    ],
+    [
+     "Sports Mole, Portsmouth on 28 December",
+     "https://www.sportsmole.co.uk/football/millwall/preview/millwall-vs-portsmouth-prediction-team-news-lineups_611882.html"
+    ],
+    [
+     "Soccernews list, 30 December",
+     "https://www.soccernews.com/soccer-stats/english-championship/injuries-suspensions/"
+    ]
+   ]
+  },
+  "2027-01-01-middlesbrough-v-preston-north-end": {
+   "comp": "Championship",
+   "at": "2026-12-31 16:54",
+   "home": {
+    "team": "Middlesbrough",
+    "out": [
+     [
+      "Will Lankshear",
+      "hamstring"
+     ],
+     [
+      "Connor Barron",
+      "injury"
+     ],
+     [
+      "Myles Peart-Harris",
+      "hamstring"
+     ],
+     [
+      "Rokas Pukštas",
+      "hamstring"
+     ]
+    ],
+    "doubt": [],
+    "say": ""
+   },
+   "away": {
+    "team": "Preston North End",
+    "out": [
+     [
+      "Pol Valentín",
+      "hamstring"
+     ],
+     [
+      "Callum Lang",
+      "muscle"
+     ],
+     [
+      "Harry Clarke",
+      "muscle"
+     ]
+    ],
+    "doubt": [
+     [
+      "Johnny Kenny",
+      "hamstring"
+     ],
+     [
+      "Liam Gibbs",
+      "thigh"
+     ],
+     [
+      "Liam Lindsay",
+      "concussion"
+     ]
+    ],
+    "say": ""
+   },
+   "note": "Leaders Middlesbrough are still without 16-goal striker Lankshear, and bottom club Preston have three players to check after winning 6-0 at West Brom.",
+   "src": [
+    [
+     "Sports Mole, Middlesbrough v Preston",
+     "https://www.sportsmole.co.uk/football/middlesbrough/championship-promotion-race/preview/middlesbrough-vs-preston-prediction-team-news-lineups_612117.html"
+    ],
+    [
+     "Soccernews list, 30 December",
+     "https://www.soccernews.com/soccer-stats/english-championship/injuries-suspensions/"
+    ],
+    [
+     "Sports Mole, Middlesbrough on 28 December",
+     "https://www.sportsmole.co.uk/football/middlesbrough/preview/middlesbrough-vs-bolton-prediction-team-news-lineups_611869.html"
+    ],
+    [
+     "Sports Mole, Preston on 28 December",
+     "https://www.sportsmole.co.uk/football/west-brom-albion/preview/west-brom-vs-preston-prediction-team-news-lineups_611914.html"
+    ]
+   ]
+  },
+  "2027-01-01-watford-v-queens-park-rangers": {
+   "comp": "Championship",
+   "at": "2026-12-31 16:54",
+   "home": {
+    "team": "Watford",
+    "out": [
+     [
+      "Jeremy Ngakia",
+      "muscle"
+     ],
+     [
+      "Marc Bola",
+      "ankle"
+     ],
+     [
+      "Othmane Maamma",
+      "back"
+     ],
+     [
+      "Jordan Zemura",
+      "hamstring"
+     ],
+     [
+      "Nikoloz Chikovani",
+      "muscle"
+     ],
+     [
+      "Soumaïla Coulibaly",
+      "muscle"
+     ]
+    ],
+    "doubt": [
+     [
+      "Luca Kjerrumgaard",
+      "thigh"
+     ]
+    ],
+    "say": ""
+   },
+   "away": {
+    "team": "Queens Park Rangers",
+    "out": [
+     [
+      "Jimmy Dunne",
+      "ankle"
+     ],
+     [
+      "Kwame Poku",
+      "muscle"
+     ],
+     [
+      "Alfie Lloyd",
+      "muscle"
+     ],
+     [
+      "Dennis Cirkin",
+      "muscle"
+     ],
+     [
+      "Jake Clarke-Salter",
+      "muscle"
+     ],
+     [
+      "Amadou Mbengue",
+      "knee"
+     ]
+    ],
+    "doubt": [],
+    "say": ""
+   },
+   "note": "Both clubs have six players out, and Watford are also waiting on Kjerrumgaard.",
+   "src": [
+    [
+     "Sports Mole, Watford v QPR",
+     "https://www.sportsmole.co.uk/football/watford/preview/watford-vs-qpr-prediction-team-news-lineups_612118.html"
+    ],
+    [
+     "The Football Faithful, Watford v QPR",
+     "https://thefootballfaithful.com/watford-vs-queens-park-rangers-prediction-odds-01-01-2027/"
+    ],
+    [
+     "Sports Mole, Watford on 28 December",
+     "https://www.sportsmole.co.uk/football/wolves/preview/watford-vs-wolves-prediction-team-news-lineups_611871.html"
+    ],
+    [
+     "Sports Mole, QPR on 28 December",
+     "https://www.sportsmole.co.uk/football/swansea-city/preview/swansea-vs-qpr-prediction-team-news-lineups_611908.html"
+    ],
+    [
+     "Soccernews list, 30 December",
+     "https://www.soccernews.com/soccer-stats/english-championship/injuries-suspensions/"
+    ]
+   ]
+  },
+  "2027-01-01-bristol-city-v-west-ham-united": {
+   "comp": "Championship",
+   "at": "2026-12-31 16:54",
+   "home": {
+    "team": "Bristol City",
+    "out": [
+     [
+      "Cameron Pring",
+      "muscle"
+     ],
+     [
+      "Scott Twine",
+      "hamstring"
+     ],
+     [
+      "Lorent Tolaj",
+      "muscle"
+     ]
+    ],
+    "doubt": [
+     [
+      "Gibson Yah",
+      "muscle"
+     ]
+    ],
+    "say": ""
+   },
+   "away": {
+    "team": "West Ham United",
+    "out": [
+     [
+      "Jarrod Bowen",
+      "leg"
+     ],
+     [
+      "Edson Álvarez",
+      "muscle"
+     ],
+     [
+      "Manor Solomon",
+      "ankle"
+     ],
+     [
+      "Edvin Austbø",
+      "hamstring"
+     ]
+    ],
+    "doubt": [
+     [
+      "Keiber Lamadrid",
+      "knee"
+     ],
+     [
+      "Kyle Walker-Peters",
+      "muscle"
+     ],
+     [
+      "Alphonse Areola",
+      "muscle"
+     ]
+    ],
+    "say": ""
+   },
+   "note": "Bristol City could be without midfielder Yah, and West Ham are still missing captain Bowen.",
+   "src": [
+    [
+     "Sports Mole, Bristol City v West Ham",
+     "https://www.sportsmole.co.uk/football/bristol-city/preview/bristol-city-vs-west-ham-prediction-team-news-lineups_612092.html"
+    ],
+    [
+     "Sports Mole, Bristol City on 28 December",
+     "https://www.sportsmole.co.uk/football/bristol-city/preview/bristol-city-vs-stoke-prediction-team-news-lineups_611886.html"
+    ],
+    [
+     "Sports Mole, West Ham on 28 December",
+     "https://www.sportsmole.co.uk/football/southampton/preview/southampton-vs-west-ham-prediction-team-news-lineups_611929.html"
+    ],
+    [
+     "Soccernews list, 30 December",
      "https://www.soccernews.com/soccer-stats/english-championship/injuries-suspensions/"
     ]
    ]
   },
   "2027-01-01-wrexham-v-bolton-wanderers": {
    "comp": "Championship",
-   "at": "2026-12-30 16:53",
+   "at": "2026-12-31 16:54",
    "home": {
     "team": "Wrexham",
     "out": [
@@ -688,6 +1704,10 @@
      [
       "Sam Dalby",
       "calf"
+     ],
+     [
+      "Luca Stephenson",
+      "muscle"
      ]
     ],
     "say": ""
@@ -707,675 +1727,172 @@
      "https://www.sportsmole.co.uk/football/middlesbrough/preview/middlesbrough-vs-bolton-prediction-team-news-lineups_611869.html"
     ],
     [
-     "Soccernews list, seen 28 December",
+     "Soccernews list, 30 December",
      "https://www.soccernews.com/soccer-stats/english-championship/injuries-suspensions/"
-    ]
-   ]
-  },
-  "2027-01-01-bristol-city-v-west-ham-united": {
-   "comp": "Championship",
-   "at": "2026-12-30 16:53",
-   "home": {
-    "team": "Bristol City",
-    "out": [
-     [
-      "Gibson Yah",
-      "injury"
-     ],
-     [
-      "Cameron Pring",
-      "muscle"
-     ],
-     [
-      "Scott Twine",
-      "hamstring"
-     ],
-     [
-      "Lorent Tolaj",
-      "muscle"
-     ]
-    ],
-    "doubt": [],
-    "say": ""
-   },
-   "away": {
-    "team": "West Ham United",
-    "out": [
-     [
-      "Jarrod Bowen",
-      "leg"
-     ],
-     [
-      "Edson Álvarez",
-      "muscle"
-     ],
-     [
-      "Manor Solomon",
-      "ankle"
-     ],
-     [
-      "Edvin Austbø",
-      "hamstring"
-     ]
-    ],
-    "doubt": [
-     [
-      "Keiber Lamadrid",
-      "knee"
-     ],
-     [
-      "Kyle Walker-Peters",
-      "muscle"
-     ],
-     [
-      "Alphonse Areola",
-      "muscle"
-     ]
-    ],
-    "say": ""
-   },
-   "note": "Bristol City have lost Yah from midfield since Tuesday, and West Ham are still without captain Bowen.",
-   "src": [
-    [
-     "Sports Mole, Bristol City v West Ham",
-     "https://www.sportsmole.co.uk/football/bristol-city/preview/bristol-city-vs-west-ham-prediction-team-news-lineups_612092.html"
-    ],
-    [
-     "Sports Mole, Bristol City on 28 December",
-     "https://www.sportsmole.co.uk/football/bristol-city/preview/bristol-city-vs-stoke-prediction-team-news-lineups_611886.html"
-    ],
-    [
-     "Sports Mole, West Ham on 28 December",
-     "https://www.sportsmole.co.uk/football/southampton/preview/southampton-vs-west-ham-prediction-team-news-lineups_611929.html"
-    ],
-    [
-     "Soccernews list, seen 28 December",
-     "https://www.soccernews.com/soccer-stats/english-championship/injuries-suspensions/"
-    ]
-   ]
-  },
-  "2027-01-01-middlesbrough-v-preston-north-end": {
-   "comp": "Championship",
-   "at": "2026-12-30 16:53",
-   "home": {
-    "team": "Middlesbrough",
-    "out": [
-     [
-      "Will Lankshear",
-      "hamstring"
-     ],
-     [
-      "Connor Barron",
-      "injury"
-     ],
-     [
-      "Myles Peart-Harris",
-      "hamstring"
-     ],
-     [
-      "Rokas Pukštas",
-      "hamstring"
-     ]
-    ],
-    "doubt": [
-     [
-      "Riley McGree",
-      "fitness"
-     ]
-    ],
-    "say": ""
-   },
-   "away": {
-    "team": "Preston North End",
-    "out": [
-     [
-      "Pol Valentín",
-      "hamstring"
-     ],
-     [
-      "Callum Lang",
-      "muscle"
-     ],
-     [
-      "Harry Clarke",
-      "muscle"
-     ],
-     [
-      "Liam Lindsay",
-      "injury"
-     ],
-     [
-      "Johnny Kenny",
-      "hamstring"
-     ]
-    ],
-    "doubt": [
-     [
-      "Ali McCann",
-      "hamstring"
-     ],
-     [
-      "Andrew Hughes",
-      "knee"
-     ]
-    ],
-    "say": ""
-   },
-   "note": "Leaders Middlesbrough are still without Lankshear up front, and Preston have at least five players missing.",
-   "src": [
-    [
-     "Starting11, Middlesbrough v Preston",
-     "https://starting11.com/fixtures/middlesbrough-vs-preston"
-    ],
-    [
-     "FanBanter injury list",
-     "https://fanbanter.co.uk/football-injury-and-suspension-news-28-december-2026"
-    ],
-    [
-     "Sports Mole, Middlesbrough on 28 December",
-     "https://www.sportsmole.co.uk/football/middlesbrough/preview/middlesbrough-vs-bolton-prediction-team-news-lineups_611869.html"
-    ],
-    [
-     "Sports Mole, Preston on 28 December",
-     "https://www.sportsmole.co.uk/football/west-brom-albion/preview/west-brom-vs-preston-prediction-team-news-lineups_611914.html"
-    ],
-    [
-     "The72, Riley McGree",
-     "https://the72.co.uk/2026/12/28/middlesbrough-riley-mcgree-injury-update-pre-bolton-wanderers/"
-    ],
-    [
-     "Soccernews list, seen 28 December",
-     "https://www.soccernews.com/soccer-stats/english-championship/injuries-suspensions/"
-    ]
-   ]
-  },
-  "2027-01-01-west-bromwich-albion-v-stoke-city": {
-   "comp": "Championship",
-   "at": "2026-12-30 16:53",
-   "home": {
-    "team": "West Bromwich Albion",
-    "out": [
-     [
-      "Tammer Bany",
-      "hamstring"
-     ],
-     [
-      "Conor Townsend",
-      "muscle"
-     ],
-     [
-      "Toby Collyer",
-      "hamstring"
-     ],
-     [
-      "Brayann Pereira",
-      "hamstring"
-     ],
-     [
-      "Ousmane Diakité",
-      "calf"
-     ],
-     [
-      "Nolan Galves",
-      "knee"
-     ]
-    ],
-    "doubt": [
-     [
-      "Rabby Nzingoula",
-      "ban length unclear"
-     ],
-     [
-      "Isaac Price",
-      "knee"
-     ]
-    ],
-    "say": ""
-   },
-   "away": {
-    "team": "Stoke City",
-    "out": [
-     [
-      "Eric Bocat",
-      "muscle"
-     ],
-     [
-      "Lamine Cissé",
-      "muscle"
-     ]
-    ],
-    "doubt": [
-     [
-      "Djibril Soumaré",
-      "muscle"
-     ],
-     [
-      "Ato Ampah",
-      "knee"
-     ]
-    ],
-    "say": ""
-   },
-   "note": "West Brom are stretched in midfield, where Bany, Collyer and Diakité are out and Nzingoula and Price are in doubt.",
-   "src": [
-    [
-     "Starting11, West Brom v Stoke",
-     "https://starting11.com/fixtures/west-brom-vs-stoke-city"
-    ],
-    [
-     "Sports Mole, West Brom on 28 December",
-     "https://www.sportsmole.co.uk/football/west-brom-albion/preview/west-brom-vs-preston-prediction-team-news-lineups_611914.html"
-    ],
-    [
-     "Sports Mole, Stoke on 28 December",
-     "https://www.sportsmole.co.uk/football/bristol-city/preview/bristol-city-vs-stoke-prediction-team-news-lineups_611886.html"
-    ],
-    [
-     "Soccernews list, seen 28 December",
-     "https://www.soccernews.com/soccer-stats/english-championship/injuries-suspensions/"
-    ]
-   ]
-  },
-  "2027-01-01-birmingham-city-v-portsmouth": {
-   "comp": "Championship",
-   "at": "2026-12-30 16:53",
-   "home": {
-    "team": "Birmingham City",
-    "out": [
-     [
-      "Marc Leonard",
-      "Achilles"
-     ]
-    ],
-    "doubt": [
-     [
-      "Ethan Laird",
-      "knee"
-     ],
-     [
-      "Phil Neumann",
-      "illness"
-     ]
-    ],
-    "say": ""
-   },
-   "away": {
-    "team": "Portsmouth",
-    "out": [
-     [
-      "Connor Ogilvie",
-      "knee"
-     ]
-    ],
-    "doubt": [
-     [
-      "Colby Bishop",
-      "knee"
-     ],
-     [
-      "Thomas Waddingham",
-      "collarbone"
-     ],
-     [
-      "Josh Murphy",
-      "hamstring"
-     ],
-     [
-      "Jayden Meghoma",
-      "ankle"
-     ],
-     [
-      "Márk Kosznovszky",
-      "knee"
-     ],
-     [
-      "Benjamin Arthur",
-      "injury"
-     ],
-     [
-      "Luke Brooke-Smith",
-      "ankle"
-     ],
-     [
-      "Nicolas Schmid",
-      "muscle"
-     ],
-     [
-      "Keshi Anderson",
-      "hamstring"
-     ],
-     [
-      "Marko Milovanović",
-      "muscle"
-     ]
-    ],
-    "say": ""
-   },
-   "note": "Portsmouth had a long injury list before Tuesday’s game, and neither club had given a clear update when this was written, so most names are listed as doubts.",
-   "src": [
-    [
-     "FanBanter injury list",
-     "https://fanbanter.co.uk/football-injury-and-suspension-news-28-december-2026"
-    ],
-    [
-     "Sports Mole, Birmingham on 28 December",
-     "https://www.sportsmole.co.uk/football/birmingham-city/preview/birmingham-vs-cardiff-prediction-team-news-lineups_611916.html"
-    ],
-    [
-     "Sports Mole, Portsmouth on 28 December",
-     "https://www.sportsmole.co.uk/football/millwall/preview/millwall-vs-portsmouth-prediction-team-news-lineups_611882.html"
-    ],
-    [
-     "Soccernews list, seen 28 December",
-     "https://www.soccernews.com/soccer-stats/english-championship/injuries-suspensions/"
-    ]
-   ]
-  },
-  "2027-01-01-watford-v-queens-park-rangers": {
-   "comp": "Championship",
-   "at": "2026-12-30 16:53",
-   "home": {
-    "team": "Watford",
-    "out": [],
-    "doubt": [
-     [
-      "Jeremy Ngakia",
-      "muscle"
-     ],
-     [
-      "Marc Bola",
-      "ankle"
-     ],
-     [
-      "Othmane Maamma",
-      "back"
-     ],
-     [
-      "Jordan Zemura",
-      "hamstring"
-     ],
-     [
-      "Nikoloz Chikovani",
-      "muscle"
-     ],
-     [
-      "Soumaïla Coulibaly",
-      "muscle"
-     ],
-     [
-      "Luca Kjerrumgaard",
-      "thigh"
-     ]
-    ],
-    "say": ""
-   },
-   "away": {
-    "team": "Queens Park Rangers",
-    "out": [
-     [
-      "Jimmy Dunne",
-      "ankle"
-     ]
-    ],
-    "doubt": [
-     [
-      "Kwame Poku",
-      "muscle"
-     ],
-     [
-      "Alfie Lloyd",
-      "muscle"
-     ],
-     [
-      "Dennis Cirkin",
-      "muscle"
-     ],
-     [
-      "Jake Clarke-Salter",
-      "muscle"
-     ],
-     [
-      "Amadou Mbengue",
-      "knee"
-     ]
-    ],
-    "say": ""
-   },
-   "note": "QPR are without captain Dunne in defence, and the other names here were reported injured before Tuesday’s games and need checking.",
-   "src": [
-    [
-     "The Football Faithful, Watford v QPR",
-     "https://thefootballfaithful.com/watford-vs-queens-park-rangers-prediction-odds-01-01-2027/"
-    ],
-    [
-     "Sports Mole, Watford on 28 December",
-     "https://www.sportsmole.co.uk/football/wolves/preview/watford-vs-wolves-prediction-team-news-lineups_611871.html"
-    ],
-    [
-     "Sports Mole, QPR on 28 December",
-     "https://www.sportsmole.co.uk/football/swansea-city/preview/swansea-vs-qpr-prediction-team-news-lineups_611908.html"
-    ],
-    [
-     "Soccernews list, seen 28 December",
-     "https://www.soccernews.com/soccer-stats/english-championship/injuries-suspensions/"
-    ]
-   ]
-  },
-  "2026-12-30-coventry-city-v-brentford": {
-   "comp": "Premier League",
-   "at": "2026-12-30 16:53",
-   "home": {
-    "team": "Coventry City",
-    "out": [
-     [
-      "Caleb Yirenkyi",
-      "suspended"
-     ],
-     [
-      "Taiwo Awoniyi",
-      "foot"
-     ],
-     [
-      "Josh Eccles",
-      "ankle"
-     ],
-     [
-      "Haji Wright",
-      "thigh"
-     ]
-    ],
-    "doubt": [
-     [
-      "Jack Rudoni",
-      "shoulder"
-     ]
-    ],
-    "say": "Frank Lampard says a decision on whether Rudoni can start will be made over the next 24 hours."
-   },
-   "away": {
-    "team": "Brentford",
-    "out": [
-     [
-      "Nathan Collins",
-      "knee"
-     ],
-     [
-      "Aaron Hickey",
-      "thigh"
-     ],
-     [
-      "Rico Henry",
-      "hip"
-     ],
-     [
-      "Jannik Schuster",
-      "ankle"
-     ],
-     [
-      "Callum Wilson",
-      "thigh"
-     ],
-     [
-      "Mathias Jensen",
-      "knock"
-     ]
-    ],
-    "doubt": [],
-    "say": ""
-   },
-   "note": "Coventry lose Yirenkyi to a ban and are waiting on Rudoni, while Brentford have six players out but get goalkeeper Caoimhín Kelleher back from suspension.",
-   "src": [
-    [
-     "Archynewsy, Lampard press conference",
-     "https://www.archynewsy.com/lampard-asks-coventry-fans-back-players-ahead-brentford-game/"
-    ],
-    [
-     "Sports Mole, Coventry v Brentford",
-     "https://www.sportsmole.co.uk/football/coventry-city/relegation-battle/preview/coventry-vs-brentford-prediction-team-news-lineups_611967.html"
-    ],
-    [
-     "Squawka injury tracker",
-     "https://www.squawka.com/us/epl-premier-league/premier-league-injuries-and-suspensions/"
-    ],
-    [
-     "Fantasy Football Scout injuries",
-     "https://www.fantasyfootballscout.co.uk/fantasy-football-injuries"
     ]
    ]
   }
  },
  "articles": [
   {
-   "slug": "championship-new-years-day-team-news-bans-2027",
-   "title": "Championship New Year’s Day team news: who is banned and injured",
-   "desc": "Wolves, Cardiff, Wrexham and Norwich all have a player banned on 1 January. See who is out, who could return and which clubs have the most injuries.",
-   "at": "2026-12-30 16:53",
+   "slug": "premier-league-new-year-team-news-bans-january-2027",
+   "title": "Premier League team news: who is banned and injured on 1-3 January",
+   "desc": "Mings, Burn, Kamada, Onyeka, Christie and Santos are banned for the New Year round. See who is out, who is back and who still needs a check.",
+   "at": "2026-12-31 16:54",
    "body": [
     [
      "p",
-     "Wolves will start 2027 without their top scorer. Adam Armstrong is suspended for the trip to Millwall on Friday 1 January, after being sent off in Tuesday’s 0-0 draw at Watford."
+     "We found six players who are banned for the first Premier League round of 2027. Aston Villa, Newcastle, Crystal Palace, Coventry, Bournemouth and Manchester United each lose one after the games on Wednesday 30 December."
     ],
     [
      "p",
-     "He is one of four players we found who are banned for the New Year’s Day games. All 12 Championship matches are on Friday, only three days after the last round. That leaves managers little time to find a replacement."
+     "The round starts with Leeds against Everton at 8pm on Friday 1 January. There are seven games on Saturday and two on Sunday. Here is what we know so far, and which players could still make it."
     ],
     [
      "h",
-     "Wolves: two strikers missing"
+     "Villa and Newcastle lose defenders"
     ],
     [
      "p",
-     "Raúl Jiménez is injured too, so Wolves are short up front. Sean Neave, on loan from Newcastle, may get a rare start. Defenders Nasser Djiga and Ladislav Krejčí are also out, but Kieran Trippier is due back at right-back."
+     "Tyrone Mings was sent off in the first half as Villa lost 5-2 to Liverpool. He has a three-match ban, which starts at Bournemouth on Saturday. Victor Lindelöf is a doubt with a hamstring injury, so Villa could be short in defence."
     ],
     [
      "p",
-     "Wolves are third, four points behind leaders Middlesbrough. Millwall are unbeaten in six. Their worry is at left-back, where Alfie Doughty and Jordi Osei-Tutu were both hurt in the 4-2 win over Portsmouth. This is the early game, at 12.30pm."
+     "Bournemouth have a ban of their own. Ryan Christie picked up his fifth booking of the season in the 2-0 win at Palace. Left-back Adrien Truffert is free to play again after serving his."
     ],
     [
      "m",
-     "2027-01-01-millwall-v-wolverhampton-wanderers"
-    ],
-    [
-     "h",
-     "Cardiff and Wrexham lose attackers"
+     "2027-01-02-bournemouth-v-aston-villa"
     ],
     [
      "p",
-     "Yousef Salech was sent off in Cardiff’s 4-3 win at Birmingham and misses the game at Southampton. Jack Moylan could move further forward to cover. Isaak Davies and Cian Ashford are other options."
+     "Dan Burn was sent off late in Newcastle’s 2-2 draw with Nottingham Forest. He misses Sunday’s trip to Chelsea, and Tino Livramento is still injured."
     ],
     [
      "m",
-     "2027-01-01-southampton-v-cardiff-city"
+     "2027-01-03-chelsea-v-newcastle-united"
+    ],
+    [
+     "h",
+     "Midfield gaps at Palace, Coventry and United"
     ],
     [
      "p",
-     "Wrexham have the same problem. Nathan Broadhead was sent off in the 1-0 home defeat by Blackburn and is banned for the visit of Bolton. Josh Windass, Sam Smith and Callum O’Hare are already injured."
+     "Daichi Kamada is out of Palace’s game at Brentford after his fifth booking. Palace are 19th and already without Jean-Philippe Mateta and Ismaïla Sarr. Jefferson Lerma or Will Hughes could come in."
     ],
     [
      "m",
-     "2027-01-01-wrexham-v-bolton-wanderers"
-    ],
-    [
-     "h",
-     "Norwich: one more game without McLean"
+     "2027-01-02-brentford-v-crystal-palace"
     ],
     [
      "p",
-     "Kenny McLean serves the last match of a three-game ban when Norwich host Lincoln. He can play again after that. Norwich managed without him on Tuesday, beating Charlton 1-0."
-    ],
-    [
-     "h",
-     "Burnley have the longest injury list"
+     "Frank Onyeka was shown two yellow cards in Coventry’s 3-1 home defeat by Brentford, so he misses the trip to Liverpool. Caleb Yirenkyi is available again after his own ban."
     ],
     [
      "p",
-     "One preview published today lists 12 Burnley players as out, among them Kyle Walker, Jamie Vardy and Hannibal Mejbri. Burnley still beat Lincoln 1-0 on Tuesday."
-    ],
-    [
-     "p",
-     "Sheffield United could have better news. Goalkeeper Michael Cooper has missed two games with a knee injury, but manager Chris Wilder says he has a chance of playing. This one kicks off at 5.30pm."
+     "Andrey Santos also reached five bookings, in Manchester United’s 2-0 win over Sunderland. Mason Mount is expected to miss a few weeks too. That is a problem in midfield, because Manuel Ugarte and Carlos Baleba are already injured."
     ],
     [
      "m",
-     "2027-01-01-burnley-v-sheffield-united"
+     "2027-01-02-brighton-hove-albion-v-manchester-united"
     ],
     [
      "h",
-     "Late checks to watch"
+     "The big names still to be checked"
     ],
     [
      "p",
-     "Blackburn defender Hayden Carter came off near the end at Wrexham and will be assessed before the game at Derby. Bristol City have lost midfielder Gibson Yah for the visit of West Ham, who are still without captain Jarrod Bowen."
+     "Virgil van Dijk has missed six games in a row with a knee problem and is a major doubt for Liverpool. Bradley Barcola limped off at Villa. Cody Gakpo and Víctor Muñoz have been ill."
+    ],
+    [
+     "m",
+     "2027-01-02-liverpool-v-coventry-city"
     ],
     [
      "p",
-     "More news should follow when more managers speak before Friday. Some clubs, including Portsmouth and Watford, had several players injured before Tuesday, and we have not found a fresh update on them. We have marked most of those players as doubts on the match pages. Teams are confirmed shortly before kick-off."
+     "Bukayo Saka is a significant doubt for leaders Arsenal, who host bottom club Ipswich. Forest expect to be without Dan Ndoye for a couple of games. At Sunderland, Habib Diarra and Dayann Methalie are new worries on top of a long list."
+    ],
+    [
+     "h",
+     "Who is back?"
+    ],
+    [
+     "p",
+     "Hull get three players back for the trip to Sunderland. Brooke Norton-Cuffy and Lucas Gourna-Douath have served one-match bans, and Lewie Coyle is fine again after concussion. Liverpool left-back Milos Kerkez is also free to play after a ban."
+    ],
+    [
+     "p",
+     "Jack Grealish can play for Everton at Leeds. He had to sit out Tuesday’s 0-0 draw with his parent club, Manchester City."
+    ],
+    [
+     "m",
+     "2027-01-01-leeds-united-v-everton"
+    ],
+    [
+     "p",
+     "Some managers had not given their weekend update when we wrote this, so doubts may change. Line-ups are confirmed shortly before kick-off."
     ]
    ],
    "src": [
     [
-     "Sports Mole, Millwall v Wolves",
-     "https://www.sportsmole.co.uk/football/wolves/preview/millwall-vs-wolves-prediction-team-news-lineups_612058.html"
+     "Sports Mole, Bournemouth v Villa",
+     "https://www.sportsmole.co.uk/football/bournemouth/injury-news/team-news/bournemouth-vs-aston-villa-injury-suspension-list-predicted-xis_612208.html"
     ],
     [
-     "Archyde, Watford v Wolves",
-     "https://archyde.com/wolves-fall-automatic-promotion-places-0-0-draw-watford-adam"
+     "Fantasy Football Scout, 31 December",
+     "https://www.fantasyfootballscout.co.uk/2026/12/31/fpl-gameweek-19-team-news-thursdays-live-injury-updates"
     ],
     [
-     "Sports Mole, Southampton v Cardiff",
-     "https://www.sportsmole.co.uk/football/southampton/preview/southampton-vs-cardiff-prediction-team-news-lineups_612061.html"
+     "Fantasy Football Scout injuries",
+     "https://www.fantasyfootballscout.co.uk/fantasy-football-injuries"
     ],
     [
-     "Freetips, Wrexham v Bolton",
-     "https://www.freetips.com/football/wrexham-vs-bolton-live-stream-tips-20261230-0013/"
+     "Squawka injury tracker",
+     "https://www.squawka.com/us/epl-premier-league/premier-league-injuries-and-suspensions/"
     ],
     [
-     "Sports Mole, Wrexham on 28 December",
-     "https://www.sportsmole.co.uk/football/wrexham/preview/wrexham-vs-blackburn-prediction-team-news-lineups_611885.html"
+     "The Stats Zone, Chelsea v Newcastle",
+     "https://www.thestatszone.com/chelsea-vs-newcastle-preview-team-news-prediction-258158"
     ],
     [
-     "Sports Mole, Norwich v Lincoln",
-     "https://www.sportsmole.co.uk/football/norwich-city/preview/norwich-vs-lincoln-prediction-team-news-lineups_612060.html"
+     "Sports Mole, Brentford v Palace",
+     "https://www.sportsmole.co.uk/football/brentford/preview/brentford-vs-crystal-palace-prediction-team-news-lineups_612172.html"
     ],
     [
-     "Freetips, Burnley v Sheffield United",
-     "https://www.freetips.com/football/burnley-vs-sheffield-united-live-stream-tips-20261230-0017/"
+     "The Stats Zone, weekend team news",
+     "https://www.thestatszone.com/nottingham-forest-vs-fulham-preview-team-news-prediction-257983"
     ],
     [
-     "The72 via Yahoo, Michael Cooper",
-     "https://uk.sports.yahoo.com/news/sheffield-united-man-could-return-085151706.html"
+     "Sports Mole, Brighton v Man United",
+     "https://www.sportsmole.co.uk/football/man-utd/preview/brighton-vs-man-utd-prediction-team-news-lineups_612221.html"
     ],
     [
-     "The72 via Yahoo, Hayden Carter",
-     "https://uk.sports.yahoo.com/news/blackburn-rovers-man-assessed-ahead-090827429.html"
+     "Sports Mole, Man United injury list",
+     "https://sportsmole.co.uk/football/man-utd/injury-news/injuries-and-suspensions/mount-blow-cunha-latest-man-united-injury-suspension-list-vs-brighton_612088.html"
     ],
     [
-     "Sports Mole, Bristol City v West Ham",
-     "https://www.sportsmole.co.uk/football/bristol-city/preview/bristol-city-vs-west-ham-prediction-team-news-lineups_612092.html"
+     "Presserwire, press conference notes",
+     "https://presserwire.com/epl/"
     ],
     [
-     "Football Web Pages fixtures",
-     "https://www.footballwebpages.co.uk/championship/fixtures-results/january"
+     "Sports Mole, Liverpool injury list",
+     "https://www.sportsmole.co.uk/football/liverpool/injury-news/injuries-and-suspensions/van-dijk-munoz-barcola-latest-liverpool-injury-suspension-list-vs-coventry_612146.html"
+    ],
+    [
+     "Sports Mole, Arsenal v Ipswich",
+     "https://www.sportsmole.co.uk/football/arsenal/preview/arsenal-vs-ipswich-prediction-team-news-lineups_612161.html"
+    ],
+    [
+     "Premier League News Now, Forest",
+     "https://premierleaguenewsnow.com/2026/12/31/nottingham-forest-predicted-lineup-fulham-ndoye/"
+    ],
+    [
+     "Roundtable via Yahoo, Sunderland",
+     "https://sports.yahoo.com/soccer/articles/regis-le-bris-explains-why-073022572.html"
+    ],
+    [
+     "Premier League fixtures, 1-3 January",
+     "https://sportnewsafrica.com/en/news/premier-league-fixtures-weekend-schedule-and-kick-off-times-1-3-january-2027/"
     ]
    ]
   }
