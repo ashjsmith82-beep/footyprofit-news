@@ -3951,6 +3951,10 @@
       1,
       3
      ]
+    ],
+    "co": [
+     33.3,
+     41.4
     ]
    },
    "rep": "Anderson won the first set without losing a leg. Gurney led 2–1 in the second and missed a dart to win it, and Anderson took the deciding leg on double 6. Gurney’s big finish in the fourth set only held Anderson up."
@@ -4019,7 +4023,20 @@
       3,
       2
      ]
-    ]
+    ],
+    "co": [
+     42.4,
+     40.0
+    ],
+    "hco": [
+     170,
+     62
+    ],
+    "tons": [
+     2,
+     0
+    ],
+    "leg1": 0
    },
    "rep": "Bunting broke early to win the first set and took the third too. Smith answered with a clean sweep in the fourth and went ahead in the fifth, breaking with a 64 finish. The sixth went to a deciding leg, and Smith won it with a 170 finish."
   },
@@ -4084,6 +4101,18 @@
       3,
       1
      ]
+    ],
+    "co": [
+     48.1,
+     30.0
+    ],
+    "180": [
+     7,
+     3
+    ],
+    "tons": [
+     1,
+     1
     ]
    },
    "rep": "Humphries swept the first set. Wattimena won four legs in a row, taking the second set with a 167 finish. Humphries hit a 167 of his own in the third for a 12-dart leg and stayed in front, ending the match with a 14-dart leg on double 20."
@@ -4153,9 +4182,25 @@
       5,
       3
      ]
+    ],
+    "co": [
+     39.5,
+     31.8
+    ],
+    "180": [
+     6,
+     10
+    ],
+    "hco": [
+     126,
+     139
+    ],
+    "tons": [
+     2,
+     3
     ]
    },
-   "rep": "Joyce went three sets up while Chisnall struggled on doubles. Chisnall, who hit ten 180s, won the next three to level. A 139 finish and a break left him one leg from victory, but Joyce broke straight back with a 108 finish and won it in extra legs."
+   "rep": "Joyce went three sets up while Chisnall struggled on doubles. Chisnall won the next three to level. A 139 finish and a break left him one leg from victory, but Joyce broke straight back with a 108 finish and won it in extra legs."
   },
   {
    "id": "wm646582",
@@ -4250,7 +4295,7 @@
    ]
   }
  ],
- "updated": "2026-12-31T17:14:51Z",
+ "updated": "2026-12-31T23:14:48Z",
  "events": {
   "PDC World Darts Championship": {
    "from": "2026-12-11",
