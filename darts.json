@@ -1,17 +1,5 @@
 {
  "players": {
-  "ptoversinsoutar": {
-   "n": "1pt over 13.5 180s in Soutar",
-   "avg": 93.17,
-   "m180": 0.29,
-   "co": 36.07
-  },
-  "springeratbestprice": {
-   "n": "Springer at 11/10 (Best Price)",
-   "avg": 92.23,
-   "m180": 0.25,
-   "co": 38.53
-  },
   "archieself": {
    "n": "Archie Self",
    "avg": 88.18,
@@ -591,18 +579,6 @@
     ]
    ]
   },
-  "ptoversinlittler": {
-   "n": "1pt over 16.5 180s in Littler",
-   "avg": 93.95,
-   "m180": 0.29,
-   "co": 37.52
-  },
-  "williamsatbestprice": {
-   "n": "Williams at 13/10 (Best Price)",
-   "avg": 94.46,
-   "m180": 0.22,
-   "co": 38.6
-  },
   "beaugreaves": {
    "n": "Beau Greaves",
    "avg": 91.45,
@@ -764,18 +740,6 @@
     93.85,
     99.2
    ]
-  },
-  "ptoversingawlas": {
-   "n": "1pt over 12.5 180s in Gawlas",
-   "avg": 88.32,
-   "m180": 0.29,
-   "co": 34.41
-  },
-  "wattimenaatevensbestprice": {
-   "n": "Wattimena at evens (Best Price)",
-   "avg": 94.06,
-   "m180": 0.27,
-   "co": 38.92
   },
   "cordekker": {
    "n": "Cor Dekker",
@@ -1120,18 +1084,6 @@
     92.18
    ]
   },
-  "ptoversincallanrydz": {
-   "n": "1pt over 8.5 180s in Callan Rydz",
-   "avg": 90.89,
-   "m180": 0.27,
-   "co": 37.55
-  },
-  "kayabaysalatgeneral": {
-   "n": "Kaya Baysal at 11/10 (General)",
-   "avg": 89.46,
-   "m180": 0.25,
-   "co": 33.58
-  },
   "cameronmenzies": {
    "n": "Cameron Menzies",
    "avg": 92.8,
@@ -1234,18 +1186,6 @@
    "form": [
     86.92
    ]
-  },
-  "ptundersingurney": {
-   "n": "1pt under 3.5 180s in Gurney",
-   "avg": 94.23,
-   "m180": 0.29,
-   "co": 38.58
-  },
-  "borbelyatgeneral": {
-   "n": "Borbely at 9/5 (General)",
-   "avg": 86.8,
-   "m180": 0.17,
-   "co": 38.29
   },
   "andrasborbely": {
    "n": "Andras Borbely",
@@ -1479,18 +1419,6 @@
    "form": [
     84.55
    ]
-  },
-  "ptoversinrock": {
-   "n": "1pt over 9.5 180s in Rock",
-   "avg": 91.97,
-   "m180": 0.16,
-   "co": 43.24
-  },
-  "gawlasatbestprice": {
-   "n": "Gawlas at 21/20 (Best Price)",
-   "avg": 84.36,
-   "m180": 0.17,
-   "co": 35.86
   },
   "robowen": {
    "n": "Rob Owen",
@@ -2202,12 +2130,6 @@
     83.63
    ]
   },
-  "ptoversincullen": {
-   "n": "1pt over 11.5 180s in Cullen",
-   "avg": 88.82,
-   "m180": 0.2,
-   "co": 35.11
-  },
   "harukimuramatsu": {
    "n": "Haruki Muramatsu",
    "avg": 85.9,
@@ -2308,18 +2230,6 @@
     88.19
    ]
   },
-  "ptundersinratjaski": {
-   "n": "1pt under 4.5 180s in Ratjaski",
-   "avg": 93.49,
-   "m180": 0.26,
-   "co": 39.84
-  },
-  "petezatbestprice": {
-   "n": "Petez at 7/4 (Best Price)",
-   "avg": 91.57,
-   "m180": 0.21,
-   "co": 38.25
-  },
   "christianperez": {
    "n": "Christian Perez",
    "avg": 84.36,
@@ -2339,18 +2249,6 @@
     82.68,
     90.79
    ]
-  },
-  "ptoversinanderson": {
-   "n": "1pt over 11.5 180s in Anderson",
-   "avg": 91.65,
-   "m180": 0.2,
-   "co": 38.99
-  },
-  "smithatgeneral": {
-   "n": "Smith at 11/10 (General)",
-   "avg": 92.11,
-   "m180": 0.21,
-   "co": 39.7
   },
   "paolonebrida": {
    "n": "Paolo Nebrida",
@@ -2462,30 +2360,6 @@
     89.25
    ]
   },
-  "ptoversinnijman": {
-   "n": "1pt over 8.5 180s in Nijman",
-   "avg": 97.38,
-   "m180": 0.33,
-   "co": 43.95
-  },
-  "hoppatbestprice": {
-   "n": "Hopp at 21/20 (Best Price)",
-   "avg": 91.17,
-   "m180": 0.26,
-   "co": 39.63
-  },
-  "ptundersinjoyce": {
-   "n": "1pt under 3.5 180s in Joyce",
-   "avg": 92.23,
-   "m180": 0.25,
-   "co": 38.53
-  },
-  "kumaratgeneral": {
-   "n": "Kumar at 6/4 (General)",
-   "avg": 86.69,
-   "m180": 0.18,
-   "co": 36.45
-  },
   "raymondsmith": {
    "n": "Raymond Smith",
    "avg": 89.2,
@@ -2495,30 +2369,6 @@
     92.52,
     88.7
    ]
-  },
-  "ptoversinsmith": {
-   "n": "1pt over 17.5 180s in Smith",
-   "avg": 96.05,
-   "m180": 0.34,
-   "co": 41.65
-  },
-  "zonneveldatevensbestprice": {
-   "n": "Zonneveld at evens (Best Price)",
-   "avg": 94.15,
-   "m180": 0.34,
-   "co": 38.33
-  },
-  "ptundersinmvg": {
-   "n": "1pt under 8.5 180s in MVG",
-   "avg": 96.28,
-   "m180": 0.27,
-   "co": 38.49
-  },
-  "joyceatgeneral": {
-   "n": "Joyce at 11/8 (General)",
-   "avg": 90.75,
-   "m180": 0.16,
-   "co": 41.63
   }
  },
  "matches": [
