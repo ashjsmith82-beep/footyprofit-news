@@ -20,7 +20,8 @@
     96.58,
     92.6,
     96.64,
-    92.92
+    92.92,
+    93.79
    ],
    "pr": {
     "rank": 26,
@@ -101,7 +102,8 @@
     93.94,
     98.18,
     103.23,
-    100.82
+    100.82,
+    99.71
    ],
    "pr": {
     "rank": 19,
@@ -171,7 +173,8 @@
     99.47,
     102.0,
     102.92,
-    95.08
+    95.08,
+    102.47
    ],
    "pr": {
     "rank": 6,
@@ -310,7 +313,8 @@
     96.76,
     98.58,
     102.32,
-    100.88
+    100.88,
+    101.84
    ],
    "pr": {
     "rank": 4,
@@ -669,7 +673,8 @@
     102.1,
     96.09,
     102.13,
-    103.46
+    103.46,
+    105.97
    ],
    "pr": {
     "rank": 1,
@@ -842,7 +847,8 @@
     97.11,
     98.36,
     102.18,
-    103.48
+    103.48,
+    103.64
    ],
    "pr": {
     "rank": 24,
@@ -1205,7 +1211,8 @@
     96.69,
     89.35,
     99.41,
-    91.04
+    91.04,
+    91.67
    ],
    "pr": {
     "rank": 54,
@@ -1691,7 +1698,8 @@
     89.49,
     88.82,
     92.29,
-    94.66
+    94.66,
+    95.55
    ],
    "pr": {
     "rank": 28,
@@ -4275,6 +4283,10 @@
       2,
       3
      ]
+    ],
+    "co": [
+     36,
+     61
     ]
    },
    "rep": "Joyce broke in the opening leg and edged the first set, but Soutar won the second in a deciding leg. Joyce then took six legs in a row, and nine of ten, to pull clear. Joyce won the sixth in a deciding leg on double 16."
@@ -4380,11 +4392,42 @@
     "ENG",
     "ENG"
    ],
-   "status": "up",
+   "status": "done",
    "h2h": [
     6,
     2
-   ]
+   ],
+   "score": [
+    5,
+    1
+   ],
+   "avg": [
+    101.84,
+    93.79
+   ],
+   "x": {
+    "180": [
+     17,
+     9
+    ],
+    "hco": [
+     170,
+     156
+    ],
+    "legs": [
+     17,
+     9
+    ],
+    "tons": [
+     2,
+     1
+    ],
+    "co": [
+     47,
+     37
+    ]
+   },
+   "rep": "Gilding opened the second set with a 156 finish and won it on double one after Humphries missed two darts for it. Humphries began the third with a 170 and won five legs in a row. He needed five match darts to finish."
   },
   {
    "id": "wm646579",
@@ -4403,11 +4446,77 @@
     "ENG",
     "ENG"
    ],
-   "status": "up",
+   "status": "done",
    "h2h": [
     14,
     3
-   ]
+   ],
+   "score": [
+    5,
+    3
+   ],
+   "avg": [
+    105.97,
+    103.64
+   ],
+   "x": {
+    "180": [
+     13,
+     15
+    ],
+    "hco": [
+     130,
+     137
+    ],
+    "legs": [
+     19,
+     15
+    ],
+    "tons": [
+     4,
+     2
+    ],
+    "leg1": 0,
+    "co": [
+     41,
+     37.5
+    ],
+    "sets": [
+     [
+      2,
+      3
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      3,
+      0
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      3,
+      1
+     ]
+    ]
+   },
+   "rep": "Cross won the first set with a 137 finish and levelled at 2–2 with a clean sweep. Littler swept the fifth and won the sixth in a deciding leg. Cross broke twice to take the seventh, but a 130 finish helped Littler close it out."
   },
   {
    "id": "wm646578",
@@ -4437,22 +4546,26 @@
    "event": "PDC World Darts Championship",
    "start": "2027-01-02T21:45:00Z",
    "round": "Semi-final",
-   "a": "Littler / Cross",
-   "b": "Humphries / Gilding",
+   "a": "Luke Littler",
+   "b": "Luke Humphries",
    "fmt": "sets",
    "best": 11,
    "seeds": [
-    null,
-    null
+    1,
+    4
    ],
    "nat": [
-    "",
-    ""
+    "ENG",
+    "ENG"
    ],
-   "status": "up"
+   "status": "up",
+   "h2h": [
+    24,
+    15
+   ]
   }
  ],
- "updated": "2027-01-01T17:14:43Z",
+ "updated": "2027-01-01T23:14:39Z",
  "events": {
   "PDC World Darts Championship": {
    "from": "2026-12-11",
@@ -5589,6 +5702,42 @@
      3,
      94.66,
      92.2
+    ],
+    [
+     "Quarter-finals",
+     "Alan Soutar",
+     "Ryan Joyce",
+     1,
+     5,
+     91.67,
+     95.55
+    ],
+    [
+     "Quarter-finals",
+     "Gary Anderson",
+     "Ross Smith",
+     2,
+     5,
+     99.71,
+     102.47
+    ],
+    [
+     "Quarter-finals",
+     "Luke Humphries",
+     "Andrew Gilding",
+     5,
+     1,
+     101.84,
+     93.79
+    ],
+    [
+     "Quarter-finals",
+     "Luke Littler",
+     "Rob Cross",
+     5,
+     3,
+     105.97,
+     103.64
     ]
    ]
   },
