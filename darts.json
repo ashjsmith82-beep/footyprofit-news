@@ -189,6 +189,15 @@
    },
    "last": [
     [
+     "2027-01-01",
+     "2027 PDC World Championship",
+     "Quarter-finals",
+     "Gary Anderson",
+     "W",
+     "5-2",
+     102.47
+    ],
+    [
      "2026-12-30",
      "2027 PDC World Championship",
      "Last 16",
@@ -223,15 +232,6 @@
      "W",
      "3-1",
      99.47
-    ],
-    [
-     "2026-11-27",
-     "2026 Players Championship Finals",
-     "Last 64",
-     "Michael Smith",
-     "L",
-     "3-6",
-     90.05
     ]
    ]
   },
@@ -329,6 +329,15 @@
    },
    "last": [
     [
+     "2027-01-01",
+     "2027 PDC World Championship",
+     "Quarter-finals",
+     "Andrew Gilding",
+     "W",
+     "5-1",
+     101.84
+    ],
+    [
      "2026-12-30",
      "2027 PDC World Championship",
      "Last 16",
@@ -363,15 +372,6 @@
      "W",
      "3-0",
      96.76
-    ],
-    [
-     "2026-11-28",
-     "2026 Players Championship Finals",
-     "Last 16",
-     "Jonny Clayton",
-     "L",
-     "9-10",
-     97.97
     ]
    ]
   },
@@ -689,6 +689,15 @@
    },
    "last": [
     [
+     "2027-01-01",
+     "2027 PDC World Championship",
+     "Quarter-finals",
+     "Rob Cross",
+     "W",
+     "5-3",
+     105.97
+    ],
+    [
      "2026-12-29",
      "2027 PDC World Championship",
      "Last 16",
@@ -723,15 +732,6 @@
      "W",
      "3-0",
      102.1
-    ],
-    [
-     "2026-11-18",
-     "2026 Grand Slam of Darts",
-     "Last 16",
-     "Jermaine Wattimena",
-     "L",
-     "8-10",
-     101.38
     ]
    ]
   },
@@ -1714,6 +1714,15 @@
    },
    "last": [
     [
+     "2027-01-01",
+     "2027 PDC World Championship",
+     "Quarter-finals",
+     "Alan Soutar",
+     "W",
+     "5-1",
+     95.55
+    ],
+    [
      "2026-12-30",
      "2027 PDC World Championship",
      "Last 16",
@@ -1748,15 +1757,6 @@
      "W",
      "3-2",
      89.49
-    ],
-    [
-     "2026-11-06",
-     "2026 Grand Slam of Darts Qualifier",
-     "Qualifier Last 40",
-     "Stefaan Henderyck",
-     "L",
-     "3-5",
-     94.57
     ]
    ]
   },
@@ -4425,6 +4425,33 @@
     "co": [
      47,
      37
+    ],
+    "leg1": 1,
+    "sets": [
+     [
+      3,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      3,
+      0
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      3,
+      1
+     ]
     ]
    },
    "rep": "Gilding opened the second set with a 156 finish and won it on double one after Humphries missed two darts for it. Humphries began the third with a 170 and won five legs in a row. He needed five match darts to finish."
@@ -4565,7 +4592,7 @@
    ]
   }
  ],
- "updated": "2027-01-01T23:14:39Z",
+ "updated": "2027-01-02T06:14:49Z",
  "events": {
   "PDC World Darts Championship": {
    "from": "2026-12-11",
